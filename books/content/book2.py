@@ -1414,3 +1414,23 @@ talk=[("Describe your neighbourhood.", "صف حيّك.", "My neighbourhood is __
       ("How long have you lived in your home?", "منذ متى تسكن في بيتك؟", "I've lived there for / since ___.")],
 challenge=("Talk for 60 seconds about your neighbourhood: the place, the people, what you've done to help and how long you've lived there.", "تكلّم لمدة 60 ثانية عن حيّك: المكان والناس، وما قدّمته من مساعدة، ومنذ متى تسكن هناك.")),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | forecast | son, daughter, uncle | family members
+1 | thunder | friendly, kind, generous | good qualities
+1 | warehouse | foggy, humid, freezing | weather
+1 | beard | baker, electrician, photographer | jobs
+2 | castle | flour, garlic, cinnamon | ingredients
+2 | bride | chop, fry, boil | ways to prepare food
+2 | lettuce | graduation, anniversary, housewarming | celebrations
+2 | recipe | snorkelling, diving, boat trip | holiday activities on the water
+3 | henna | physics, chemistry, biology | school subjects
+3 | classroom | badminton, karate, archery | sports
+3 | drum | rubber, sharpener, calculator | things in a school bag
+3 | muscle | heard, wore, gave | past simple verbs
+4 | ladder | ankle, chest, lungs | parts of the body
+4 | volunteer | plumber, locksmith, tailor | people you pay for a service
+4 | intercom | painkiller, antibiotics, syrup | medicines
+4 | rash | already, yet, just | words used with the present perfect
+"""

@@ -1516,3 +1516,23 @@ speaking=dict(
     part3=["Why is scientific research important?", "Should all scientific discoveries be shared with the public?",
            "What problems could science solve in the future?"])),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | bank statement | protein, carbohydrates, fat | nutrients in food
+1 | floss | resign, relocate, emigrate | big life changes
+1 | milestone | helpline, reference number, on hold | calling customer services
+1 | setback | meditation, deep breath, power nap | ways to relax
+2 | tenant | commuter, pedestrian, jet-setter | people on the move
+2 | motorway | sibling, in-laws, stepmother | family members
+2 | fare | balcony, backyard, maid's room | parts of a home
+2 | detour | told, asked, explained | verbs for reporting what someone said
+3 | sequel | opponent, rival, competitor | people you play against
+3 | tactics | comedy, thriller, fantasy | film genres
+3 | orchestra | malware, online fraud, cyberbullying | dangers online
+3 | spectator | author, poet, director | people who create art
+4 | telescope | internship, cover letter, references | applying for a job
+4 | vacancy | lecture, seminar, tutorial | university classes
+4 | curriculum | astronaut, universe, orbit | space
+4 | hypothesis | although, despite, however | words for contrast
+"""

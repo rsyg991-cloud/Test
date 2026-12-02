@@ -1593,3 +1593,23 @@ speaking=dict(
     part3=["Why do some people achieve their goals and others don't?", "Should young people decide their career early?",
            "Is success more about hard work or luck?"])),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | witness | skydiving, kayaking, backpacking | adventure activities
+1 | helmet | frightening, embarrassing, thrilling | how an experience makes you feel
+1 | shark | journalist, reporter, editor | people who make the news
+1 | plot | seat belt, speed camera, red light | road safety
+2 | parcel | pollution, smog, exhaust fumes | dirty air
+2 | landfill | coin, note, small change | cash
+2 | adapter | exhausted, frustrated, relieved | feelings
+2 | bargain | solar power, wind power, renewable energy | clean energy
+3 | flatbread | loyal, reliable, thoughtful | qualities of a good friend
+3 | orphanage | pastry, pudding, biscuits | sweet food
+3 | gossip | homeless, refugee, disabled | people volunteers help
+3 | mentor | grilled, deep-fried, slow-cooked | ways of cooking
+4 | satellite | download, upload, delete | things you do with files
+4 | gadget | patience, effort, motivation | what you need to reach a goal
+4 | ambition | robot, smartwatch, smartphone | devices
+4 | username | might, perhaps, possibly | words for "maybe"
+"""

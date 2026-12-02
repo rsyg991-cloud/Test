@@ -1794,3 +1794,23 @@ speaking=dict(
     part3=["Why do people today seem more stressed than in the past?", "Should schools teach children how to manage their emotions?",
            "Is it better to make decisions with your head or your heart?"])),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | payroll | tabloid, broadsheet, news app | places to read the news
+1 | flyover | maternity leave, paternity leave, sabbatical | time off work
+1 | spreadsheet | skyscraper, high-rise, multi-storey car park | tall buildings
+1 | pension | allege, deny, insist | verbs for reporting what someone said
+2 | hydroponics | skim, scan, summarise | reading skills
+2 | cruise ship | calcium, fibre, vitamin C | nutrients
+2 | mind map | glamping, eco-lodge, boutique hotel | places to stay
+2 | souvenir stall | obesity, heart disease, tooth decay | health problems linked to diet
+3 | jury | slogan, jingle, logo | parts of a brand
+3 | billboard | snore, sleepwalk, nightmare | things that happen while you sleep
+3 | siesta | verdict, guilty, innocent | words from a trial
+3 | endorsement | groggy, sluggish, worn out | feeling tired
+4 | famine | prototype, blueprint, sketch | early versions of a design
+4 | introvert | poverty, hunger, illiteracy | problems of developing countries
+4 | bug | guilt, shame, embarrassment | uncomfortable feelings
+4 | summit | furthermore, moreover, in addition | words for adding a point
+"""

@@ -282,7 +282,7 @@
     {% if reviews[u.n] %}{% set r = reviews[u.n] %}
     <div><div class="id">R{{ r.n }}.1</div>{% for t in r.tr %}{{ t.a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
     <div><div class="id">R{{ r.n }}.2</div>{% for a in r.match.answer %}{{ loop.index }}{{ a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
-    <div><div class="id">R{{ r.n }}.3</div>{% for o in r.odd %}{{ loop.index }} {{ o.answer }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">R{{ r.n }}.3</div>{% for o in r.odd %}{{ loop.index }} {{ o.answer }} <span class="muted">(the others: {{ o.cat }})</span>{% if not loop.last %} · {% endif %}{% endfor %}</div>
     {% endif %}
   {% endfor %}
   </div>

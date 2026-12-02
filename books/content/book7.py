@@ -1644,3 +1644,23 @@ speaking=dict(
     part3=["Are exams the best way to measure ability?", "Should English be compulsory in schools?",
            "Will English always be the world's main language?"])),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | aquifer | charismatic, tactful, candid | personal qualities
+1 | posterity | autocratic, top-down, chain of command | strict leadership
+1 | consent form | accelerate, decelerate, level off | ways a trend changes
+1 | roadmap | deceptive, opaque, discriminatory | problems with a technology
+2 | bail | simile, allegory, parable | literary devices
+2 | novella | prosecutor, defendant, plaintiff | people in a court case
+2 | naturalisation | riveting, poignant, haunting | describing a powerful story
+2 | epic | emigrant, asylum seeker, displaced person | people who leave their home
+3 | valedictorian | serenity, tranquillity, inner peace | calm
+3 | cramming | auction house, collector, valuation | the art market
+3 | solace | entrance exam, aptitude test, standardised testing | tests
+3 | virtue | utterly, deeply, bitterly | strong adverbs
+4 | methane | line graph, bar chart, pie chart | charts
+4 | hearsay | plummet, soar, fluctuate | how numbers change
+4 | carbon tax | gutter press, quality press, public broadcaster | news providers
+4 | gist | flash flood, sandstorm, sea-level rise | climate hazards
+"""

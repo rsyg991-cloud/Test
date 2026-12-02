@@ -1091,3 +1091,23 @@ talk=[("What did you do last weekend?", "ماذا فعلت الويكند الم
       ("What's your dream for the future?", "ما حلمك للمستقبل؟", "My dream is to ___.")],
 challenge=("Tell the story of your best weekend this year in order: first, then, after that, finally. 60 seconds.", "احكِ قصة أفضل ويكند هذه السنة بالترتيب: first, then, after that, finally. 60 ثانية.")),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | noon | Saudi, Egyptian, Jordanian | nationalities
+1 | midnight | January, March, October | months
+1 | classmate | breakfast, lunch, dinner | meals
+1 | birthday | always, usually, often | how often
+2 | dessert | fridge, oven, washing machine | machines in the home
+2 | cashier | spoon, knife, plate | things for eating with or from
+2 | villa | spicy, sweet, salty | tastes
+2 | honey | trousers, abaya, thobe | clothes
+3 | passport | north, south, east | directions
+3 | library | nurse, lawyer, accountant | jobs
+3 | delay | maths, science, history | school subjects
+3 | manager | beach, mountain, island | places in nature
+4 | chess | headache, toothache, fever | health problems
+4 | medicine | volleyball, jogging, hiking | sports
+4 | enjoy | went, saw, ate | past simple verbs
+4 | podcast | shoulder, neck, finger | parts of the body
+"""

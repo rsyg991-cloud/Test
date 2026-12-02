@@ -1679,3 +1679,23 @@ speaking=dict(
     part3=["Should university education be free?", "Is academic research too far from everyday life?",
            "How will AI change the way students write essays?"])),
 ]
+
+# Odd one out in the reviews (build_level.py odd_sets): review | odd word | three that belong together | their category
+ODD = """
+1 | dialect | stock market, shares, dividend | investing
+1 | placebo | extravagant, splurge, squander | spending a lot
+1 | portfolio | proverb, idiom, loanword | kinds of words and sayings
+1 | inheritance | hypothesise, analyse, replicate | doing research
+2 | courtyard | outbreak, transmission, herd immunity | how a disease spreads
+2 | vaccine hesitancy | dome, minaret, arch | parts of a building
+2 | façade | reckless, cautious, prudent | attitudes to risk
+2 | lottery | outpatient, inpatient, emergency department | hospital care
+3 | chatbot | dynasty, empire, reign | kings and kingdoms
+3 | manuscript | Arabian leopard, Arabian oryx, sea turtle | wild animals
+3 | mangrove | assembly line, industrial robot, mechanise | factory automation
+3 | memorial | poaching, logging, overgrazing | threats to nature
+4 | canvas | cabinet, legislature, judiciary | parts of government
+4 | bursary | sculptor, copywriter, graphic designer | creative jobs
+4 | muse | admittedly, granted, that said | words for admitting the other side
+4 | monarchy | footnote, bibliography, referencing | citing sources
+"""

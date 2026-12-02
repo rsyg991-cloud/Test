@@ -96,8 +96,39 @@ def prepare(book, units, seen_before):
     return running, repeats
 
 
-def reviews(units, every=3, seed=11):
+def odd_sets(text, units, every=3):
+    """The review's "Odd one out", written by hand in the content file (ODD), one set per line:
+    review | odd word | three words that belong together | what they have in common
+    Three words share one clear category and the odd word is plainly outside it, so there is one
+    answer. Every word must come from that review's units, and no word appears twice in a review."""
+    sets = {}
+    for r, odd, three, cat in rows(text, 4):
+        sets.setdefault(int(r), []).append(dict(odd=odd, three=[w.strip() for w in three.split(",")], cat=cat))
+    problems = []
+    for start in range(0, len(units), every):
+        n = start // every + 1
+        block_words = {w["en"].lower() for u in units[start:start + every] for w in u["words"]}
+        got = sets.get(n, [])
+        if len(got) != 4:
+            problems.append(f"review {n}: {len(got)} odd-one-out sets (need 4)")
+        seen = set()
+        for s in got:
+            if len(s["three"]) != 3:
+                problems.append(f"review {n}: '{s['odd']}' needs exactly three words that belong together")
+            for w in [s["odd"], *s["three"]]:
+                if w.lower() not in block_words:
+                    problems.append(f"review {n}: '{w}' is not a word of units {start + 1}-{start + every}")
+                if w.lower() in seen:
+                    problems.append(f"review {n}: '{w}' appears twice")
+                seen.add(w.lower())
+    if problems:
+        raise SystemExit("Odd one out:\n  " + "\n  ".join(problems))
+    return sets
+
+
+def reviews(units, odd_text, every=3, seed=11):
     rng = random.Random(seed)
+    odd_by_review = odd_sets(odd_text, units, every)
     out = {}
     for start in range(0, len(units), every):
         block = units[start:start + every]
@@ -105,13 +136,10 @@ def reviews(units, every=3, seed=11):
         pool = [w for u in block for w in u["words"] if w["en"] not in used]
         tr = [dict(ar=w["ar"], h=hint(w["en"]), a=w["en"]) for w in rng.sample(pool, min(12, len(pool)))]
         odd = []
-        for k in range(4):
-            a, b = rng.sample(block, 2)
-            three = rng.sample([w["en"] for w in a["words"]], 3)
-            one = rng.choice([w["en"] for w in b["words"]])
-            items = three + [one]
+        for st in odd_by_review[start // every + 1]:
+            items = st["three"] + [st["odd"]]
             rng.shuffle(items)
-            odd.append(dict(items=items, answer=one, topic=a["title"]))
+            odd.append(dict(items=items, answer=st["odd"], cat=st["cat"]))
         part = rng.sample([p for u in block for p in u["partners"]], 8)
         left = [p[0] for p in part]
         right = [p[1] for p in part]
@@ -139,7 +167,7 @@ def main():
     total, repeats = prepare(book, units, seen)
     if repeats:
         print(f"  {len(repeats)} words were taught before (not counted as new):", ", ".join(w for _, w in repeats))
-    revs = reviews(units)
+    revs = reviews(units, mod.ODD)
     index = sorted({w["en"]: w["ar"] for u in units for w in u["words"]}.items(), key=lambda kv: kv[0].lower())
     new_words = total - book["prev_words"]
 
