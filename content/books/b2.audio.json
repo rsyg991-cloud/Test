@@ -12,8 +12,8 @@
    "title": "People in my life: key words 1",
    "titleAr": "الناس في حياتي: الكلمات 1",
    "src": "/books/b2/1.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 99.1,
+   "hash": "3977a8224bcf",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -207,8 +207,8 @@
    "title": "People in my life: key words 2",
    "titleAr": "الناس في حياتي: الكلمات 2",
    "src": "/books/b2/1.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 275.5,
+   "hash": "a4872011eefe",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -702,8 +702,8 @@
    "title": "People in my life: word partners",
    "titleAr": "الناس في حياتي: كلمات تأتي معًا",
    "src": "/books/b2/1.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.3,
+   "hash": "c87f37380010",
    "sections": [
     {
      "heading": "Word partners",
@@ -782,8 +782,8 @@
    "title": "People in my life: say it",
    "titleAr": "الناس في حياتي: تكلّم",
    "src": "/books/b2/1.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 49.8,
+   "hash": "15f408291783",
    "sections": [
     {
      "heading": "1.6 Say each sentence three times",
@@ -862,8 +862,8 @@
    "title": "Work today: key words 1",
    "titleAr": "العمل اليوم: الكلمات 1",
    "src": "/books/b2/2.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 101.0,
+   "hash": "c386d59d3f10",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -1057,8 +1057,8 @@
    "title": "Work today: key words 2",
    "titleAr": "العمل اليوم: الكلمات 2",
    "src": "/books/b2/2.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 278.2,
+   "hash": "c191e69f963c",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -1552,8 +1552,8 @@
    "title": "Work today: word partners",
    "titleAr": "العمل اليوم: كلمات تأتي معًا",
    "src": "/books/b2/2.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 51.4,
+   "hash": "b8268f269415",
    "sections": [
     {
      "heading": "Word partners",
@@ -1632,8 +1632,8 @@
    "title": "Work today: say it",
    "titleAr": "العمل اليوم: تكلّم",
    "src": "/books/b2/2.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.6,
+   "hash": "bcbb3c7ac8dd",
    "sections": [
     {
      "heading": "2.6 Say each sentence three times",
@@ -1712,8 +1712,8 @@
    "title": "Weather and places: key words 1",
    "titleAr": "الطقس والأماكن: الكلمات 1",
    "src": "/books/b2/3.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 101.0,
+   "hash": "a1402e2bd6f5",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -1907,8 +1907,8 @@
    "title": "Weather and places: key words 2",
    "titleAr": "الطقس والأماكن: الكلمات 2",
    "src": "/books/b2/3.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 257.3,
+   "hash": "7ac1a03764fa",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -2392,8 +2392,8 @@
    "title": "Weather and places: word partners",
    "titleAr": "الطقس والأماكن: كلمات تأتي معًا",
    "src": "/books/b2/3.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.9,
+   "hash": "8a166ae323f8",
    "sections": [
     {
      "heading": "Word partners",
@@ -2472,8 +2472,8 @@
    "title": "Weather and places: say it",
    "titleAr": "الطقس والأماكن: تكلّم",
    "src": "/books/b2/3.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.8,
+   "hash": "91d96f681726",
    "sections": [
     {
      "heading": "3.6 Say each sentence three times",
@@ -2552,8 +2552,8 @@
    "title": "Holidays: key words 1",
    "titleAr": "الإجازات: الكلمات 1",
    "src": "/books/b2/4.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 104.3,
+   "hash": "f02c8ad890b4",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -2747,8 +2747,8 @@
    "title": "Holidays: key words 2",
    "titleAr": "الإجازات: الكلمات 2",
    "src": "/books/b2/4.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 274.7,
+   "hash": "3934f8907748",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -3242,8 +3242,8 @@
    "title": "Holidays: word partners",
    "titleAr": "الإجازات: كلمات تأتي معًا",
    "src": "/books/b2/4.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.0,
+   "hash": "a5b12822e28c",
    "sections": [
     {
      "heading": "Word partners",
@@ -3322,8 +3322,8 @@
    "title": "Holidays: say it",
    "titleAr": "الإجازات: تكلّم",
    "src": "/books/b2/4.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.8,
+   "hash": "22269ac7d125",
    "sections": [
     {
      "heading": "4.6 Say each sentence three times",
@@ -3402,8 +3402,8 @@
    "title": "Invitations and plans: key words 1",
    "titleAr": "الدعوات والمواعيد: الكلمات 1",
    "src": "/books/b2/5.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 104.9,
+   "hash": "dc102c0d6b80",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -3597,8 +3597,8 @@
    "title": "Invitations and plans: key words 2",
    "titleAr": "الدعوات والمواعيد: الكلمات 2",
    "src": "/books/b2/5.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 254.8,
+   "hash": "c3ed7bb1f5c5",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -4092,8 +4092,8 @@
    "title": "Invitations and plans: word partners",
    "titleAr": "الدعوات والمواعيد: كلمات تأتي معًا",
    "src": "/books/b2/5.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 51.1,
+   "hash": "dec6f4203b34",
    "sections": [
     {
      "heading": "Word partners",
@@ -4172,8 +4172,8 @@
    "title": "Invitations and plans: say it",
    "titleAr": "الدعوات والمواعيد: تكلّم",
    "src": "/books/b2/5.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.4,
+   "hash": "6494ddc272b9",
    "sections": [
     {
      "heading": "5.6 Say each sentence three times",
@@ -4252,8 +4252,8 @@
    "title": "Food and cooking: key words 1",
    "titleAr": "الطعام والطبخ: الكلمات 1",
    "src": "/books/b2/6.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 94.0,
+   "hash": "3067e0e8ad87",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -4447,8 +4447,8 @@
    "title": "Food and cooking: key words 2",
    "titleAr": "الطعام والطبخ: الكلمات 2",
    "src": "/books/b2/6.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 244.0,
+   "hash": "486ea3478a30",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -4942,8 +4942,8 @@
    "title": "Food and cooking: word partners",
    "titleAr": "الطعام والطبخ: كلمات تأتي معًا",
    "src": "/books/b2/6.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 51.0,
+   "hash": "c1b0b408b03a",
    "sections": [
     {
      "heading": "Word partners",
@@ -5022,8 +5022,8 @@
    "title": "Food and cooking: say it",
    "titleAr": "الطعام والطبخ: تكلّم",
    "src": "/books/b2/6.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.2,
+   "hash": "4d649ab47b0d",
    "sections": [
     {
      "heading": "6.6 Say each sentence three times",
@@ -5102,8 +5102,8 @@
    "title": "School days: key words 1",
    "titleAr": "أيام الدراسة: الكلمات 1",
    "src": "/books/b2/7.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 108.1,
+   "hash": "5b535d61fc5f",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -5297,8 +5297,8 @@
    "title": "School days: key words 2",
    "titleAr": "أيام الدراسة: الكلمات 2",
    "src": "/books/b2/7.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 279.8,
+   "hash": "a475962b075a",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -5792,8 +5792,8 @@
    "title": "School days: word partners",
    "titleAr": "أيام الدراسة: كلمات تأتي معًا",
    "src": "/books/b2/7.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 49.8,
+   "hash": "bf7cb387b854",
    "sections": [
     {
      "heading": "Word partners",
@@ -5872,8 +5872,8 @@
    "title": "School days: say it",
    "titleAr": "أيام الدراسة: تكلّم",
    "src": "/books/b2/7.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.2,
+   "hash": "35f7590e0653",
    "sections": [
     {
      "heading": "7.6 Say each sentence three times",
@@ -5952,8 +5952,8 @@
    "title": "Traditions and celebrations: key words 1",
    "titleAr": "العادات والمناسبات: الكلمات 1",
    "src": "/books/b2/8.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 110.1,
+   "hash": "423254bdbaff",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -6147,8 +6147,8 @@
    "title": "Traditions and celebrations: key words 2",
    "titleAr": "العادات والمناسبات: الكلمات 2",
    "src": "/books/b2/8.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 272.7,
+   "hash": "4163381e05ca",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -6632,8 +6632,8 @@
    "title": "Traditions and celebrations: word partners",
    "titleAr": "العادات والمناسبات: كلمات تأتي معًا",
    "src": "/books/b2/8.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.7,
+   "hash": "676b3bb26240",
    "sections": [
     {
      "heading": "Word partners",
@@ -6712,8 +6712,8 @@
    "title": "Traditions and celebrations: say it",
    "titleAr": "العادات والمناسبات: تكلّم",
    "src": "/books/b2/8.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 59.3,
+   "hash": "e54e215fb2f0",
    "sections": [
     {
      "heading": "8.6 Say each sentence three times",
@@ -6792,8 +6792,8 @@
    "title": "Sport and fitness: key words 1",
    "titleAr": "الرياضة واللياقة: الكلمات 1",
    "src": "/books/b2/9.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 96.1,
+   "hash": "4b399ae7496a",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -6987,8 +6987,8 @@
    "title": "Sport and fitness: key words 2",
    "titleAr": "الرياضة واللياقة: الكلمات 2",
    "src": "/books/b2/9.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 260.2,
+   "hash": "021a05e22431",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -7482,8 +7482,8 @@
    "title": "Sport and fitness: word partners",
    "titleAr": "الرياضة واللياقة: كلمات تأتي معًا",
    "src": "/books/b2/9.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 49.3,
+   "hash": "b124fd10f936",
    "sections": [
     {
      "heading": "Word partners",
@@ -7562,8 +7562,8 @@
    "title": "Sport and fitness: say it",
    "titleAr": "الرياضة واللياقة: تكلّم",
    "src": "/books/b2/9.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.8,
+   "hash": "f73205421558",
    "sections": [
     {
      "heading": "9.6 Say each sentence three times",
@@ -7642,8 +7642,8 @@
    "title": "Health and the pharmacy: key words 1",
    "titleAr": "الصحة والصيدلية: الكلمات 1",
    "src": "/books/b2/10.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 101.4,
+   "hash": "cba8a38d0568",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -7837,8 +7837,8 @@
    "title": "Health and the pharmacy: key words 2",
    "titleAr": "الصحة والصيدلية: الكلمات 2",
    "src": "/books/b2/10.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 267.4,
+   "hash": "caafa30fe92f",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -8332,8 +8332,8 @@
    "title": "Health and the pharmacy: word partners",
    "titleAr": "الصحة والصيدلية: كلمات تأتي معًا",
    "src": "/books/b2/10.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.6,
+   "hash": "cc745dab57e7",
    "sections": [
     {
      "heading": "Word partners",
@@ -8412,8 +8412,8 @@
    "title": "Health and the pharmacy: say it",
    "titleAr": "الصحة والصيدلية: تكلّم",
    "src": "/books/b2/10.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.9,
+   "hash": "418556480095",
    "sections": [
     {
      "heading": "10.6 Say each sentence three times",
@@ -8492,8 +8492,8 @@
    "title": "Repairs and services: key words 1",
    "titleAr": "الصيانة والخدمات: الكلمات 1",
    "src": "/books/b2/11.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 95.1,
+   "hash": "083f0735e525",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -8687,8 +8687,8 @@
    "title": "Repairs and services: key words 2",
    "titleAr": "الصيانة والخدمات: الكلمات 2",
    "src": "/books/b2/11.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 269.7,
+   "hash": "c349042e270e",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -9172,8 +9172,8 @@
    "title": "Repairs and services: word partners",
    "titleAr": "الصيانة والخدمات: كلمات تأتي معًا",
    "src": "/books/b2/11.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 50.5,
+   "hash": "b69bb54253b1",
    "sections": [
     {
      "heading": "Word partners",
@@ -9252,8 +9252,8 @@
    "title": "Repairs and services: say it",
    "titleAr": "الصيانة والخدمات: تكلّم",
    "src": "/books/b2/11.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.1,
+   "hash": "70fdc37810e2",
    "sections": [
     {
      "heading": "11.6 Say each sentence three times",
@@ -9332,8 +9332,8 @@
    "title": "Neighbours and community: key words 1",
    "titleAr": "الجيران والمجتمع: الكلمات 1",
    "src": "/books/b2/12.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 107.5,
+   "hash": "1fe18a454e32",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -9527,8 +9527,8 @@
    "title": "Neighbours and community: key words 2",
    "titleAr": "الجيران والمجتمع: الكلمات 2",
    "src": "/books/b2/12.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 265.3,
+   "hash": "bc37325bf88c",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -10022,8 +10022,8 @@
    "title": "Neighbours and community: word partners",
    "titleAr": "الجيران والمجتمع: كلمات تأتي معًا",
    "src": "/books/b2/12.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.3,
+   "hash": "95493e8587ac",
    "sections": [
     {
      "heading": "Word partners",
@@ -10102,8 +10102,8 @@
    "title": "Neighbours and community: say it",
    "titleAr": "الجيران والمجتمع: تكلّم",
    "src": "/books/b2/12.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.5,
+   "hash": "9faa1a5c1f69",
    "sections": [
     {
      "heading": "12.6 Say each sentence three times",
