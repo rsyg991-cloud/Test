@@ -12,8 +12,8 @@
    "title": "The English alphabet",
    "titleAr": "الحروف الإنجليزية",
    "src": "/books/a0/0.1.mp3",
-   "duration": 43.5,
-   "hash": "a28d5a0ea82c",
+   "duration": 40.4,
+   "hash": "6f7517d48d2f",
    "sections": [
     {
      "heading": "Say the letters",
@@ -22,183 +22,183 @@
        "speaker": null,
        "text": "A.",
        "repeat": 1,
-       "start": 0.31,
-       "end": 0.84
+       "start": 0.4,
+       "end": 0.78
       },
       {
        "speaker": null,
        "text": "B.",
        "repeat": 1,
-       "start": 1.67,
-       "end": 2.39
+       "start": 1.78,
+       "end": 2.36
       },
       {
        "speaker": null,
        "text": "C.",
        "repeat": 1,
-       "start": 3.37,
-       "end": 4.11
+       "start": 3.36,
+       "end": 3.91
       },
       {
        "speaker": null,
        "text": "D.",
        "repeat": 1,
-       "start": 5.06,
-       "end": 5.78
+       "start": 4.91,
+       "end": 5.47
       },
       {
        "speaker": null,
        "text": "E.",
        "repeat": 1,
-       "start": 6.77,
-       "end": 7.44
+       "start": 6.47,
+       "end": 7.0
       },
       {
        "speaker": null,
        "text": "F.",
        "repeat": 1,
-       "start": 8.38,
-       "end": 9.1
+       "start": 8.0,
+       "end": 8.58
       },
       {
        "speaker": null,
        "text": "G.",
        "repeat": 1,
-       "start": 10.07,
-       "end": 10.82
+       "start": 9.58,
+       "end": 10.15
       },
       {
        "speaker": null,
        "text": "H.",
        "repeat": 1,
-       "start": 11.79,
-       "end": 12.47
+       "start": 11.15,
+       "end": 11.73
       },
       {
        "speaker": null,
        "text": "I.",
        "repeat": 1,
-       "start": 13.43,
-       "end": 13.98
+       "start": 12.73,
+       "end": 13.11
       },
       {
        "speaker": null,
        "text": "J.",
        "repeat": 1,
-       "start": 14.8,
-       "end": 15.52
+       "start": 14.11,
+       "end": 14.62
       },
       {
        "speaker": null,
        "text": "K.",
        "repeat": 1,
-       "start": 16.47,
-       "end": 17.14
+       "start": 15.62,
+       "end": 16.13
       },
       {
        "speaker": null,
        "text": "L.",
        "repeat": 1,
-       "start": 18.02,
-       "end": 18.73
+       "start": 17.13,
+       "end": 17.66
       },
       {
        "speaker": null,
        "text": "M.",
        "repeat": 1,
-       "start": 19.62,
-       "end": 20.35
+       "start": 18.66,
+       "end": 19.22
       },
       {
        "speaker": null,
        "text": "N.",
        "repeat": 1,
-       "start": 21.32,
-       "end": 22.04
+       "start": 20.22,
+       "end": 20.75
       },
       {
        "speaker": null,
        "text": "O.",
        "repeat": 1,
-       "start": 23.06,
-       "end": 23.63
+       "start": 21.75,
+       "end": 22.14
       },
       {
        "speaker": null,
        "text": "P.",
        "repeat": 1,
-       "start": 24.47,
-       "end": 25.21
+       "start": 23.14,
+       "end": 23.71
       },
       {
        "speaker": null,
        "text": "Q.",
        "repeat": 1,
-       "start": 26.19,
-       "end": 26.99
+       "start": 24.71,
+       "end": 25.27
       },
       {
        "speaker": null,
        "text": "R.",
        "repeat": 1,
-       "start": 27.9,
-       "end": 28.59
+       "start": 26.27,
+       "end": 26.8
       },
       {
        "speaker": null,
        "text": "S.",
        "repeat": 1,
-       "start": 29.56,
-       "end": 30.3
+       "start": 27.8,
+       "end": 28.38
       },
       {
        "speaker": null,
        "text": "T.",
        "repeat": 1,
-       "start": 31.31,
-       "end": 32.07
+       "start": 29.38,
+       "end": 29.95
       },
       {
        "speaker": null,
        "text": "U.",
        "repeat": 1,
-       "start": 33.03,
-       "end": 33.74
+       "start": 30.95,
+       "end": 31.48
       },
       {
        "speaker": null,
        "text": "V.",
        "repeat": 1,
-       "start": 34.71,
-       "end": 35.43
+       "start": 32.48,
+       "end": 33.04
       },
       {
        "speaker": null,
        "text": "W.",
        "repeat": 1,
-       "start": 36.43,
-       "end": 37.34
+       "start": 34.04,
+       "end": 34.79
       },
       {
        "speaker": null,
        "text": "X.",
        "repeat": 1,
-       "start": 38.33,
-       "end": 39.07
+       "start": 35.79,
+       "end": 36.32
       },
       {
        "speaker": null,
        "text": "Y.",
        "repeat": 1,
-       "start": 40.04,
-       "end": 40.77
+       "start": 37.32,
+       "end": 37.87
       },
       {
        "speaker": null,
        "text": "Z.",
        "repeat": 1,
-       "start": 41.73,
-       "end": 42.45
+       "start": 38.87,
+       "end": 39.43
       }
      ]
     }
@@ -209,8 +209,8 @@
    "title": "Letters A, B and C",
    "titleAr": "الحروف A، B، C",
    "src": "/books/a0/LA.mp3",
-   "duration": 41.5,
-   "hash": "04598d370e27",
+   "duration": 38.6,
+   "hash": "c2fcdcca7eed",
    "sections": [
     {
      "heading": "Letter A",
@@ -219,29 +219,29 @@
        "speaker": null,
        "text": "A.",
        "repeat": 1,
-       "start": 0.31,
-       "end": 0.84
+       "start": 0.4,
+       "end": 0.78
       },
       {
        "speaker": null,
        "text": "apple",
        "repeat": 2,
-       "start": 1.67,
-       "end": 2.49
+       "start": 1.78,
+       "end": 2.47
       },
       {
        "speaker": null,
        "text": "ant",
        "repeat": 2,
-       "start": 5.58,
-       "end": 6.34
+       "start": 5.35,
+       "end": 5.97
       },
       {
        "speaker": null,
        "text": "cake",
        "repeat": 2,
-       "start": 9.25,
-       "end": 10.03
+       "start": 8.79,
+       "end": 9.37
       }
      ]
     },
@@ -252,29 +252,29 @@
        "speaker": null,
        "text": "B.",
        "repeat": 1,
-       "start": 14.25,
-       "end": 14.97
+       "start": 13.35,
+       "end": 13.93
       },
       {
        "speaker": null,
        "text": "bus",
        "repeat": 2,
-       "start": 15.94,
-       "end": 16.71
+       "start": 14.93,
+       "end": 15.53
       },
       {
        "speaker": null,
        "text": "banana",
        "repeat": 2,
-       "start": 19.72,
-       "end": 20.65
+       "start": 18.32,
+       "end": 19.09
       },
       {
        "speaker": null,
        "text": "ball",
        "repeat": 2,
-       "start": 23.71,
-       "end": 24.46
+       "start": 22.06,
+       "end": 22.66
       }
      ]
     },
@@ -285,29 +285,29 @@
        "speaker": null,
        "text": "C.",
        "repeat": 1,
-       "start": 28.57,
-       "end": 29.3
+       "start": 26.67,
+       "end": 27.22
       },
       {
        "speaker": null,
        "text": "cat",
        "repeat": 2,
-       "start": 30.26,
-       "end": 31.0
+       "start": 28.22,
+       "end": 28.82
       },
       {
        "speaker": null,
        "text": "car",
        "repeat": 2,
-       "start": 33.87,
-       "end": 34.59
+       "start": 31.62,
+       "end": 32.25
       },
       {
        "speaker": null,
        "text": "city",
        "repeat": 2,
-       "start": 37.44,
-       "end": 38.27
+       "start": 35.08,
+       "end": 35.72
       }
      ]
     }
@@ -318,8 +318,8 @@
    "title": "Letters D, E and F",
    "titleAr": "الحروف D، E، F",
    "src": "/books/a0/LD.mp3",
-   "duration": 42.2,
-   "hash": "3582a7218954",
+   "duration": 39.0,
+   "hash": "0b77d8d80910",
    "sections": [
     {
      "heading": "Letter D",
@@ -328,29 +328,29 @@
        "speaker": null,
        "text": "D.",
        "repeat": 1,
-       "start": 0.27,
-       "end": 0.99
+       "start": 0.4,
+       "end": 0.95
       },
       {
        "speaker": null,
        "text": "dog",
        "repeat": 2,
-       "start": 1.96,
-       "end": 2.73
+       "start": 1.95,
+       "end": 2.54
       },
       {
        "speaker": null,
        "text": "door",
        "repeat": 2,
-       "start": 5.73,
-       "end": 6.49
+       "start": 5.32,
+       "end": 5.88
       },
       {
        "speaker": null,
        "text": "duck",
        "repeat": 2,
-       "start": 9.36,
-       "end": 10.11
+       "start": 8.63,
+       "end": 9.21
       }
      ]
     },
@@ -361,29 +361,29 @@
        "speaker": null,
        "text": "E.",
        "repeat": 1,
-       "start": 14.26,
-       "end": 14.93
+       "start": 13.18,
+       "end": 13.71
       },
       {
        "speaker": null,
        "text": "egg",
        "repeat": 2,
-       "start": 15.85,
-       "end": 16.57
+       "start": 14.71,
+       "end": 15.29
       },
       {
        "speaker": null,
        "text": "elephant",
        "repeat": 2,
-       "start": 19.48,
-       "end": 20.4
+       "start": 18.07,
+       "end": 18.88
       },
       {
        "speaker": null,
        "text": "envelope",
        "repeat": 2,
-       "start": 23.64,
-       "end": 24.55
+       "start": 21.89,
+       "end": 22.78
       }
      ]
     },
@@ -394,29 +394,29 @@
        "speaker": null,
        "text": "F.",
        "repeat": 1,
-       "start": 28.83,
-       "end": 29.54
+       "start": 27.08,
+       "end": 27.66
       },
       {
        "speaker": null,
        "text": "fish",
        "repeat": 2,
-       "start": 30.52,
-       "end": 31.3
+       "start": 28.66,
+       "end": 29.27
       },
       {
        "speaker": null,
        "text": "fire",
        "repeat": 2,
-       "start": 34.4,
-       "end": 35.19
+       "start": 32.09,
+       "end": 32.71
       },
       {
        "speaker": null,
        "text": "fork",
        "repeat": 2,
-       "start": 38.3,
-       "end": 39.1
+       "start": 35.53,
+       "end": 36.15
       }
      ]
     }
@@ -427,8 +427,8 @@
    "title": "Letters G, H and I",
    "titleAr": "الحروف G، H، I",
    "src": "/books/a0/LG.mp3",
-   "duration": 41.0,
-   "hash": "ba8873e32eff",
+   "duration": 38.0,
+   "hash": "7a8ebbceb642",
    "sections": [
     {
      "heading": "Letter G",
@@ -437,29 +437,29 @@
        "speaker": null,
        "text": "G.",
        "repeat": 1,
-       "start": 0.27,
-       "end": 1.02
+       "start": 0.4,
+       "end": 0.98
       },
       {
        "speaker": null,
        "text": "girl",
        "repeat": 2,
-       "start": 1.99,
-       "end": 2.62
+       "start": 1.98,
+       "end": 2.53
       },
       {
        "speaker": null,
        "text": "goat",
        "repeat": 2,
-       "start": 5.11,
-       "end": 5.89
+       "start": 5.29,
+       "end": 5.87
       },
       {
        "speaker": null,
        "text": "gift",
        "repeat": 2,
-       "start": 8.87,
-       "end": 9.69
+       "start": 8.64,
+       "end": 9.24
       }
      ]
     },
@@ -470,29 +470,29 @@
        "speaker": null,
        "text": "H.",
        "repeat": 1,
-       "start": 13.89,
-       "end": 14.57
+       "start": 13.24,
+       "end": 13.81
       },
       {
        "speaker": null,
        "text": "house",
        "repeat": 2,
-       "start": 15.48,
-       "end": 16.28
+       "start": 14.81,
+       "end": 15.43
       },
       {
        "speaker": null,
        "text": "horse",
        "repeat": 2,
-       "start": 19.38,
-       "end": 20.2
+       "start": 18.25,
+       "end": 18.87
       },
       {
        "speaker": null,
        "text": "hat",
        "repeat": 2,
-       "start": 23.3,
-       "end": 24.01
+       "start": 21.69,
+       "end": 22.27
       }
      ]
     },
@@ -503,29 +503,29 @@
        "speaker": null,
        "text": "I.",
        "repeat": 1,
-       "start": 28.11,
-       "end": 28.66
+       "start": 26.24,
+       "end": 26.62
       },
       {
        "speaker": null,
        "text": "insect",
        "repeat": 2,
-       "start": 29.48,
-       "end": 30.42
+       "start": 27.62,
+       "end": 28.39
       },
       {
        "speaker": null,
        "text": "ill",
        "repeat": 2,
-       "start": 33.52,
-       "end": 34.25
+       "start": 31.36,
+       "end": 31.91
       },
       {
        "speaker": null,
        "text": "ice",
        "repeat": 2,
-       "start": 37.04,
-       "end": 37.8
+       "start": 34.67,
+       "end": 35.25
       }
      ]
     }
@@ -536,8 +536,8 @@
    "title": "Letters J, K and L",
    "titleAr": "الحروف J، K، L",
    "src": "/books/a0/LJ.mp3",
-   "duration": 42.0,
-   "hash": "f200148de7be",
+   "duration": 39.0,
+   "hash": "e6029c5e075c",
    "sections": [
     {
      "heading": "Letter J",
@@ -546,29 +546,29 @@
        "speaker": null,
        "text": "J.",
        "repeat": 1,
-       "start": 0.27,
-       "end": 0.99
+       "start": 0.4,
+       "end": 0.91
       },
       {
        "speaker": null,
        "text": "juice",
        "repeat": 2,
-       "start": 1.94,
-       "end": 2.73
+       "start": 1.91,
+       "end": 2.59
       },
       {
        "speaker": null,
        "text": "jacket",
        "repeat": 2,
-       "start": 5.85,
-       "end": 6.72
+       "start": 5.48,
+       "end": 6.25
       },
       {
        "speaker": null,
        "text": "jeans",
        "repeat": 2,
-       "start": 9.66,
-       "end": 10.52
+       "start": 9.21,
+       "end": 9.96
       }
      ]
     },
@@ -579,29 +579,29 @@
        "speaker": null,
        "text": "K.",
        "repeat": 1,
-       "start": 14.82,
-       "end": 15.48
+       "start": 14.11,
+       "end": 14.61
       },
       {
        "speaker": null,
        "text": "key",
        "repeat": 2,
-       "start": 16.36,
-       "end": 17.09
+       "start": 15.61,
+       "end": 16.19
       },
       {
        "speaker": null,
        "text": "kite",
        "repeat": 2,
-       "start": 19.89,
-       "end": 20.65
+       "start": 18.97,
+       "end": 19.56
       },
       {
        "speaker": null,
        "text": "king",
        "repeat": 2,
-       "start": 23.64,
-       "end": 24.42
+       "start": 22.36,
+       "end": 22.94
       }
      ]
     },
@@ -612,29 +612,29 @@
        "speaker": null,
        "text": "L.",
        "repeat": 1,
-       "start": 28.61,
-       "end": 29.31
+       "start": 26.91,
+       "end": 27.45
       },
       {
        "speaker": null,
        "text": "lion",
        "repeat": 2,
-       "start": 30.2,
-       "end": 31.02
+       "start": 28.45,
+       "end": 29.13
       },
       {
        "speaker": null,
        "text": "lemon",
        "repeat": 2,
-       "start": 34.15,
-       "end": 34.98
+       "start": 32.01,
+       "end": 32.72
       },
       {
        "speaker": null,
        "text": "leg",
        "repeat": 2,
-       "start": 38.06,
-       "end": 38.81
+       "start": 35.62,
+       "end": 36.22
       }
      ]
     }
@@ -645,8 +645,8 @@
    "title": "Letters M, N and O",
    "titleAr": "الحروف M، N، O",
    "src": "/books/a0/LM.mp3",
-   "duration": 42.5,
-   "hash": "53947b466b14",
+   "duration": 39.6,
+   "hash": "f494082009e6",
    "sections": [
     {
      "heading": "Letter M",
@@ -655,29 +655,29 @@
        "speaker": null,
        "text": "M.",
        "repeat": 1,
-       "start": 0.29,
-       "end": 1.01
+       "start": 0.4,
+       "end": 0.95
       },
       {
        "speaker": null,
        "text": "moon",
        "repeat": 2,
-       "start": 1.97,
-       "end": 2.74
+       "start": 1.95,
+       "end": 2.62
       },
       {
        "speaker": null,
        "text": "milk",
        "repeat": 2,
-       "start": 5.81,
-       "end": 6.61
+       "start": 5.48,
+       "end": 6.07
       },
       {
        "speaker": null,
        "text": "man",
        "repeat": 2,
-       "start": 9.62,
-       "end": 10.39
+       "start": 8.87,
+       "end": 9.51
       }
      ]
     },
@@ -688,29 +688,29 @@
        "speaker": null,
        "text": "N.",
        "repeat": 1,
-       "start": 14.52,
-       "end": 15.24
+       "start": 13.55,
+       "end": 14.09
       },
       {
        "speaker": null,
        "text": "nose",
        "repeat": 2,
-       "start": 16.23,
-       "end": 17.12
+       "start": 15.09,
+       "end": 15.75
       },
       {
        "speaker": null,
        "text": "nut",
        "repeat": 2,
-       "start": 20.26,
-       "end": 21.01
+       "start": 18.61,
+       "end": 19.25
       },
       {
        "speaker": null,
        "text": "notebook",
        "repeat": 2,
-       "start": 23.95,
-       "end": 24.89
+       "start": 22.09,
+       "end": 22.86
       }
      ]
     },
@@ -721,29 +721,29 @@
        "speaker": null,
        "text": "O.",
        "repeat": 1,
-       "start": 29.27,
-       "end": 29.82
+       "start": 27.02,
+       "end": 27.41
       },
       {
        "speaker": null,
        "text": "octopus",
        "repeat": 2,
-       "start": 30.67,
-       "end": 31.67
+       "start": 28.41,
+       "end": 29.22
       },
       {
        "speaker": null,
        "text": "orange",
        "repeat": 2,
-       "start": 34.78,
-       "end": 35.62
+       "start": 32.23,
+       "end": 33.04
       },
       {
        "speaker": null,
        "text": "old",
        "repeat": 2,
-       "start": 38.56,
-       "end": 39.35
+       "start": 36.05,
+       "end": 36.71
       }
      ]
     }
@@ -754,8 +754,8 @@
    "title": "Letters P, Q and R",
    "titleAr": "الحروف P، Q، R",
    "src": "/books/a0/LP.mp3",
-   "duration": 42.4,
-   "hash": "cafa6ef3c06a",
+   "duration": 39.5,
+   "hash": "17734270bdfd",
    "sections": [
     {
      "heading": "Letter P",
@@ -764,29 +764,29 @@
        "speaker": null,
        "text": "P.",
        "repeat": 1,
-       "start": 0.29,
-       "end": 1.04
+       "start": 0.4,
+       "end": 0.98
       },
       {
        "speaker": null,
        "text": "pen",
        "repeat": 2,
-       "start": 2.03,
-       "end": 2.77
+       "start": 1.98,
+       "end": 2.55
       },
       {
        "speaker": null,
        "text": "pear",
        "repeat": 2,
-       "start": 5.72,
-       "end": 6.46
+       "start": 5.33,
+       "end": 5.89
       },
       {
        "speaker": null,
        "text": "pizza",
        "repeat": 2,
-       "start": 9.43,
-       "end": 10.36
+       "start": 8.64,
+       "end": 9.39
       }
      ]
     },
@@ -797,29 +797,29 @@
        "speaker": null,
        "text": "Q.",
        "repeat": 1,
-       "start": 14.6,
-       "end": 15.38
+       "start": 13.54,
+       "end": 14.09
       },
       {
        "speaker": null,
        "text": "queen",
        "repeat": 2,
-       "start": 16.31,
-       "end": 17.11
+       "start": 15.09,
+       "end": 15.73
       },
       {
        "speaker": null,
        "text": "question",
        "repeat": 2,
-       "start": 20.22,
-       "end": 21.13
+       "start": 18.57,
+       "end": 19.4
       },
       {
        "speaker": null,
        "text": "quiet",
        "repeat": 2,
-       "start": 24.13,
-       "end": 24.95
+       "start": 22.44,
+       "end": 23.16
       }
      ]
     },
@@ -830,29 +830,29 @@
        "speaker": null,
        "text": "R.",
        "repeat": 1,
-       "start": 29.19,
-       "end": 29.87
+       "start": 27.29,
+       "end": 27.82
       },
       {
        "speaker": null,
        "text": "rain",
        "repeat": 2,
-       "start": 30.84,
-       "end": 31.62
+       "start": 28.82,
+       "end": 29.46
       },
       {
        "speaker": null,
        "text": "rabbit",
        "repeat": 2,
-       "start": 34.64,
-       "end": 35.49
+       "start": 32.3,
+       "end": 33.07
       },
       {
        "speaker": null,
        "text": "ring",
        "repeat": 2,
-       "start": 38.57,
-       "end": 39.33
+       "start": 36.04,
+       "end": 36.65
       }
      ]
     }
@@ -863,8 +863,8 @@
    "title": "Letters S, T and U",
    "titleAr": "الحروف S، T، U",
    "src": "/books/a0/LS.mp3",
-   "duration": 42.4,
-   "hash": "626e5e6ea281",
+   "duration": 38.8,
+   "hash": "4650cc39fb9c",
    "sections": [
     {
      "heading": "Letter S",
@@ -873,29 +873,29 @@
        "speaker": null,
        "text": "S.",
        "repeat": 1,
-       "start": 0.27,
-       "end": 1.02
+       "start": 0.4,
+       "end": 0.98
       },
       {
        "speaker": null,
        "text": "sun",
        "repeat": 2,
-       "start": 2.01,
-       "end": 2.81
+       "start": 1.98,
+       "end": 2.53
       },
       {
        "speaker": null,
        "text": "star",
        "repeat": 2,
-       "start": 5.81,
-       "end": 6.61
+       "start": 5.29,
+       "end": 5.84
       },
       {
        "speaker": null,
        "text": "sock",
        "repeat": 2,
-       "start": 9.63,
-       "end": 10.44
+       "start": 8.59,
+       "end": 9.15
       }
      ]
     },
@@ -906,29 +906,29 @@
        "speaker": null,
        "text": "T.",
        "repeat": 1,
-       "start": 14.69,
-       "end": 15.44
+       "start": 13.11,
+       "end": 13.69
       },
       {
        "speaker": null,
        "text": "tree",
        "repeat": 2,
-       "start": 16.38,
-       "end": 17.16
+       "start": 14.69,
+       "end": 15.28
       },
       {
        "speaker": null,
        "text": "tea",
        "repeat": 2,
-       "start": 20.13,
-       "end": 20.88
+       "start": 18.08,
+       "end": 18.66
       },
       {
        "speaker": null,
        "text": "tiger",
        "repeat": 2,
-       "start": 23.74,
-       "end": 24.59
+       "start": 21.43,
+       "end": 22.14
       }
      ]
     },
@@ -939,29 +939,29 @@
        "speaker": null,
        "text": "U.",
        "repeat": 1,
-       "start": 28.94,
-       "end": 29.66
+       "start": 26.24,
+       "end": 26.77
       },
       {
        "speaker": null,
        "text": "umbrella",
        "repeat": 2,
-       "start": 30.61,
-       "end": 31.55
+       "start": 27.77,
+       "end": 28.63
       },
       {
        "speaker": null,
        "text": "up",
        "repeat": 2,
-       "start": 34.61,
-       "end": 35.29
+       "start": 31.68,
+       "end": 32.16
       },
       {
        "speaker": null,
        "text": "unicorn",
        "repeat": 2,
-       "start": 38.03,
-       "end": 39.03
+       "start": 34.85,
+       "end": 35.72
       }
      ]
     }
@@ -972,8 +972,8 @@
    "title": "Letters V, W and X",
    "titleAr": "الحروف V، W، X",
    "src": "/books/a0/LV.mp3",
-   "duration": 43.0,
-   "hash": "de26c49d6b42",
+   "duration": 39.9,
+   "hash": "b742b4bcef10",
    "sections": [
     {
      "heading": "Letter V",
@@ -982,29 +982,29 @@
        "speaker": null,
        "text": "V.",
        "repeat": 1,
-       "start": 0.29,
-       "end": 1.0
+       "start": 0.4,
+       "end": 0.95
       },
       {
        "speaker": null,
        "text": "van",
        "repeat": 2,
-       "start": 2.0,
-       "end": 2.76
+       "start": 1.95,
+       "end": 2.55
       },
       {
        "speaker": null,
        "text": "violin",
        "repeat": 2,
-       "start": 5.69,
-       "end": 6.59
+       "start": 5.35,
+       "end": 6.22
       },
       {
        "speaker": null,
        "text": "vest",
        "repeat": 2,
-       "start": 9.78,
-       "end": 10.6
+       "start": 9.3,
+       "end": 9.98
       }
      ]
     },
@@ -1015,29 +1015,29 @@
        "speaker": null,
        "text": "W.",
        "repeat": 1,
-       "start": 14.51,
-       "end": 15.41
+       "start": 14.06,
+       "end": 14.81
       },
       {
        "speaker": null,
        "text": "water",
        "repeat": 2,
-       "start": 16.39,
-       "end": 17.21
+       "start": 15.81,
+       "end": 16.54
       },
       {
        "speaker": null,
        "text": "watch",
        "repeat": 2,
-       "start": 20.26,
-       "end": 21.08
+       "start": 19.46,
+       "end": 20.1
       },
       {
        "speaker": null,
        "text": "window",
        "repeat": 2,
-       "start": 24.21,
-       "end": 25.14
+       "start": 22.94,
+       "end": 23.65
       }
      ]
     },
@@ -1048,29 +1048,29 @@
        "speaker": null,
        "text": "X.",
        "repeat": 1,
-       "start": 29.41,
-       "end": 30.14
+       "start": 27.75,
+       "end": 28.28
       },
       {
        "speaker": null,
        "text": "box",
        "repeat": 2,
-       "start": 31.13,
-       "end": 31.94
+       "start": 29.28,
+       "end": 29.89
       },
       {
        "speaker": null,
        "text": "fox",
        "repeat": 2,
-       "start": 34.96,
-       "end": 35.78
+       "start": 32.69,
+       "end": 33.32
       },
       {
        "speaker": null,
        "text": "taxi",
        "repeat": 2,
-       "start": 38.86,
-       "end": 39.79
+       "start": 36.15,
+       "end": 36.92
       }
      ]
     }
@@ -1081,8 +1081,8 @@
    "title": "Letters Y and Z",
    "titleAr": "الحروف Y، Z",
    "src": "/books/a0/LY.mp3",
-   "duration": 28.2,
-   "hash": "71210b672f55",
+   "duration": 26.2,
+   "hash": "91f2d05081d2",
    "sections": [
     {
      "heading": "Letter Y",
@@ -1091,29 +1091,29 @@
        "speaker": null,
        "text": "Y.",
        "repeat": 1,
-       "start": 0.27,
-       "end": 1.0
+       "start": 0.4,
+       "end": 0.95
       },
       {
        "speaker": null,
        "text": "yellow",
        "repeat": 2,
-       "start": 1.96,
-       "end": 2.84
+       "start": 1.95,
+       "end": 2.66
       },
       {
        "speaker": null,
        "text": "yo-yo",
        "repeat": 2,
-       "start": 5.79,
-       "end": 6.61
+       "start": 5.56,
+       "end": 6.33
       },
       {
        "speaker": null,
        "text": "yawn",
        "repeat": 2,
-       "start": 9.6,
-       "end": 10.39
+       "start": 9.3,
+       "end": 9.96
       }
      ]
     },
@@ -1124,29 +1124,29 @@
        "speaker": null,
        "text": "Z.",
        "repeat": 1,
-       "start": 14.59,
-       "end": 15.31
+       "start": 14.02,
+       "end": 14.58
       },
       {
        "speaker": null,
        "text": "zebra",
        "repeat": 2,
-       "start": 16.26,
-       "end": 17.16
+       "start": 15.58,
+       "end": 16.32
       },
       {
        "speaker": null,
        "text": "zero",
        "repeat": 2,
-       "start": 20.31,
-       "end": 21.18
+       "start": 19.27,
+       "end": 20.02
       },
       {
        "speaker": null,
        "text": "zip",
        "repeat": 2,
-       "start": 24.47,
-       "end": 25.21
+       "start": 22.96,
+       "end": 23.5
       }
      ]
     }
@@ -1157,8 +1157,8 @@
    "title": "Numbers",
    "titleAr": "الأرقام",
    "src": "/books/a0/N.mp3",
-   "duration": 83.1,
-   "hash": "e4fb0ad09a98",
+   "duration": 78.4,
+   "hash": "a173e600ddb4",
    "sections": [
     {
      "heading": "0 to 20",
@@ -1167,148 +1167,148 @@
        "speaker": null,
        "text": "zero",
        "repeat": 1,
-       "start": 0.29,
-       "end": 1.16
+       "start": 0.4,
+       "end": 1.15
       },
       {
        "speaker": null,
        "text": "one",
        "repeat": 1,
-       "start": 2.47,
-       "end": 3.24
+       "start": 2.35,
+       "end": 2.92
       },
       {
        "speaker": null,
        "text": "two",
        "repeat": 1,
-       "start": 4.41,
-       "end": 5.15
+       "start": 4.12,
+       "end": 4.7
       },
       {
        "speaker": null,
        "text": "three",
        "repeat": 1,
-       "start": 6.3,
-       "end": 7.07
+       "start": 5.9,
+       "end": 6.56
       },
       {
        "speaker": null,
        "text": "four",
        "repeat": 1,
-       "start": 8.31,
-       "end": 9.06
+       "start": 7.76,
+       "end": 8.36
       },
       {
        "speaker": null,
        "text": "five",
        "repeat": 1,
-       "start": 10.26,
-       "end": 11.09
+       "start": 9.56,
+       "end": 10.2
       },
       {
        "speaker": null,
        "text": "six",
        "repeat": 1,
-       "start": 12.31,
-       "end": 13.09
+       "start": 11.4,
+       "end": 12.01
       },
       {
        "speaker": null,
        "text": "seven",
        "repeat": 1,
-       "start": 14.32,
-       "end": 15.15
+       "start": 13.21,
+       "end": 13.91
       },
       {
        "speaker": null,
        "text": "eight",
        "repeat": 1,
-       "start": 16.36,
-       "end": 17.1
+       "start": 15.11,
+       "end": 15.64
       },
       {
        "speaker": null,
        "text": "nine",
        "repeat": 1,
-       "start": 18.27,
-       "end": 19.16
+       "start": 16.84,
+       "end": 17.48
       },
       {
        "speaker": null,
        "text": "ten",
        "repeat": 1,
-       "start": 20.31,
-       "end": 21.06
+       "start": 18.68,
+       "end": 19.26
       },
       {
        "speaker": null,
        "text": "eleven",
        "repeat": 1,
-       "start": 22.26,
-       "end": 23.13
+       "start": 20.46,
+       "end": 21.2
       },
       {
        "speaker": null,
        "text": "twelve",
        "repeat": 1,
-       "start": 24.4,
-       "end": 25.25
+       "start": 22.41,
+       "end": 23.11
       },
       {
        "speaker": null,
        "text": "thirteen",
        "repeat": 1,
-       "start": 26.49,
-       "end": 27.5
+       "start": 24.31,
+       "end": 25.14
       },
       {
        "speaker": null,
        "text": "fourteen",
        "repeat": 1,
-       "start": 28.61,
-       "end": 29.6
+       "start": 26.34,
+       "end": 27.19
       },
       {
        "speaker": null,
        "text": "fifteen",
        "repeat": 1,
-       "start": 30.69,
-       "end": 31.67
+       "start": 28.39,
+       "end": 29.27
       },
       {
        "speaker": null,
        "text": "sixteen",
        "repeat": 1,
-       "start": 32.91,
-       "end": 33.94
+       "start": 30.47,
+       "end": 31.39
       },
       {
        "speaker": null,
        "text": "seventeen",
        "repeat": 1,
-       "start": 35.18,
-       "end": 36.27
+       "start": 32.59,
+       "end": 33.63
       },
       {
        "speaker": null,
        "text": "eighteen",
        "repeat": 1,
-       "start": 37.4,
-       "end": 38.34
+       "start": 34.83,
+       "end": 35.66
       },
       {
        "speaker": null,
        "text": "nineteen",
        "repeat": 1,
-       "start": 39.57,
-       "end": 40.57
+       "start": 36.86,
+       "end": 37.82
       },
       {
        "speaker": null,
        "text": "twenty",
        "repeat": 1,
-       "start": 41.71,
-       "end": 42.66
+       "start": 39.02,
+       "end": 39.77
       }
      ]
     },
@@ -1319,57 +1319,57 @@
        "speaker": null,
        "text": "thirty",
        "repeat": 1,
-       "start": 45.02,
-       "end": 45.87
+       "start": 42.17,
+       "end": 42.87
       },
       {
        "speaker": null,
        "text": "forty",
        "repeat": 1,
-       "start": 46.98,
-       "end": 47.86
+       "start": 44.07,
+       "end": 44.82
       },
       {
        "speaker": null,
        "text": "fifty",
        "repeat": 1,
-       "start": 48.96,
-       "end": 49.87
+       "start": 46.02,
+       "end": 46.75
       },
       {
        "speaker": null,
        "text": "sixty",
        "repeat": 1,
-       "start": 50.94,
-       "end": 51.9
+       "start": 47.95,
+       "end": 48.67
       },
       {
        "speaker": null,
        "text": "seventy",
        "repeat": 1,
-       "start": 53.08,
-       "end": 54.05
+       "start": 49.87,
+       "end": 50.62
       },
       {
        "speaker": null,
        "text": "eighty",
        "repeat": 1,
-       "start": 55.3,
-       "end": 56.11
+       "start": 51.82,
+       "end": 52.54
       },
       {
        "speaker": null,
        "text": "ninety",
        "repeat": 1,
-       "start": 57.31,
-       "end": 58.18
+       "start": 53.74,
+       "end": 54.47
       },
       {
        "speaker": null,
        "text": "one hundred",
        "repeat": 1,
-       "start": 59.38,
-       "end": 60.46
+       "start": 55.67,
+       "end": 56.71
       }
      ]
     },
@@ -1380,57 +1380,57 @@
        "speaker": null,
        "text": "seven",
        "repeat": 1,
-       "start": 62.77,
-       "end": 63.6
+       "start": 59.11,
+       "end": 59.82
       },
       {
        "speaker": null,
        "text": "twelve",
        "repeat": 1,
-       "start": 65.22,
-       "end": 66.07
+       "start": 61.42,
+       "end": 62.12
       },
       {
        "speaker": null,
        "text": "fifteen",
        "repeat": 1,
-       "start": 67.7,
-       "end": 68.69
+       "start": 63.72,
+       "end": 64.6
       },
       {
        "speaker": null,
        "text": "eighteen",
        "repeat": 1,
-       "start": 70.31,
-       "end": 71.24
+       "start": 66.2,
+       "end": 67.03
       },
       {
        "speaker": null,
        "text": "twenty",
        "repeat": 1,
-       "start": 72.87,
-       "end": 73.82
+       "start": 68.63,
+       "end": 69.38
       },
       {
        "speaker": null,
        "text": "thirty-four",
        "repeat": 1,
-       "start": 75.39,
-       "end": 76.38
+       "start": 70.98,
+       "end": 71.89
       },
       {
        "speaker": null,
        "text": "fifty",
        "repeat": 1,
-       "start": 77.96,
-       "end": 78.88
+       "start": 73.49,
+       "end": 74.22
       },
       {
        "speaker": null,
        "text": "ninety-nine",
        "repeat": 1,
-       "start": 80.33,
-       "end": 81.35
+       "start": 75.82,
+       "end": 76.78
       }
      ]
     }
@@ -1441,8 +1441,8 @@
    "title": "Colors",
    "titleAr": "الألوان",
    "src": "/books/a0/T1.mp3",
-   "duration": 83.0,
-   "hash": "e5135d20ff19",
+   "duration": 82.7,
+   "hash": "40521a089687",
    "sections": [
     {
      "heading": "Words",
@@ -1451,85 +1451,85 @@
        "speaker": null,
        "text": "red",
        "repeat": 2,
-       "start": 0.29,
-       "end": 0.97
+       "start": 0.4,
+       "end": 1.02
       },
       {
        "speaker": null,
        "text": "blue",
        "repeat": 2,
-       "start": 3.75,
-       "end": 4.51
+       "start": 3.84,
+       "end": 4.43
       },
       {
        "speaker": null,
        "text": "green",
        "repeat": 2,
-       "start": 7.4,
-       "end": 8.24
+       "start": 7.23,
+       "end": 7.91
       },
       {
        "speaker": null,
        "text": "yellow",
        "repeat": 2,
-       "start": 11.36,
-       "end": 12.23
+       "start": 10.8,
+       "end": 11.5
       },
       {
        "speaker": null,
        "text": "orange",
        "repeat": 2,
-       "start": 15.19,
-       "end": 16.02
+       "start": 14.41,
+       "end": 15.22
       },
       {
        "speaker": null,
        "text": "purple",
        "repeat": 2,
-       "start": 18.96,
-       "end": 19.81
+       "start": 18.23,
+       "end": 18.99
       },
       {
        "speaker": null,
        "text": "pink",
        "repeat": 2,
-       "start": 22.78,
-       "end": 23.54
+       "start": 21.96,
+       "end": 22.58
       },
       {
        "speaker": null,
        "text": "brown",
        "repeat": 2,
-       "start": 26.55,
-       "end": 27.38
+       "start": 25.4,
+       "end": 26.08
       },
       {
        "speaker": null,
        "text": "black",
        "repeat": 2,
-       "start": 30.46,
-       "end": 31.25
+       "start": 28.97,
+       "end": 29.56
       },
       {
        "speaker": null,
        "text": "white",
        "repeat": 2,
-       "start": 34.26,
-       "end": 35.03
+       "start": 32.36,
+       "end": 32.98
       },
       {
        "speaker": null,
        "text": "gray",
        "repeat": 2,
-       "start": 38.03,
-       "end": 38.81
+       "start": 35.8,
+       "end": 36.37
       },
       {
        "speaker": null,
        "text": "gold",
        "repeat": 2,
-       "start": 41.8,
-       "end": 42.62
+       "start": 39.15,
+       "end": 39.85
       }
      ]
     },
@@ -1540,29 +1540,29 @@
        "speaker": null,
        "text": "a red car",
        "repeat": 2,
-       "start": 46.88,
-       "end": 47.92
+       "start": 43.96,
+       "end": 45.07
       },
       {
        "speaker": null,
        "text": "a white shirt",
        "repeat": 2,
-       "start": 51.21,
-       "end": 52.31
+       "start": 48.38,
+       "end": 49.55
       },
       {
        "speaker": null,
        "text": "dark blue",
        "repeat": 2,
-       "start": 55.49,
-       "end": 56.5
+       "start": 52.92,
+       "end": 53.84
       },
       {
        "speaker": null,
        "text": "light green",
        "repeat": 2,
-       "start": 59.66,
-       "end": 60.71
+       "start": 56.96,
+       "end": 58.09
       }
      ]
     },
@@ -1573,29 +1573,29 @@
        "speaker": null,
        "text": "It's red.",
        "repeat": 1,
-       "start": 65.02,
-       "end": 65.97
+       "start": 62.62,
+       "end": 63.66
       },
       {
        "speaker": null,
        "text": "What color is it?",
        "repeat": 1,
-       "start": 67.32,
-       "end": 68.63
+       "start": 65.06,
+       "end": 66.47
       },
       {
        "speaker": null,
        "text": "My car is white.",
        "repeat": 1,
-       "start": 69.91,
-       "end": 71.24
+       "start": 68.02,
+       "end": 69.47
       },
       {
        "speaker": null,
        "text": "I like blue.",
        "repeat": 1,
-       "start": 72.5,
-       "end": 73.58
+       "start": 71.07,
+       "end": 72.28
       }
      ]
     },
@@ -1606,29 +1606,29 @@
        "speaker": "A",
        "text": "What color is your car?",
        "repeat": 1,
-       "start": 76.12,
-       "end": 77.53
+       "start": 74.88,
+       "end": 76.61
       },
       {
        "speaker": "B",
        "text": "It's white. And yours?",
        "repeat": 1,
-       "start": 77.94,
-       "end": 79.57
+       "start": 77.11,
+       "end": 78.84
       },
       {
        "speaker": "A",
        "text": "My car is blue.",
        "repeat": 1,
-       "start": 80.0,
-       "end": 81.22
+       "start": 79.34,
+       "end": 80.94
       },
       {
        "speaker": "B",
        "text": "Nice!",
        "repeat": 1,
-       "start": 81.56,
-       "end": 82.45
+       "start": 81.44,
+       "end": 82.21
       }
      ]
     }
@@ -1639,8 +1639,8 @@
    "title": "Family",
    "titleAr": "العائلة",
    "src": "/books/a0/T2.mp3",
-   "duration": 90.0,
-   "hash": "e852a42b2117",
+   "duration": 92.3,
+   "hash": "7727c4f3302c",
    "sections": [
     {
      "heading": "Words",
@@ -1649,85 +1649,85 @@
        "speaker": null,
        "text": "family",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.14
+       "start": 0.4,
+       "end": 1.08
       },
       {
        "speaker": null,
        "text": "mother",
        "repeat": 2,
-       "start": 4.32,
-       "end": 5.08
+       "start": 3.97,
+       "end": 4.53
       },
       {
        "speaker": null,
        "text": "father",
        "repeat": 2,
-       "start": 7.97,
-       "end": 8.78
+       "start": 7.29,
+       "end": 7.99
       },
       {
        "speaker": null,
        "text": "brother",
        "repeat": 2,
-       "start": 11.84,
-       "end": 12.6
+       "start": 10.9,
+       "end": 11.53
       },
       {
        "speaker": null,
        "text": "sister",
        "repeat": 2,
-       "start": 15.26,
-       "end": 16.15
+       "start": 14.36,
+       "end": 15.09
       },
       {
        "speaker": null,
        "text": "baby",
        "repeat": 2,
-       "start": 19.21,
-       "end": 20.03
+       "start": 18.01,
+       "end": 18.74
       },
       {
        "speaker": null,
        "text": "grandmother",
        "repeat": 2,
-       "start": 23.04,
-       "end": 24.05
+       "start": 21.66,
+       "end": 22.6
       },
       {
        "speaker": null,
        "text": "grandfather",
        "repeat": 2,
-       "start": 27.24,
-       "end": 28.28
+       "start": 25.74,
+       "end": 26.68
       },
       {
        "speaker": null,
        "text": "child",
        "repeat": 2,
-       "start": 31.44,
-       "end": 32.27
+       "start": 29.82,
+       "end": 30.52
       },
       {
        "speaker": null,
        "text": "parents",
        "repeat": 2,
-       "start": 35.39,
-       "end": 36.28
+       "start": 33.43,
+       "end": 34.22
       },
       {
        "speaker": null,
        "text": "husband / wife",
        "repeat": 2,
-       "start": 39.53,
-       "end": 41.08
+       "start": 37.21,
+       "end": 38.83
       },
       {
        "speaker": null,
        "text": "friend",
        "repeat": 2,
-       "start": 44.67,
-       "end": 45.52
+       "start": 43.03,
+       "end": 43.71
       }
      ]
     },
@@ -1738,29 +1738,29 @@
        "speaker": null,
        "text": "my big family",
        "repeat": 2,
-       "start": 49.83,
-       "end": 51.03
+       "start": 47.8,
+       "end": 49.12
       },
       {
        "speaker": null,
        "text": "my little brother",
        "repeat": 2,
-       "start": 54.27,
-       "end": 55.45
+       "start": 52.7,
+       "end": 54.04
       },
       {
        "speaker": null,
        "text": "my older sister",
        "repeat": 2,
-       "start": 58.72,
-       "end": 60.02
+       "start": 57.66,
+       "end": 59.16
       },
       {
        "speaker": null,
        "text": "visit my parents",
        "repeat": 2,
-       "start": 63.35,
-       "end": 64.68
+       "start": 63.09,
+       "end": 64.54
       }
      ]
     },
@@ -1771,29 +1771,29 @@
        "speaker": null,
        "text": "This is my mother.",
        "repeat": 1,
-       "start": 69.04,
-       "end": 70.43
+       "start": 69.59,
+       "end": 70.96
       },
       {
        "speaker": null,
        "text": "I have two brothers.",
        "repeat": 1,
-       "start": 71.73,
-       "end": 73.18
+       "start": 72.46,
+       "end": 73.97
       },
       {
        "speaker": null,
        "text": "Do you have a sister?",
        "repeat": 1,
-       "start": 74.63,
-       "end": 76.0
+       "start": 75.64,
+       "end": 77.02
       },
       {
        "speaker": null,
        "text": "He's my friend.",
        "repeat": 1,
-       "start": 77.34,
-       "end": 78.55
+       "start": 78.55,
+       "end": 79.89
       }
      ]
     },
@@ -1804,29 +1804,29 @@
        "speaker": "A",
        "text": "Do you have brothers?",
        "repeat": 1,
-       "start": 81.08,
-       "end": 82.38
+       "start": 82.57,
+       "end": 84.11
       },
       {
        "speaker": "B",
        "text": "Yes, I have two brothers and one sister.",
        "repeat": 1,
-       "start": 82.85,
-       "end": 85.6
+       "start": 84.61,
+       "end": 87.38
       },
       {
        "speaker": "A",
        "text": "What's your mother's name?",
        "repeat": 1,
-       "start": 85.94,
-       "end": 87.3
+       "start": 87.88,
+       "end": 89.57
       },
       {
        "speaker": "B",
        "text": "Her name is Fatima.",
        "repeat": 1,
-       "start": 87.79,
-       "end": 89.41
+       "start": 90.07,
+       "end": 91.77
       }
      ]
     }
@@ -1837,8 +1837,8 @@
    "title": "My body",
    "titleAr": "جسمي",
    "src": "/books/a0/T3.mp3",
-   "duration": 84.6,
-   "hash": "886e0e8f9cde",
+   "duration": 84.9,
+   "hash": "0ef2e25fb3e7",
    "sections": [
     {
      "heading": "Words",
@@ -1847,85 +1847,85 @@
        "speaker": null,
        "text": "face",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.09
+       "start": 0.4,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "eye",
        "repeat": 2,
-       "start": 4.29,
-       "end": 4.83
+       "start": 3.79,
+       "end": 4.18
       },
       {
        "speaker": null,
        "text": "ear",
        "repeat": 2,
-       "start": 7.29,
-       "end": 8.0
+       "start": 6.76,
+       "end": 7.32
       },
       {
        "speaker": null,
        "text": "nose",
        "repeat": 2,
-       "start": 10.9,
-       "end": 11.78
+       "start": 10.07,
+       "end": 10.73
       },
       {
        "speaker": null,
        "text": "mouth",
        "repeat": 2,
-       "start": 14.93,
-       "end": 15.71
+       "start": 13.59,
+       "end": 14.21
       },
       {
        "speaker": null,
        "text": "tooth / teeth",
        "repeat": 2,
-       "start": 18.66,
-       "end": 19.98
+       "start": 17.03,
+       "end": 18.48
       },
       {
        "speaker": null,
        "text": "hair",
        "repeat": 2,
-       "start": 23.16,
-       "end": 23.88
+       "start": 22.33,
+       "end": 22.81
       },
       {
        "speaker": null,
        "text": "hand",
        "repeat": 2,
-       "start": 26.82,
-       "end": 27.6
+       "start": 25.49,
+       "end": 26.1
       },
       {
        "speaker": null,
        "text": "arm",
        "repeat": 2,
-       "start": 30.65,
-       "end": 31.38
+       "start": 28.91,
+       "end": 29.46
       },
       {
        "speaker": null,
        "text": "leg",
        "repeat": 2,
-       "start": 34.41,
-       "end": 35.16
+       "start": 32.22,
+       "end": 32.82
       },
       {
        "speaker": null,
        "text": "foot / feet",
        "repeat": 2,
-       "start": 38.2,
-       "end": 39.5
+       "start": 35.61,
+       "end": 37.0
       },
       {
        "speaker": null,
        "text": "heart",
        "repeat": 2,
-       "start": 42.75,
-       "end": 43.51
+       "start": 40.71,
+       "end": 41.33
       }
      ]
     },
@@ -1936,29 +1936,29 @@
        "speaker": null,
        "text": "brush your teeth",
        "repeat": 2,
-       "start": 47.65,
-       "end": 48.87
+       "start": 45.35,
+       "end": 46.63
       },
       {
        "speaker": null,
        "text": "wash your face",
        "repeat": 2,
-       "start": 51.97,
-       "end": 53.17
+       "start": 50.12,
+       "end": 51.27
       },
       {
        "speaker": null,
        "text": "long hair",
        "repeat": 2,
-       "start": 56.21,
-       "end": 57.2
+       "start": 54.62,
+       "end": 55.54
       },
       {
        "speaker": null,
        "text": "a broken arm",
        "repeat": 2,
-       "start": 60.43,
-       "end": 61.62
+       "start": 58.66,
+       "end": 59.96
       }
      ]
     },
@@ -1969,29 +1969,29 @@
        "speaker": null,
        "text": "My head hurts.",
        "repeat": 1,
-       "start": 66.23,
-       "end": 67.42
+       "start": 64.69,
+       "end": 65.97
       },
       {
        "speaker": null,
        "text": "I have black hair.",
        "repeat": 1,
-       "start": 68.74,
-       "end": 70.11
+       "start": 67.38,
+       "end": 68.79
       },
       {
        "speaker": null,
        "text": "Wash your hands.",
        "repeat": 1,
-       "start": 71.42,
-       "end": 72.62
+       "start": 70.33,
+       "end": 71.7
       },
       {
        "speaker": null,
        "text": "Touch your nose.",
        "repeat": 1,
-       "start": 73.94,
-       "end": 75.05
+       "start": 73.2,
+       "end": 74.5
       }
      ]
     },
@@ -2002,29 +2002,29 @@
        "speaker": "A",
        "text": "Are you OK?",
        "repeat": 1,
-       "start": 77.6,
-       "end": 78.66
+       "start": 77.13,
+       "end": 78.54
       },
       {
        "speaker": "B",
        "text": "No, my head hurts.",
        "repeat": 1,
-       "start": 79.06,
-       "end": 80.49
+       "start": 79.04,
+       "end": 80.47
       },
       {
        "speaker": "A",
        "text": "Drink some water and sleep.",
        "repeat": 1,
        "start": 80.97,
-       "end": 82.55
+       "end": 82.98
       },
       {
        "speaker": "B",
        "text": "Thank you.",
        "repeat": 1,
-       "start": 83.04,
-       "end": 84.12
+       "start": 83.48,
+       "end": 84.37
       }
      ]
     }
@@ -2035,8 +2035,8 @@
    "title": "Clothes",
    "titleAr": "الملابس",
    "src": "/books/a0/T4.mp3",
-   "duration": 88.7,
-   "hash": "31f7aa24b0b3",
+   "duration": 88.4,
+   "hash": "13ad91b83016",
    "sections": [
     {
      "heading": "Words",
@@ -2045,85 +2045,85 @@
        "speaker": null,
        "text": "shirt",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.06
+       "start": 0.4,
+       "end": 1.04
       },
       {
        "speaker": null,
        "text": "dress",
        "repeat": 2,
-       "start": 4.06,
-       "end": 4.86
+       "start": 3.88,
+       "end": 4.52
       },
       {
        "speaker": null,
        "text": "jeans",
        "repeat": 2,
-       "start": 7.91,
-       "end": 8.77
+       "start": 7.36,
+       "end": 8.11
       },
       {
        "speaker": null,
        "text": "jacket",
        "repeat": 2,
-       "start": 11.87,
-       "end": 12.74
+       "start": 11.05,
+       "end": 11.82
       },
       {
        "speaker": null,
        "text": "shoes",
        "repeat": 2,
-       "start": 15.68,
-       "end": 16.56
+       "start": 14.79,
+       "end": 15.43
       },
       {
        "speaker": null,
        "text": "socks",
        "repeat": 2,
-       "start": 19.72,
-       "end": 20.54
+       "start": 18.27,
+       "end": 18.89
       },
       {
        "speaker": null,
        "text": "cap",
        "repeat": 2,
-       "start": 23.64,
-       "end": 24.38
+       "start": 21.71,
+       "end": 22.26
       },
       {
        "speaker": null,
        "text": "scarf",
        "repeat": 2,
-       "start": 27.29,
-       "end": 28.14
+       "start": 25.02,
+       "end": 25.71
       },
       {
        "speaker": null,
        "text": "gloves",
        "repeat": 2,
-       "start": 31.23,
-       "end": 32.1
+       "start": 28.59,
+       "end": 29.27
       },
       {
        "speaker": null,
        "text": "glasses",
        "repeat": 2,
-       "start": 35.28,
-       "end": 36.28
+       "start": 32.15,
+       "end": 32.96
       },
       {
        "speaker": null,
        "text": "bag",
        "repeat": 2,
-       "start": 39.38,
-       "end": 40.16
+       "start": 35.97,
+       "end": 36.64
       },
       {
        "speaker": null,
        "text": "watch",
        "repeat": 2,
-       "start": 43.21,
-       "end": 44.03
+       "start": 39.5,
+       "end": 40.14
       }
      ]
     },
@@ -2134,29 +2134,29 @@
        "speaker": null,
        "text": "put on your shoes",
        "repeat": 2,
-       "start": 48.37,
-       "end": 49.65
+       "start": 44.18,
+       "end": 45.61
       },
       {
        "speaker": null,
        "text": "take off your jacket",
        "repeat": 2,
-       "start": 52.96,
-       "end": 54.35
+       "start": 49.41,
+       "end": 51.01
       },
       {
        "speaker": null,
        "text": "a new dress",
        "repeat": 2,
-       "start": 57.72,
-       "end": 58.78
+       "start": 55.17,
+       "end": 56.23
       },
       {
        "speaker": null,
        "text": "a pair of socks",
        "repeat": 2,
-       "start": 62.15,
-       "end": 63.39
+       "start": 59.5,
+       "end": 60.76
       }
      ]
     },
@@ -2167,29 +2167,29 @@
        "speaker": null,
        "text": "I'm wearing a jacket.",
        "repeat": 1,
-       "start": 67.95,
-       "end": 69.4
+       "start": 65.42,
+       "end": 66.98
       },
       {
        "speaker": null,
        "text": "I need new shoes.",
        "repeat": 1,
-       "start": 70.8,
-       "end": 72.14
+       "start": 68.69,
+       "end": 70.16
       },
       {
        "speaker": null,
        "text": "How much is this shirt?",
        "repeat": 1,
-       "start": 73.47,
-       "end": 74.96
+       "start": 71.78,
+       "end": 73.4
       },
       {
        "speaker": null,
        "text": "Is it my size?",
        "repeat": 1,
-       "start": 76.37,
-       "end": 77.6
+       "start": 75.19,
+       "end": 76.59
       }
      ]
     },
@@ -2200,29 +2200,29 @@
        "speaker": "A",
        "text": "How much is this jacket?",
        "repeat": 1,
-       "start": 80.12,
-       "end": 81.67
+       "start": 79.34,
+       "end": 81.22
       },
       {
        "speaker": "B",
        "text": "It's 150 riyals.",
        "repeat": 1,
-       "start": 82.19,
-       "end": 84.41
+       "start": 81.72,
+       "end": 83.77
       },
       {
        "speaker": "A",
        "text": "Do you have a small size?",
        "repeat": 1,
-       "start": 84.88,
-       "end": 86.36
+       "start": 84.27,
+       "end": 86.04
       },
       {
        "speaker": "B",
        "text": "Yes, here you are.",
        "repeat": 1,
-       "start": 86.88,
-       "end": 88.22
+       "start": 86.54,
+       "end": 87.88
       }
      ]
     }
@@ -2233,8 +2233,8 @@
    "title": "Food and drinks",
    "titleAr": "الطعام والمشروبات",
    "src": "/books/a0/T5.mp3",
-   "duration": 102.3,
-   "hash": "eb167480bcc5",
+   "duration": 100.4,
+   "hash": "2d7dd080c550",
    "sections": [
     {
      "heading": "Words",
@@ -2243,113 +2243,113 @@
        "speaker": null,
        "text": "bread",
        "repeat": 2,
-       "start": 0.29,
-       "end": 0.97
+       "start": 0.4,
+       "end": 1.05
       },
       {
        "speaker": null,
        "text": "rice",
        "repeat": 2,
-       "start": 3.59,
-       "end": 4.4
+       "start": 3.91,
+       "end": 4.59
       },
       {
        "speaker": null,
        "text": "egg",
        "repeat": 2,
-       "start": 7.53,
-       "end": 8.25
+       "start": 7.47,
+       "end": 8.05
       },
       {
        "speaker": null,
        "text": "cheese",
        "repeat": 2,
-       "start": 11.14,
-       "end": 11.99
+       "start": 10.83,
+       "end": 11.53
       },
       {
        "speaker": null,
        "text": "chicken",
        "repeat": 2,
-       "start": 15.13,
-       "end": 16.01
+       "start": 14.43,
+       "end": 15.14
       },
       {
        "speaker": null,
        "text": "meat",
        "repeat": 2,
-       "start": 19.18,
-       "end": 19.93
+       "start": 18.04,
+       "end": 18.67
       },
       {
        "speaker": null,
        "text": "fish",
        "repeat": 2,
-       "start": 22.94,
-       "end": 23.73
+       "start": 21.5,
+       "end": 22.12
       },
       {
        "speaker": null,
        "text": "salad",
        "repeat": 2,
-       "start": 26.8,
-       "end": 27.61
+       "start": 24.94,
+       "end": 25.6
       },
       {
        "speaker": null,
        "text": "soup",
        "repeat": 2,
-       "start": 30.64,
-       "end": 31.43
+       "start": 28.46,
+       "end": 29.09
       },
       {
        "speaker": null,
        "text": "sandwich",
        "repeat": 2,
-       "start": 34.38,
-       "end": 35.31
+       "start": 31.93,
+       "end": 32.87
       },
       {
        "speaker": null,
        "text": "cake",
        "repeat": 2,
-       "start": 38.57,
-       "end": 39.34
+       "start": 36.0,
+       "end": 36.59
       },
       {
        "speaker": null,
        "text": "water",
        "repeat": 2,
-       "start": 42.35,
-       "end": 43.17
+       "start": 39.37,
+       "end": 40.1
       },
       {
        "speaker": null,
        "text": "coffee",
        "repeat": 2,
-       "start": 46.23,
-       "end": 47.12
+       "start": 43.02,
+       "end": 43.72
       },
       {
        "speaker": null,
        "text": "tea",
        "repeat": 2,
-       "start": 50.17,
-       "end": 50.92
+       "start": 46.63,
+       "end": 47.2
       },
       {
        "speaker": null,
        "text": "milk",
        "repeat": 2,
-       "start": 53.79,
-       "end": 54.58
+       "start": 49.98,
+       "end": 50.58
       },
       {
        "speaker": null,
        "text": "juice",
        "repeat": 2,
-       "start": 57.6,
-       "end": 58.39
+       "start": 53.38,
+       "end": 54.06
       }
      ]
     },
@@ -2360,29 +2360,29 @@
        "speaker": null,
        "text": "a cup of coffee",
        "repeat": 2,
-       "start": 62.72,
-       "end": 63.97
+       "start": 58.14,
+       "end": 59.38
       },
       {
        "speaker": null,
        "text": "a glass of water",
        "repeat": 2,
-       "start": 67.26,
-       "end": 68.56
+       "start": 62.82,
+       "end": 64.39
       },
       {
        "speaker": null,
        "text": "chicken and rice",
        "repeat": 2,
-       "start": 71.89,
-       "end": 73.13
+       "start": 68.51,
+       "end": 69.83
       },
       {
        "speaker": null,
        "text": "have breakfast",
        "repeat": 2,
-       "start": 76.47,
-       "end": 77.63
+       "start": 73.41,
+       "end": 74.43
       }
      ]
     },
@@ -2393,29 +2393,29 @@
        "speaker": null,
        "text": "I'm hungry.",
        "repeat": 1,
-       "start": 82.09,
-       "end": 83.13
+       "start": 78.86,
+       "end": 80.01
       },
       {
        "speaker": null,
        "text": "Can I have a coffee, please?",
        "repeat": 1,
-       "start": 84.51,
-       "end": 86.27
+       "start": 81.41,
+       "end": 83.2
       },
       {
        "speaker": null,
        "text": "I like chicken.",
        "repeat": 1,
-       "start": 87.92,
-       "end": 89.11
+       "start": 85.17,
+       "end": 86.5
       },
       {
        "speaker": null,
        "text": "I don't like fish.",
        "repeat": 1,
-       "start": 90.5,
-       "end": 91.76
+       "start": 87.95,
+       "end": 89.38
       }
      ]
     },
@@ -2426,29 +2426,29 @@
        "speaker": "A",
        "text": "I'm hungry.",
        "repeat": 1,
-       "start": 94.26,
-       "end": 95.24
+       "start": 92.15,
+       "end": 93.39
       },
       {
        "speaker": "B",
        "text": "Me too. Do you like chicken?",
        "repeat": 1,
-       "start": 95.72,
-       "end": 97.69
+       "start": 93.89,
+       "end": 95.79
       },
       {
        "speaker": "A",
        "text": "Yes, I love chicken and rice.",
        "repeat": 1,
-       "start": 98.17,
-       "end": 100.22
+       "start": 96.29,
+       "end": 98.51
       },
       {
        "speaker": "B",
        "text": "Let's go!",
        "repeat": 1,
-       "start": 100.71,
-       "end": 101.76
+       "start": 99.01,
+       "end": 99.92
       }
      ]
     }
@@ -2459,8 +2459,8 @@
    "title": "Fruit and vegetables",
    "titleAr": "الفواكه والخضروات",
    "src": "/books/a0/T6.mp3",
-   "duration": 99.0,
-   "hash": "b0717949cb53",
+   "duration": 99.5,
+   "hash": "f24a1f79035d",
    "sections": [
     {
      "heading": "Words",
@@ -2469,99 +2469,99 @@
        "speaker": null,
        "text": "apple",
        "repeat": 2,
-       "start": 0.29,
-       "end": 1.1
+       "start": 0.4,
+       "end": 1.08
       },
       {
        "speaker": null,
        "text": "banana",
        "repeat": 2,
-       "start": 4.18,
-       "end": 5.11
+       "start": 3.97,
+       "end": 4.73
       },
       {
        "speaker": null,
        "text": "orange",
        "repeat": 2,
-       "start": 8.18,
-       "end": 9.02
+       "start": 7.7,
+       "end": 8.51
       },
       {
        "speaker": null,
        "text": "grapes",
        "repeat": 2,
-       "start": 11.95,
-       "end": 12.82
+       "start": 11.52,
+       "end": 12.23
       },
       {
        "speaker": null,
        "text": "watermelon",
        "repeat": 2,
-       "start": 15.94,
-       "end": 17.0
+       "start": 15.13,
+       "end": 16.11
       },
       {
        "speaker": null,
        "text": "strawberry",
        "repeat": 2,
-       "start": 20.32,
-       "end": 21.32
+       "start": 19.29,
+       "end": 20.13
       },
       {
        "speaker": null,
        "text": "mango",
        "repeat": 2,
-       "start": 24.61,
-       "end": 25.51
+       "start": 23.16,
+       "end": 23.99
       },
       {
        "speaker": null,
        "text": "lemon",
        "repeat": 2,
-       "start": 28.64,
-       "end": 29.47
+       "start": 27.02,
+       "end": 27.73
       },
       {
        "speaker": null,
        "text": "tomato",
        "repeat": 2,
-       "start": 32.55,
-       "end": 33.48
+       "start": 30.63,
+       "end": 31.46
       },
       {
        "speaker": null,
        "text": "potato",
        "repeat": 2,
-       "start": 36.4,
-       "end": 37.36
+       "start": 34.49,
+       "end": 35.41
       },
       {
        "speaker": null,
        "text": "carrot",
        "repeat": 2,
-       "start": 40.36,
-       "end": 41.18
+       "start": 38.53,
+       "end": 39.23
       },
       {
        "speaker": null,
        "text": "onion",
        "repeat": 2,
-       "start": 44.2,
-       "end": 45.02
+       "start": 42.14,
+       "end": 42.8
       },
       {
        "speaker": null,
        "text": "cucumber",
        "repeat": 2,
-       "start": 48.15,
-       "end": 49.11
+       "start": 45.66,
+       "end": 46.47
       },
       {
        "speaker": null,
        "text": "pepper",
        "repeat": 2,
-       "start": 52.22,
-       "end": 53.04
+       "start": 49.48,
+       "end": 50.1
       }
      ]
     },
@@ -2572,29 +2572,29 @@
        "speaker": null,
        "text": "a kilo of tomatoes",
        "repeat": 2,
-       "start": 57.17,
-       "end": 58.73
+       "start": 54.12,
+       "end": 55.87
       },
       {
        "speaker": null,
        "text": "fresh fruit",
        "repeat": 2,
-       "start": 62.39,
-       "end": 63.46
+       "start": 60.34,
+       "end": 61.34
       },
       {
        "speaker": null,
        "text": "orange juice",
        "repeat": 2,
-       "start": 66.55,
-       "end": 67.66
+       "start": 64.55,
+       "end": 65.65
       },
       {
        "speaker": null,
        "text": "a bunch of grapes",
        "repeat": 2,
-       "start": 70.84,
-       "end": 72.18
+       "start": 68.96,
+       "end": 70.33
       }
      ]
     },
@@ -2605,29 +2605,29 @@
        "speaker": null,
        "text": "I want three apples.",
        "repeat": 1,
-       "start": 76.65,
-       "end": 78.12
+       "start": 75.2,
+       "end": 76.78
       },
       {
        "speaker": null,
        "text": "Do you like grapes?",
        "repeat": 1,
-       "start": 79.53,
-       "end": 80.79
+       "start": 78.51,
+       "end": 79.83
       },
       {
        "speaker": null,
        "text": "Bananas are yellow.",
        "repeat": 1,
-       "start": 82.07,
-       "end": 83.41
+       "start": 81.29,
+       "end": 82.85
       },
       {
        "speaker": null,
        "text": "How much are the tomatoes?",
        "repeat": 1,
-       "start": 84.72,
-       "end": 86.42
+       "start": 84.56,
+       "end": 86.35
       }
      ]
     },
@@ -2638,29 +2638,29 @@
        "speaker": "A",
        "text": "Can I have three apples, please?",
        "repeat": 1,
-       "start": 89.13,
-       "end": 90.98
+       "start": 89.52,
+       "end": 91.68
       },
       {
        "speaker": "B",
        "text": "Here you are. Anything else?",
        "repeat": 1,
-       "start": 91.5,
-       "end": 93.43
+       "start": 92.18,
+       "end": 94.14
       },
       {
        "speaker": "A",
        "text": "Yes, one watermelon, please.",
        "repeat": 1,
-       "start": 93.96,
-       "end": 96.18
+       "start": 94.64,
+       "end": 96.8
       },
       {
        "speaker": "B",
        "text": "That's 15 riyals.",
        "repeat": 1,
-       "start": 96.62,
-       "end": 98.44
+       "start": 97.3,
+       "end": 99.04
       }
      ]
     }
@@ -2671,8 +2671,8 @@
    "title": "My home",
    "titleAr": "بيتي",
    "src": "/books/a0/T7.mp3",
-   "duration": 91.8,
-   "hash": "ad4c56f3e3d7",
+   "duration": 91.5,
+   "hash": "dc088c5a786e",
    "sections": [
     {
      "heading": "Words",
@@ -2681,99 +2681,99 @@
        "speaker": null,
        "text": "house",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.08
+       "start": 0.4,
+       "end": 1.02
       },
       {
        "speaker": null,
        "text": "door",
        "repeat": 2,
-       "start": 4.18,
-       "end": 4.93
+       "start": 3.84,
+       "end": 4.39
       },
       {
        "speaker": null,
        "text": "window",
        "repeat": 2,
-       "start": 7.8,
-       "end": 8.73
+       "start": 7.15,
+       "end": 7.85
       },
       {
        "speaker": null,
        "text": "bed",
        "repeat": 2,
-       "start": 11.8,
-       "end": 12.4
+       "start": 10.75,
+       "end": 11.34
       },
       {
        "speaker": null,
        "text": "chair",
        "repeat": 2,
-       "start": 14.87,
-       "end": 15.58
+       "start": 14.12,
+       "end": 14.63
       },
       {
        "speaker": null,
        "text": "sofa",
        "repeat": 2,
-       "start": 18.45,
-       "end": 19.35
+       "start": 17.34,
+       "end": 18.07
       },
       {
        "speaker": null,
        "text": "light",
        "repeat": 2,
-       "start": 22.43,
-       "end": 23.21
+       "start": 20.99,
+       "end": 21.59
       },
       {
        "speaker": null,
        "text": "TV",
        "repeat": 2,
-       "start": 26.18,
-       "end": 27.07
+       "start": 24.39,
+       "end": 25.2
       },
       {
        "speaker": null,
        "text": "kitchen",
        "repeat": 2,
-       "start": 30.17,
-       "end": 31.04
+       "start": 28.21,
+       "end": 28.94
       },
       {
        "speaker": null,
        "text": "bathroom",
        "repeat": 2,
-       "start": 34.28,
-       "end": 35.24
+       "start": 31.86,
+       "end": 32.71
       },
       {
        "speaker": null,
        "text": "key",
        "repeat": 2,
-       "start": 38.53,
-       "end": 39.25
+       "start": 35.77,
+       "end": 36.34
       },
       {
        "speaker": null,
        "text": "mirror",
        "repeat": 2,
-       "start": 42.05,
-       "end": 42.84
+       "start": 39.12,
+       "end": 39.76
       },
       {
        "speaker": null,
        "text": "clock",
        "repeat": 2,
-       "start": 45.87,
-       "end": 46.68
+       "start": 42.6,
+       "end": 43.23
       },
       {
        "speaker": null,
        "text": "basket",
        "repeat": 2,
-       "start": 49.71,
-       "end": 50.66
+       "start": 46.06,
+       "end": 46.93
       }
      ]
     },
@@ -2784,29 +2784,29 @@
        "speaker": null,
        "text": "open the door",
        "repeat": 2,
-       "start": 55.11,
-       "end": 56.15
+       "start": 51.21,
+       "end": 52.38
       },
       {
        "speaker": null,
        "text": "turn on the light",
        "repeat": 2,
-       "start": 59.11,
-       "end": 60.28
+       "start": 55.75,
+       "end": 56.95
       },
       {
        "speaker": null,
        "text": "watch TV",
        "repeat": 2,
-       "start": 63.52,
-       "end": 64.57
+       "start": 60.34,
+       "end": 61.52
       },
       {
        "speaker": null,
        "text": "go to bed",
        "repeat": 2,
-       "start": 67.52,
-       "end": 68.55
+       "start": 64.89,
+       "end": 65.89
       }
      ]
     },
@@ -2817,29 +2817,29 @@
        "speaker": null,
        "text": "Where is the key?",
        "repeat": 1,
-       "start": 72.74,
-       "end": 73.95
+       "start": 70.3,
+       "end": 71.62
       },
       {
        "speaker": null,
        "text": "There is a sofa in the room.",
        "repeat": 1,
-       "start": 75.29,
-       "end": 76.9
+       "start": 73.07,
+       "end": 74.84
       },
       {
        "speaker": null,
        "text": "Close the door, please.",
        "repeat": 1,
-       "start": 78.54,
-       "end": 80.05
+       "start": 76.79,
+       "end": 78.46
       },
       {
        "speaker": null,
        "text": "My bed is big.",
        "repeat": 1,
-       "start": 81.45,
-       "end": 82.71
+       "start": 80.29,
+       "end": 81.72
       }
      ]
     },
@@ -2850,29 +2850,29 @@
        "speaker": "A",
        "text": "Where is the key?",
        "repeat": 1,
-       "start": 85.2,
-       "end": 86.38
+       "start": 84.49,
+       "end": 85.94
       },
       {
        "speaker": "B",
        "text": "It's in the kitchen.",
        "repeat": 1,
-       "start": 86.79,
-       "end": 88.24
+       "start": 86.44,
+       "end": 87.87
       },
       {
        "speaker": "A",
        "text": "Thanks!",
        "repeat": 1,
-       "start": 88.73,
-       "end": 89.58
+       "start": 88.37,
+       "end": 89.5
       },
       {
        "speaker": "B",
        "text": "No problem.",
        "repeat": 1,
-       "start": 89.93,
-       "end": 91.2
+       "start": 90.0,
+       "end": 91.04
       }
      ]
     }
@@ -2883,8 +2883,8 @@
    "title": "School and work",
    "titleAr": "المدرسة والعمل",
    "src": "/books/a0/T8.mp3",
-   "duration": 95.6,
-   "hash": "a96f1d0e99a9",
+   "duration": 94.0,
+   "hash": "e69fa37bd491",
    "sections": [
     {
      "heading": "Words",
@@ -2893,99 +2893,99 @@
        "speaker": null,
        "text": "book",
        "repeat": 2,
-       "start": 0.29,
-       "end": 1.02
+       "start": 0.4,
+       "end": 0.93
       },
       {
        "speaker": null,
        "text": "notebook",
        "repeat": 2,
-       "start": 3.89,
-       "end": 4.82
+       "start": 3.66,
+       "end": 4.43
       },
       {
        "speaker": null,
        "text": "pen",
        "repeat": 2,
-       "start": 7.97,
-       "end": 8.71
+       "start": 7.39,
+       "end": 7.97
       },
       {
        "speaker": null,
        "text": "pencil",
        "repeat": 2,
-       "start": 11.66,
-       "end": 12.5
+       "start": 10.75,
+       "end": 11.51
       },
       {
        "speaker": null,
        "text": "backpack",
        "repeat": 2,
-       "start": 15.62,
-       "end": 16.61
+       "start": 14.48,
+       "end": 15.31
       },
       {
        "speaker": null,
        "text": "laptop",
        "repeat": 2,
-       "start": 19.77,
-       "end": 20.75
+       "start": 18.35,
+       "end": 19.09
       },
       {
        "speaker": null,
        "text": "phone",
        "repeat": 2,
-       "start": 23.9,
-       "end": 24.69
+       "start": 22.04,
+       "end": 22.64
       },
       {
        "speaker": null,
        "text": "paper",
        "repeat": 2,
-       "start": 27.72,
-       "end": 28.57
+       "start": 25.43,
+       "end": 26.1
       },
       {
        "speaker": null,
        "text": "scissors",
        "repeat": 2,
-       "start": 31.66,
-       "end": 32.58
+       "start": 28.96,
+       "end": 29.66
       },
       {
        "speaker": null,
        "text": "ruler",
        "repeat": 2,
-       "start": 35.86,
-       "end": 36.66
+       "start": 32.57,
+       "end": 33.29
       },
       {
        "speaker": null,
        "text": "calendar",
        "repeat": 2,
-       "start": 39.76,
-       "end": 40.66
+       "start": 36.22,
+       "end": 37.03
       },
       {
        "speaker": null,
        "text": "email",
        "repeat": 2,
-       "start": 43.73,
-       "end": 44.59
+       "start": 40.04,
+       "end": 40.7
       },
       {
        "speaker": null,
        "text": "file",
        "repeat": 2,
-       "start": 47.77,
-       "end": 48.54
+       "start": 43.56,
+       "end": 44.22
       },
       {
        "speaker": null,
        "text": "meeting",
        "repeat": 2,
-       "start": 51.63,
-       "end": 52.45
+       "start": 47.08,
+       "end": 47.85
       }
      ]
     },
@@ -2996,29 +2996,29 @@
        "speaker": null,
        "text": "open your book",
        "repeat": 2,
-       "start": 56.82,
-       "end": 58.0
+       "start": 52.02,
+       "end": 53.34
       },
       {
        "speaker": null,
        "text": "charge my phone",
        "repeat": 2,
-       "start": 61.27,
-       "end": 62.36
+       "start": 56.92,
+       "end": 58.2
       },
       {
        "speaker": null,
        "text": "write an email",
        "repeat": 2,
-       "start": 65.64,
-       "end": 66.74
+       "start": 61.69,
+       "end": 62.88
       },
       {
        "speaker": null,
        "text": "have a meeting",
        "repeat": 2,
-       "start": 69.86,
-       "end": 70.86
+       "start": 66.28,
+       "end": 67.39
       }
      ]
     },
@@ -3029,29 +3029,29 @@
        "speaker": null,
        "text": "Can I borrow a pen?",
        "repeat": 1,
-       "start": 75.17,
-       "end": 76.61
+       "start": 71.89,
+       "end": 73.43
       },
       {
        "speaker": null,
        "text": "My phone is in my bag.",
        "repeat": 1,
-       "start": 78.07,
-       "end": 79.66
+       "start": 75.12,
+       "end": 76.85
       },
       {
        "speaker": null,
        "text": "Open your book.",
        "repeat": 1,
-       "start": 81.15,
-       "end": 82.28
+       "start": 78.75,
+       "end": 80.11
       },
       {
        "speaker": null,
        "text": "Send me an email.",
        "repeat": 1,
-       "start": 83.61,
-       "end": 84.91
+       "start": 81.62,
+       "end": 82.9
       }
      ]
     },
@@ -3062,29 +3062,29 @@
        "speaker": "A",
        "text": "Can I borrow a pen?",
        "repeat": 1,
-       "start": 87.41,
-       "end": 88.72
+       "start": 85.5,
+       "end": 87.17
       },
       {
        "speaker": "B",
        "text": "Sure, here you are.",
        "repeat": 1,
-       "start": 89.17,
-       "end": 90.47
+       "start": 87.67,
+       "end": 88.97
       },
       {
        "speaker": "A",
        "text": "Thank you. And a notebook?",
        "repeat": 1,
-       "start": 90.97,
-       "end": 92.81
+       "start": 89.47,
+       "end": 91.33
       },
       {
        "speaker": "B",
        "text": "Sorry, I don't have one.",
        "repeat": 1,
-       "start": 93.25,
-       "end": 94.97
+       "start": 91.83,
+       "end": 93.49
       }
      ]
     }
@@ -3095,8 +3095,8 @@
    "title": "Animals",
    "titleAr": "الحيوانات",
    "src": "/books/a0/T9.mp3",
-   "duration": 92.3,
-   "hash": "a77337750520",
+   "duration": 90.4,
+   "hash": "ee54bfc0283d",
    "sections": [
     {
      "heading": "Words",
@@ -3105,99 +3105,99 @@
        "speaker": null,
        "text": "cat",
        "repeat": 2,
-       "start": 0.27,
-       "end": 1.01
+       "start": 0.4,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "dog",
        "repeat": 2,
-       "start": 3.88,
-       "end": 4.65
+       "start": 3.79,
+       "end": 4.38
       },
       {
        "speaker": null,
        "text": "bird",
        "repeat": 2,
-       "start": 7.66,
-       "end": 8.46
+       "start": 7.16,
+       "end": 7.84
       },
       {
        "speaker": null,
        "text": "fish",
        "repeat": 2,
-       "start": 11.39,
-       "end": 12.18
+       "start": 10.73,
+       "end": 11.34
       },
       {
        "speaker": null,
        "text": "horse",
        "repeat": 2,
-       "start": 15.26,
-       "end": 16.08
+       "start": 14.16,
+       "end": 14.78
       },
       {
        "speaker": null,
        "text": "camel",
        "repeat": 2,
-       "start": 19.17,
-       "end": 19.94
+       "start": 17.6,
+       "end": 18.3
       },
       {
        "speaker": null,
        "text": "cow",
        "repeat": 2,
-       "start": 22.96,
-       "end": 23.61
+       "start": 21.21,
+       "end": 21.72
       },
       {
        "speaker": null,
        "text": "sheep",
        "repeat": 2,
-       "start": 26.25,
-       "end": 27.03
+       "start": 24.42,
+       "end": 25.01
       },
       {
        "speaker": null,
        "text": "chicken",
        "repeat": 2,
-       "start": 29.99,
-       "end": 30.86
+       "start": 27.79,
+       "end": 28.49
       },
       {
        "speaker": null,
        "text": "lion",
        "repeat": 2,
-       "start": 34.03,
-       "end": 34.85
+       "start": 31.4,
+       "end": 32.08
       },
       {
        "speaker": null,
        "text": "monkey",
        "repeat": 2,
-       "start": 37.99,
-       "end": 38.95
+       "start": 34.96,
+       "end": 35.69
       },
       {
        "speaker": null,
        "text": "snake",
        "repeat": 2,
-       "start": 41.98,
-       "end": 42.8
+       "start": 38.61,
+       "end": 39.21
       },
       {
        "speaker": null,
        "text": "eagle",
        "repeat": 2,
-       "start": 45.87,
-       "end": 46.68
+       "start": 42.01,
+       "end": 42.71
       },
       {
        "speaker": null,
        "text": "butterfly",
        "repeat": 2,
-       "start": 49.79,
-       "end": 50.8
+       "start": 45.62,
+       "end": 46.47
       }
      ]
     },
@@ -3208,29 +3208,29 @@
        "speaker": null,
        "text": "a big camel",
        "repeat": 2,
-       "start": 55.29,
-       "end": 56.36
+       "start": 50.72,
+       "end": 51.83
       },
       {
        "speaker": null,
        "text": "a black cat",
        "repeat": 2,
-       "start": 59.57,
-       "end": 60.73
+       "start": 55.14,
+       "end": 56.15
       },
       {
        "speaker": null,
        "text": "feed the birds",
        "repeat": 2,
-       "start": 63.9,
-       "end": 65.1
+       "start": 59.35,
+       "end": 60.63
       },
       {
        "speaker": null,
        "text": "walk the dog",
        "repeat": 2,
-       "start": 68.37,
-       "end": 69.33
+       "start": 64.12,
+       "end": 65.23
       }
      ]
     },
@@ -3241,29 +3241,29 @@
        "speaker": null,
        "text": "I like cats.",
        "repeat": 1,
-       "start": 73.45,
-       "end": 74.65
+       "start": 69.73,
+       "end": 70.99
       },
       {
        "speaker": null,
        "text": "A camel is big.",
        "repeat": 1,
-       "start": 75.96,
-       "end": 77.3
+       "start": 72.39,
+       "end": 73.89
       },
       {
        "speaker": null,
        "text": "Do you have a pet?",
        "repeat": 1,
-       "start": 78.6,
-       "end": 79.92
+       "start": 75.53,
+       "end": 76.85
       },
       {
        "speaker": null,
        "text": "Birds can fly.",
        "repeat": 1,
-       "start": 81.24,
-       "end": 82.54
+       "start": 78.31,
+       "end": 79.65
       }
      ]
     },
@@ -3274,29 +3274,29 @@
        "speaker": "A",
        "text": "Do you have a pet?",
        "repeat": 1,
-       "start": 85.05,
-       "end": 86.23
+       "start": 82.33,
+       "end": 83.8
       },
       {
        "speaker": "B",
        "text": "Yes, I have a cat.",
        "repeat": 1,
-       "start": 86.68,
-       "end": 88.16
+       "start": 84.3,
+       "end": 85.86
       },
       {
        "speaker": "A",
        "text": "What color is it?",
        "repeat": 1,
-       "start": 88.61,
-       "end": 89.82
+       "start": 86.36,
+       "end": 87.85
       },
       {
        "speaker": "B",
        "text": "It's black and white.",
        "repeat": 1,
-       "start": 90.24,
-       "end": 91.69
+       "start": 88.35,
+       "end": 89.89
       }
      ]
     }
@@ -3307,8 +3307,8 @@
    "title": "Places in town",
    "titleAr": "أماكن في المدينة",
    "src": "/books/a0/T10.mp3",
-   "duration": 96.2,
-   "hash": "d2ea89c75531",
+   "duration": 95.8,
+   "hash": "dd5b5fa4c475",
    "sections": [
     {
      "heading": "Words",
@@ -3317,99 +3317,99 @@
        "speaker": null,
        "text": "school",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.09
+       "start": 0.4,
+       "end": 1.1
       },
       {
        "speaker": null,
        "text": "hospital",
        "repeat": 2,
-       "start": 4.03,
-       "end": 5.02
+       "start": 4.01,
+       "end": 4.88
       },
       {
        "speaker": null,
        "text": "bank",
        "repeat": 2,
-       "start": 8.36,
-       "end": 9.13
+       "start": 7.96,
+       "end": 8.6
       },
       {
        "speaker": null,
        "text": "shop",
        "repeat": 2,
-       "start": 12.09,
-       "end": 12.88
+       "start": 11.44,
+       "end": 11.97
       },
       {
        "speaker": null,
        "text": "mosque",
        "repeat": 2,
-       "start": 15.87,
-       "end": 16.72
+       "start": 14.7,
+       "end": 15.36
       },
       {
        "speaker": null,
        "text": "restaurant",
        "repeat": 2,
-       "start": 19.72,
-       "end": 20.72
+       "start": 18.23,
+       "end": 19.14
       },
       {
        "speaker": null,
        "text": "hotel",
        "repeat": 2,
-       "start": 23.76,
-       "end": 24.52
+       "start": 22.26,
+       "end": 23.05
       },
       {
        "speaker": null,
        "text": "park",
        "repeat": 2,
-       "start": 27.47,
-       "end": 28.24
+       "start": 26.04,
+       "end": 26.65
       },
       {
        "speaker": null,
        "text": "office",
        "repeat": 2,
-       "start": 31.19,
-       "end": 32.06
+       "start": 29.46,
+       "end": 30.18
       },
       {
        "speaker": null,
        "text": "pharmacy",
        "repeat": 2,
-       "start": 35.24,
-       "end": 36.22
+       "start": 33.11,
+       "end": 33.92
       },
       {
        "speaker": null,
        "text": "supermarket",
        "repeat": 2,
-       "start": 39.13,
-       "end": 40.31
+       "start": 36.93,
+       "end": 37.97
       },
       {
        "speaker": null,
        "text": "airport",
        "repeat": 2,
-       "start": 43.56,
-       "end": 44.29
+       "start": 41.22,
+       "end": 42.01
       },
       {
        "speaker": null,
        "text": "station",
        "repeat": 2,
-       "start": 46.98,
-       "end": 47.93
+       "start": 45.0,
+       "end": 45.76
       },
       {
        "speaker": null,
        "text": "museum",
        "repeat": 2,
-       "start": 51.21,
-       "end": 52.21
+       "start": 48.73,
+       "end": 49.76
       }
      ]
     },
@@ -3420,29 +3420,29 @@
        "speaker": null,
        "text": "go to school",
        "repeat": 2,
-       "start": 56.82,
-       "end": 57.93
+       "start": 54.18,
+       "end": 55.25
       },
       {
        "speaker": null,
        "text": "at the bank",
        "repeat": 2,
-       "start": 60.98,
-       "end": 61.99
+       "start": 58.51,
+       "end": 59.45
       },
       {
        "speaker": null,
        "text": "near the park",
        "repeat": 2,
-       "start": 65.2,
-       "end": 66.33
+       "start": 62.59,
+       "end": 63.68
       },
       {
        "speaker": null,
        "text": "in the hospital",
        "repeat": 2,
-       "start": 69.47,
-       "end": 70.67
+       "start": 66.97,
+       "end": 68.08
       }
      ]
     },
@@ -3453,29 +3453,29 @@
        "speaker": null,
        "text": "Where is the hospital?",
        "repeat": 1,
-       "start": 75.11,
-       "end": 76.54
+       "start": 72.59,
+       "end": 74.19
       },
       {
        "speaker": null,
        "text": "The bank is near the park.",
        "repeat": 1,
-       "start": 77.94,
-       "end": 79.57
+       "start": 75.95,
+       "end": 77.7
       },
       {
        "speaker": null,
        "text": "I go to the mosque.",
        "repeat": 1,
-       "start": 81.13,
-       "end": 82.47
+       "start": 79.62,
+       "end": 81.05
       },
       {
        "speaker": null,
        "text": "Is there a pharmacy here?",
        "repeat": 1,
-       "start": 83.8,
-       "end": 85.38
+       "start": 82.62,
+       "end": 84.33
       }
      ]
     },
@@ -3486,29 +3486,29 @@
        "speaker": "A",
        "text": "Excuse me, where is the pharmacy?",
        "repeat": 1,
-       "start": 88.12,
-       "end": 90.48
+       "start": 87.41,
+       "end": 89.79
       },
       {
        "speaker": "B",
        "text": "It's near the bank.",
        "repeat": 1,
-       "start": 90.9,
-       "end": 92.33
+       "start": 90.29,
+       "end": 91.66
       },
       {
        "speaker": "A",
        "text": "Thank you very much.",
        "repeat": 1,
-       "start": 92.82,
-       "end": 94.12
+       "start": 92.16,
+       "end": 93.74
       },
       {
        "speaker": "B",
        "text": "You're welcome.",
        "repeat": 1,
-       "start": 94.5,
-       "end": 95.68
+       "start": 94.24,
+       "end": 95.26
       }
      ]
     }
@@ -3519,8 +3519,8 @@
    "title": "Getting around",
    "titleAr": "المواصلات",
    "src": "/books/a0/T11.mp3",
-   "duration": 85.5,
-   "hash": "a16b9cad9c8e",
+   "duration": 83.9,
+   "hash": "e22b836c1d99",
    "sections": [
     {
      "heading": "Words",
@@ -3529,85 +3529,85 @@
        "speaker": null,
        "text": "car",
        "repeat": 2,
-       "start": 0.27,
-       "end": 0.99
+       "start": 0.4,
+       "end": 1.03
       },
       {
        "speaker": null,
        "text": "bus",
        "repeat": 2,
-       "start": 3.84,
-       "end": 4.61
+       "start": 3.86,
+       "end": 4.46
       },
       {
        "speaker": null,
        "text": "taxi",
        "repeat": 2,
-       "start": 7.63,
-       "end": 8.57
+       "start": 7.25,
+       "end": 8.02
       },
       {
        "speaker": null,
        "text": "train",
        "repeat": 2,
-       "start": 11.66,
-       "end": 12.5
+       "start": 10.99,
+       "end": 11.65
       },
       {
        "speaker": null,
        "text": "metro",
        "repeat": 2,
-       "start": 15.64,
-       "end": 16.53
+       "start": 14.51,
+       "end": 15.24
       },
       {
        "speaker": null,
        "text": "plane",
        "repeat": 2,
-       "start": 19.6,
-       "end": 20.43
+       "start": 18.16,
+       "end": 18.87
       },
       {
        "speaker": null,
        "text": "bike",
        "repeat": 2,
-       "start": 23.56,
-       "end": 24.32
+       "start": 21.77,
+       "end": 22.35
       },
       {
        "speaker": null,
        "text": "motorbike",
        "repeat": 2,
-       "start": 27.29,
-       "end": 28.3
+       "start": 25.12,
+       "end": 26.02
       },
       {
        "speaker": null,
        "text": "ship",
        "repeat": 2,
-       "start": 31.48,
-       "end": 32.22
+       "start": 29.11,
+       "end": 29.67
       },
       {
        "speaker": null,
        "text": "truck",
        "repeat": 2,
-       "start": 35.05,
-       "end": 35.84
+       "start": 32.43,
+       "end": 33.01
       },
       {
        "speaker": null,
        "text": "walk",
        "repeat": 2,
-       "start": 38.85,
-       "end": 39.6
+       "start": 35.78,
+       "end": 36.38
       },
       {
        "speaker": null,
        "text": "road",
        "repeat": 2,
-       "start": 42.48,
-       "end": 43.26
+       "start": 39.18,
+       "end": 39.8
       }
      ]
     },
@@ -3618,29 +3618,29 @@
        "speaker": null,
        "text": "by car",
        "repeat": 2,
-       "start": 47.43,
-       "end": 48.28
+       "start": 43.81,
+       "end": 44.6
       },
       {
        "speaker": null,
        "text": "take a taxi",
        "repeat": 2,
-       "start": 51.33,
-       "end": 52.51
+       "start": 47.59,
+       "end": 48.89
       },
       {
        "speaker": null,
        "text": "get on the bus",
        "repeat": 2,
-       "start": 55.88,
-       "end": 57.01
+       "start": 52.43,
+       "end": 53.54
       },
       {
        "speaker": null,
        "text": "on foot",
        "repeat": 2,
-       "start": 60.3,
-       "end": 61.24
+       "start": 56.85,
+       "end": 57.66
       }
      ]
     },
@@ -3651,29 +3651,29 @@
        "speaker": null,
        "text": "I go to work by car.",
        "repeat": 1,
-       "start": 65.51,
-       "end": 67.01
+       "start": 61.87,
+       "end": 63.53
       },
       {
        "speaker": null,
        "text": "I take the metro.",
        "repeat": 1,
-       "start": 68.51,
-       "end": 69.85
+       "start": 65.36,
+       "end": 66.83
       },
       {
        "speaker": null,
        "text": "Where is the bus stop?",
        "repeat": 1,
-       "start": 71.19,
-       "end": 72.62
+       "start": 68.45,
+       "end": 69.97
       },
       {
        "speaker": null,
        "text": "I walk to the shop.",
        "repeat": 1,
-       "start": 73.99,
-       "end": 75.36
+       "start": 71.63,
+       "end": 73.04
       }
      ]
     },
@@ -3684,29 +3684,29 @@
        "speaker": "A",
        "text": "How do you go to work?",
        "repeat": 1,
-       "start": 77.9,
-       "end": 79.14
+       "start": 75.79,
+       "end": 77.43
       },
       {
        "speaker": "B",
        "text": "I go by metro. And you?",
        "repeat": 1,
-       "start": 79.7,
-       "end": 81.71
+       "start": 77.93,
+       "end": 79.87
       },
       {
        "speaker": "A",
        "text": "I go by car.",
        "repeat": 1,
-       "start": 82.1,
-       "end": 83.22
+       "start": 80.37,
+       "end": 81.93
       },
       {
        "speaker": "B",
        "text": "Is it far?",
        "repeat": 1,
-       "start": 83.73,
-       "end": 84.9
+       "start": 82.43,
+       "end": 83.39
       }
      ]
     }
@@ -3717,8 +3717,8 @@
    "title": "Jobs",
    "titleAr": "الوظائف",
    "src": "/books/a0/T12.mp3",
-   "duration": 88.6,
-   "hash": "ff1ea1eca5e1",
+   "duration": 89.2,
+   "hash": "e3bbed00fc97",
    "sections": [
     {
      "heading": "Words",
@@ -3727,85 +3727,85 @@
        "speaker": null,
        "text": "teacher",
        "repeat": 2,
-       "start": 0.28,
+       "start": 0.4,
        "end": 1.13
       },
       {
        "speaker": null,
        "text": "doctor",
        "repeat": 2,
-       "start": 4.28,
-       "end": 5.18
+       "start": 4.05,
+       "end": 4.78
       },
       {
        "speaker": null,
        "text": "student",
        "repeat": 2,
-       "start": 8.22,
-       "end": 9.13
+       "start": 7.7,
+       "end": 8.53
       },
       {
        "speaker": null,
        "text": "police officer",
        "repeat": 2,
-       "start": 12.39,
-       "end": 13.55
+       "start": 11.57,
+       "end": 12.97
       },
       {
        "speaker": null,
        "text": "cook",
        "repeat": 2,
-       "start": 16.94,
-       "end": 17.67
+       "start": 16.73,
+       "end": 17.24
       },
       {
        "speaker": null,
        "text": "pilot",
        "repeat": 2,
-       "start": 20.57,
-       "end": 21.39
+       "start": 19.95,
+       "end": 20.65
       },
       {
        "speaker": null,
        "text": "engineer",
        "repeat": 2,
-       "start": 24.49,
-       "end": 25.42
+       "start": 23.55,
+       "end": 24.51
       },
       {
        "speaker": null,
        "text": "programmer",
        "repeat": 2,
-       "start": 28.61,
-       "end": 29.53
+       "start": 27.67,
+       "end": 28.57
       },
       {
        "speaker": null,
        "text": "mechanic",
        "repeat": 2,
-       "start": 32.65,
-       "end": 33.59
+       "start": 31.67,
+       "end": 32.48
       },
       {
        "speaker": null,
        "text": "farmer",
        "repeat": 2,
-       "start": 36.81,
-       "end": 37.64
+       "start": 35.49,
+       "end": 36.19
       },
       {
        "speaker": null,
        "text": "firefighter",
        "repeat": 2,
-       "start": 40.66,
-       "end": 41.67
+       "start": 39.1,
+       "end": 40.06
       },
       {
        "speaker": null,
        "text": "employee",
        "repeat": 2,
-       "start": 44.92,
-       "end": 45.93
+       "start": 43.22,
+       "end": 44.22
       }
      ]
     },
@@ -3816,29 +3816,29 @@
        "speaker": null,
        "text": "work in an office",
        "repeat": 2,
-       "start": 50.37,
-       "end": 51.69
+       "start": 48.62,
+       "end": 49.84
       },
       {
        "speaker": null,
        "text": "a good teacher",
        "repeat": 2,
-       "start": 54.92,
-       "end": 56.08
+       "start": 53.25,
+       "end": 54.51
       },
       {
        "speaker": null,
        "text": "see a doctor",
        "repeat": 2,
-       "start": 59.26,
-       "end": 60.37
+       "start": 57.97,
+       "end": 59.1
       },
       {
        "speaker": null,
        "text": "a new job",
        "repeat": 2,
-       "start": 63.67,
-       "end": 64.67
+       "start": 62.43,
+       "end": 63.58
       }
      ]
     },
@@ -3849,29 +3849,29 @@
        "speaker": null,
        "text": "I'm a teacher.",
        "repeat": 1,
-       "start": 69.12,
-       "end": 70.23
+       "start": 68.14,
+       "end": 69.29
       },
       {
        "speaker": null,
        "text": "What do you do?",
        "repeat": 1,
-       "start": 71.55,
-       "end": 72.65
+       "start": 70.69,
+       "end": 71.84
       },
       {
        "speaker": null,
        "text": "My brother is a doctor.",
        "repeat": 1,
-       "start": 74.0,
-       "end": 75.6
+       "start": 73.24,
+       "end": 74.97
       },
       {
        "speaker": null,
        "text": "I work in an office.",
        "repeat": 1,
-       "start": 77.25,
-       "end": 78.7
+       "start": 76.87,
+       "end": 78.4
       }
      ]
     },
@@ -3882,29 +3882,29 @@
        "speaker": "A",
        "text": "What do you do?",
        "repeat": 1,
-       "start": 81.35,
-       "end": 82.37
+       "start": 81.29,
+       "end": 82.55
       },
       {
        "speaker": "B",
        "text": "I'm an engineer. And you?",
        "repeat": 1,
-       "start": 82.93,
-       "end": 84.72
+       "start": 83.05,
+       "end": 84.97
       },
       {
        "speaker": "A",
        "text": "I'm a student.",
        "repeat": 1,
-       "start": 85.11,
-       "end": 86.18
+       "start": 85.47,
+       "end": 86.9
       },
       {
        "speaker": "B",
        "text": "Nice to meet you.",
        "repeat": 1,
-       "start": 86.67,
-       "end": 88.0
+       "start": 87.4,
+       "end": 88.68
       }
      ]
     }
@@ -3915,8 +3915,8 @@
    "title": "Weather and seasons",
    "titleAr": "الطقس والفصول",
    "src": "/books/a0/T13.mp3",
-   "duration": 85.5,
-   "hash": "684bff5f7fd5",
+   "duration": 81.9,
+   "hash": "4b8110aac825",
    "sections": [
     {
      "heading": "Words",
@@ -3925,85 +3925,85 @@
        "speaker": null,
        "text": "sunny",
        "repeat": 2,
-       "start": 0.27,
-       "end": 1.12
+       "start": 0.4,
+       "end": 1.04
       },
       {
        "speaker": null,
        "text": "cloudy",
        "repeat": 2,
-       "start": 4.14,
-       "end": 4.99
+       "start": 3.88,
+       "end": 4.61
       },
       {
        "speaker": null,
        "text": "rainy",
        "repeat": 2,
-       "start": 7.96,
-       "end": 8.79
+       "start": 7.53,
+       "end": 8.23
       },
       {
        "speaker": null,
        "text": "windy",
        "repeat": 2,
-       "start": 11.79,
-       "end": 12.65
+       "start": 11.14,
+       "end": 11.89
       },
       {
        "speaker": null,
        "text": "snow",
        "repeat": 2,
-       "start": 15.74,
-       "end": 16.52
+       "start": 14.83,
+       "end": 15.43
       },
       {
        "speaker": null,
        "text": "storm",
        "repeat": 2,
-       "start": 19.52,
-       "end": 20.38
+       "start": 18.23,
+       "end": 18.95
       },
       {
        "speaker": null,
        "text": "hot",
        "repeat": 2,
-       "start": 23.6,
-       "end": 24.34
+       "start": 21.88,
+       "end": 22.47
       },
       {
        "speaker": null,
        "text": "cold",
        "repeat": 2,
-       "start": 27.25,
-       "end": 28.06
+       "start": 25.27,
+       "end": 25.95
       },
       {
        "speaker": null,
        "text": "spring",
        "repeat": 2,
-       "start": 31.11,
-       "end": 31.98
+       "start": 28.84,
+       "end": 29.52
       },
       {
        "speaker": null,
        "text": "summer",
        "repeat": 2,
-       "start": 35.13,
-       "end": 35.92
+       "start": 32.4,
+       "end": 33.02
       },
       {
        "speaker": null,
        "text": "autumn",
        "repeat": 2,
-       "start": 38.96,
-       "end": 39.77
+       "start": 35.84,
+       "end": 36.54
       },
       {
        "speaker": null,
        "text": "winter",
        "repeat": 2,
-       "start": 42.95,
-       "end": 43.84
+       "start": 39.45,
+       "end": 40.17
       }
      ]
     },
@@ -4014,29 +4014,29 @@
        "speaker": null,
        "text": "a hot day",
        "repeat": 2,
-       "start": 48.14,
-       "end": 49.19
+       "start": 44.3,
+       "end": 45.26
       },
       {
        "speaker": null,
        "text": "a cold night",
        "repeat": 2,
-       "start": 52.44,
-       "end": 53.6
+       "start": 48.42,
+       "end": 49.59
       },
       {
        "speaker": null,
        "text": "in summer",
        "repeat": 2,
-       "start": 56.76,
-       "end": 57.69
+       "start": 52.97,
+       "end": 53.73
       },
       {
        "speaker": null,
        "text": "heavy rain",
        "repeat": 2,
-       "start": 60.72,
-       "end": 61.8
+       "start": 56.7,
+       "end": 57.64
       }
      ]
     },
@@ -4047,29 +4047,29 @@
        "speaker": null,
        "text": "It's hot today.",
        "repeat": 1,
-       "start": 66.39,
-       "end": 67.59
+       "start": 61.98,
+       "end": 63.28
       },
       {
        "speaker": null,
        "text": "It's raining.",
        "repeat": 1,
-       "start": 68.9,
-       "end": 69.91
+       "start": 64.71,
+       "end": 65.82
       },
       {
        "speaker": null,
        "text": "What's the weather like?",
        "repeat": 1,
-       "start": 71.3,
-       "end": 72.72
+       "start": 67.22,
+       "end": 68.65
       },
       {
        "speaker": null,
        "text": "I like winter.",
        "repeat": 1,
-       "start": 74.1,
-       "end": 75.28
+       "start": 70.22,
+       "end": 71.48
       }
      ]
     },
@@ -4080,29 +4080,29 @@
        "speaker": "A",
        "text": "What's the weather like today?",
        "repeat": 1,
-       "start": 77.82,
-       "end": 79.39
+       "start": 74.08,
+       "end": 75.87
       },
       {
        "speaker": "B",
        "text": "It's very hot.",
        "repeat": 1,
-       "start": 79.9,
-       "end": 81.25
+       "start": 76.37,
+       "end": 77.63
       },
       {
        "speaker": "A",
        "text": "Do you like summer?",
        "repeat": 1,
-       "start": 81.75,
-       "end": 82.88
+       "start": 78.13,
+       "end": 79.48
       },
       {
        "speaker": "B",
        "text": "No, I like winter.",
        "repeat": 1,
-       "start": 83.41,
-       "end": 84.86
+       "start": 79.98,
+       "end": 81.41
       }
      ]
     }
@@ -4113,8 +4113,8 @@
    "title": "Days and time",
    "titleAr": "الأيام والوقت",
    "src": "/books/a0/T14.mp3",
-   "duration": 95.1,
-   "hash": "d052acf83661",
+   "duration": 94.5,
+   "hash": "3aba54382f83",
    "sections": [
     {
      "heading": "Words",
@@ -4123,99 +4123,99 @@
        "speaker": null,
        "text": "Sunday",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.21
+       "start": 0.4,
+       "end": 1.23
       },
       {
        "speaker": null,
        "text": "Monday",
        "repeat": 2,
-       "start": 4.44,
-       "end": 5.37
+       "start": 4.26,
+       "end": 5.07
       },
       {
        "speaker": null,
        "text": "Tuesday",
        "repeat": 2,
-       "start": 8.6,
-       "end": 9.5
+       "start": 8.09,
+       "end": 8.94
       },
       {
        "speaker": null,
        "text": "Wednesday",
        "repeat": 2,
-       "start": 12.68,
-       "end": 13.64
+       "start": 11.99,
+       "end": 13.21
       },
       {
        "speaker": null,
        "text": "Thursday",
        "repeat": 2,
-       "start": 16.83,
-       "end": 17.77
+       "start": 16.62,
+       "end": 17.48
       },
       {
        "speaker": null,
        "text": "Friday",
        "repeat": 2,
-       "start": 20.96,
-       "end": 21.81
+       "start": 20.53,
+       "end": 21.36
       },
       {
        "speaker": null,
        "text": "Saturday",
        "repeat": 2,
-       "start": 24.92,
-       "end": 25.87
+       "start": 24.39,
+       "end": 25.25
       },
       {
        "speaker": null,
        "text": "morning",
        "repeat": 2,
-       "start": 29.07,
-       "end": 29.91
+       "start": 28.3,
+       "end": 29.05
       },
       {
        "speaker": null,
        "text": "afternoon",
        "repeat": 2,
-       "start": 32.99,
-       "end": 34.02
+       "start": 31.99,
+       "end": 33.04
       },
       {
        "speaker": null,
        "text": "evening",
        "repeat": 2,
-       "start": 37.4,
-       "end": 38.3
+       "start": 36.29,
+       "end": 37.01
       },
       {
        "speaker": null,
        "text": "night",
        "repeat": 2,
-       "start": 41.61,
-       "end": 42.38
+       "start": 39.94,
+       "end": 40.55
       },
       {
        "speaker": null,
        "text": "today",
        "repeat": 2,
-       "start": 45.21,
-       "end": 46.03
+       "start": 43.37,
+       "end": 44.03
       },
       {
        "speaker": null,
        "text": "tomorrow",
        "repeat": 2,
-       "start": 49.03,
-       "end": 49.86
+       "start": 46.9,
+       "end": 47.75
       },
       {
        "speaker": null,
        "text": "yesterday",
        "repeat": 2,
-       "start": 52.68,
-       "end": 53.71
+       "start": 50.8,
+       "end": 51.72
       }
      ]
     },
@@ -4226,29 +4226,29 @@
        "speaker": null,
        "text": "in the morning",
        "repeat": 2,
-       "start": 58.19,
-       "end": 59.21
+       "start": 56.04,
+       "end": 57.1
       },
       {
        "speaker": null,
        "text": "at night",
        "repeat": 2,
-       "start": 62.51,
-       "end": 63.44
+       "start": 60.37,
+       "end": 61.25
       },
       {
        "speaker": null,
        "text": "on Friday",
        "repeat": 2,
-       "start": 66.63,
-       "end": 67.66
+       "start": 64.32,
+       "end": 65.45
       },
       {
        "speaker": null,
        "text": "every day",
        "repeat": 2,
-       "start": 70.93,
-       "end": 71.95
+       "start": 68.78,
+       "end": 69.72
       }
      ]
     },
@@ -4259,29 +4259,29 @@
        "speaker": null,
        "text": "Today is Monday.",
        "repeat": 1,
-       "start": 76.45,
-       "end": 77.74
+       "start": 74.06,
+       "end": 75.51
       },
       {
        "speaker": null,
        "text": "What time is it?",
        "repeat": 1,
-       "start": 79.07,
-       "end": 80.27
+       "start": 77.11,
+       "end": 78.45
       },
       {
        "speaker": null,
        "text": "It's three o'clock.",
        "repeat": 1,
-       "start": 81.58,
-       "end": 82.85
+       "start": 79.93,
+       "end": 81.36
       },
       {
        "speaker": null,
        "text": "See you tomorrow.",
        "repeat": 1,
-       "start": 84.16,
-       "end": 85.35
+       "start": 82.93,
+       "end": 84.27
       }
      ]
     },
@@ -4292,29 +4292,29 @@
        "speaker": "A",
        "text": "What day is it today?",
        "repeat": 1,
-       "start": 87.93,
-       "end": 89.24
+       "start": 86.95,
+       "end": 88.64
       },
       {
        "speaker": "B",
        "text": "It's Thursday.",
        "repeat": 1,
-       "start": 89.75,
-       "end": 91.01
+       "start": 89.14,
+       "end": 90.25
       },
       {
        "speaker": "A",
        "text": "What time is it?",
        "repeat": 1,
-       "start": 91.47,
-       "end": 92.61
+       "start": 90.75,
+       "end": 92.22
       },
       {
        "speaker": "B",
        "text": "It's four o'clock.",
        "repeat": 1,
-       "start": 93.09,
-       "end": 94.44
+       "start": 92.72,
+       "end": 93.96
       }
      ]
     }
@@ -4325,8 +4325,8 @@
    "title": "Action words",
    "titleAr": "أفعال يومية",
    "src": "/books/a0/T15.mp3",
-   "duration": 101.7,
-   "hash": "6857ab966e98",
+   "duration": 97.1,
+   "hash": "83e7e3e0d2d7",
    "sections": [
     {
      "heading": "Words",
@@ -4335,113 +4335,113 @@
        "speaker": null,
        "text": "eat",
        "repeat": 2,
-       "start": 0.27,
-       "end": 0.99
+       "start": 0.4,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "drink",
        "repeat": 2,
-       "start": 3.89,
-       "end": 4.68
+       "start": 3.79,
+       "end": 4.43
       },
       {
        "speaker": null,
        "text": "sleep",
        "repeat": 2,
-       "start": 7.67,
-       "end": 8.47
+       "start": 7.27,
+       "end": 7.87
       },
       {
        "speaker": null,
        "text": "run",
        "repeat": 2,
-       "start": 11.53,
-       "end": 12.28
+       "start": 10.67,
+       "end": 11.31
       },
       {
        "speaker": null,
        "text": "read",
        "repeat": 2,
-       "start": 15.18,
-       "end": 15.96
+       "start": 14.15,
+       "end": 14.73
       },
       {
        "speaker": null,
        "text": "write",
        "repeat": 2,
-       "start": 18.93,
-       "end": 19.69
+       "start": 17.52,
+       "end": 18.11
       },
       {
        "speaker": null,
        "text": "listen",
        "repeat": 2,
-       "start": 22.66,
-       "end": 23.52
+       "start": 20.91,
+       "end": 21.64
       },
       {
        "speaker": null,
        "text": "speak",
        "repeat": 2,
-       "start": 26.7,
-       "end": 27.54
+       "start": 24.56,
+       "end": 25.2
       },
       {
        "speaker": null,
        "text": "cook",
        "repeat": 2,
-       "start": 30.73,
-       "end": 31.46
+       "start": 28.04,
+       "end": 28.55
       },
       {
        "speaker": null,
        "text": "swim",
        "repeat": 2,
-       "start": 34.38,
-       "end": 35.19
+       "start": 31.26,
+       "end": 31.88
       },
       {
        "speaker": null,
        "text": "work",
        "repeat": 2,
-       "start": 38.33,
-       "end": 39.13
+       "start": 34.69,
+       "end": 35.29
       },
       {
        "speaker": null,
        "text": "study",
        "repeat": 2,
-       "start": 42.2,
-       "end": 43.08
+       "start": 38.09,
+       "end": 38.79
       },
       {
        "speaker": null,
        "text": "wash",
        "repeat": 2,
-       "start": 46.13,
-       "end": 46.96
+       "start": 41.7,
+       "end": 42.29
       },
       {
        "speaker": null,
        "text": "buy",
        "repeat": 2,
-       "start": 50.04,
-       "end": 50.79
+       "start": 45.09,
+       "end": 45.65
       },
       {
        "speaker": null,
        "text": "call",
        "repeat": 2,
-       "start": 53.69,
-       "end": 54.42
+       "start": 48.4,
+       "end": 49.01
       },
       {
        "speaker": null,
        "text": "watch",
        "repeat": 2,
-       "start": 57.34,
-       "end": 58.17
+       "start": 51.82,
+       "end": 52.46
       }
      ]
     },
@@ -4452,29 +4452,29 @@
        "speaker": null,
        "text": "eat breakfast",
        "repeat": 2,
-       "start": 62.5,
-       "end": 63.72
+       "start": 56.5,
+       "end": 57.54
       },
       {
        "speaker": null,
        "text": "drink tea",
        "repeat": 2,
-       "start": 67.05,
-       "end": 68.07
+       "start": 60.79,
+       "end": 61.79
       },
       {
        "speaker": null,
        "text": "read a book",
        "repeat": 2,
-       "start": 71.2,
-       "end": 72.2
+       "start": 64.99,
+       "end": 65.97
       },
       {
        "speaker": null,
        "text": "call my mother",
        "repeat": 2,
-       "start": 75.37,
-       "end": 76.43
+       "start": 69.16,
+       "end": 70.14
       }
      ]
     },
@@ -4485,29 +4485,29 @@
        "speaker": null,
        "text": "I eat breakfast at seven.",
        "repeat": 1,
-       "start": 80.94,
-       "end": 82.66
+       "start": 74.52,
+       "end": 76.35
       },
       {
        "speaker": null,
        "text": "I drink coffee every day.",
        "repeat": 1,
-       "start": 84.38,
-       "end": 86.21
+       "start": 78.37,
+       "end": 80.23
       },
       {
        "speaker": null,
        "text": "I can swim.",
        "repeat": 1,
-       "start": 87.98,
-       "end": 89.07
+       "start": 82.27,
+       "end": 83.46
       },
       {
        "speaker": null,
        "text": "Let's go!",
        "repeat": 1,
-       "start": 90.41,
-       "end": 91.38
+       "start": 84.86,
+       "end": 85.74
       }
      ]
     },
@@ -4518,29 +4518,29 @@
        "speaker": "A",
        "text": "What do you do in the evening?",
        "repeat": 1,
-       "start": 93.91,
-       "end": 95.36
+       "start": 88.34,
+       "end": 90.09
       },
       {
        "speaker": "B",
        "text": "I read and watch TV.",
        "repeat": 1,
-       "start": 95.91,
-       "end": 97.72
+       "start": 90.59,
+       "end": 92.64
       },
       {
        "speaker": "A",
        "text": "Can you cook?",
        "repeat": 1,
-       "start": 98.12,
-       "end": 99.14
+       "start": 93.14,
+       "end": 94.42
       },
       {
        "speaker": "B",
        "text": "Yes, I can cook rice.",
        "repeat": 1,
-       "start": 99.58,
-       "end": 101.26
+       "start": 94.92,
+       "end": 96.58
       }
      ]
     }
@@ -4551,8 +4551,8 @@
    "title": "Describing things",
    "titleAr": "الصفات والأضداد",
    "src": "/books/a0/T16.mp3",
-   "duration": 102.0,
-   "hash": "1835e6104f49",
+   "duration": 100.1,
+   "hash": "b0e5e8b720c2",
    "sections": [
     {
      "heading": "Words",
@@ -4561,113 +4561,113 @@
        "speaker": null,
        "text": "big",
        "repeat": 2,
-       "start": 0.27,
-       "end": 1.01
+       "start": 0.4,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "small",
        "repeat": 2,
-       "start": 3.92,
-       "end": 4.73
+       "start": 3.79,
+       "end": 4.41
       },
       {
        "speaker": null,
        "text": "hot",
        "repeat": 2,
-       "start": 7.55,
-       "end": 8.29
+       "start": 7.23,
+       "end": 7.83
       },
       {
        "speaker": null,
        "text": "cold",
        "repeat": 2,
-       "start": 11.2,
-       "end": 12.01
+       "start": 10.63,
+       "end": 11.31
       },
       {
        "speaker": null,
        "text": "fast",
        "repeat": 2,
-       "start": 15.04,
-       "end": 15.9
+       "start": 14.19,
+       "end": 14.94
       },
       {
        "speaker": null,
        "text": "slow",
        "repeat": 2,
-       "start": 18.97,
-       "end": 19.77
+       "start": 17.89,
+       "end": 18.48
       },
       {
        "speaker": null,
        "text": "new",
        "repeat": 2,
-       "start": 22.88,
-       "end": 23.59
+       "start": 21.28,
+       "end": 21.88
       },
       {
        "speaker": null,
        "text": "old",
        "repeat": 2,
-       "start": 26.48,
-       "end": 27.27
+       "start": 24.67,
+       "end": 25.34
       },
       {
        "speaker": null,
        "text": "tall",
        "repeat": 2,
-       "start": 30.26,
-       "end": 30.99
+       "start": 28.2,
+       "end": 28.78
       },
       {
        "speaker": null,
        "text": "easy",
        "repeat": 2,
-       "start": 33.9,
-       "end": 34.72
+       "start": 31.56,
+       "end": 32.29
       },
       {
        "speaker": null,
        "text": "difficult",
        "repeat": 2,
-       "start": 37.77,
-       "end": 38.76
+       "start": 35.21,
+       "end": 36.05
       },
       {
        "speaker": null,
        "text": "good",
        "repeat": 2,
-       "start": 41.79,
-       "end": 42.53
+       "start": 39.08,
+       "end": 39.68
       },
       {
        "speaker": null,
        "text": "bad",
        "repeat": 2,
-       "start": 45.4,
-       "end": 46.18
+       "start": 42.47,
+       "end": 43.07
       },
       {
        "speaker": null,
        "text": "expensive",
        "repeat": 2,
-       "start": 49.11,
-       "end": 50.21
+       "start": 45.87,
+       "end": 46.76
       },
       {
        "speaker": null,
        "text": "cheap",
        "repeat": 2,
-       "start": 53.65,
-       "end": 54.43
+       "start": 49.86,
+       "end": 50.44
       },
       {
        "speaker": null,
        "text": "clean",
        "repeat": 2,
-       "start": 57.43,
-       "end": 58.24
+       "start": 53.23,
+       "end": 53.89
       }
      ]
     },
@@ -4678,29 +4678,29 @@
        "speaker": null,
        "text": "a big house",
        "repeat": 2,
-       "start": 62.55,
-       "end": 63.64
+       "start": 57.95,
+       "end": 58.93
       },
       {
        "speaker": null,
        "text": "a fast car",
        "repeat": 2,
-       "start": 66.96,
-       "end": 68.09
+       "start": 62.11,
+       "end": 63.28
       },
       {
        "speaker": null,
        "text": "very easy",
        "repeat": 2,
-       "start": 71.37,
-       "end": 72.42
+       "start": 66.66,
+       "end": 67.77
       },
       {
        "speaker": null,
        "text": "too expensive",
        "repeat": 2,
-       "start": 75.76,
-       "end": 77.0
+       "start": 71.08,
+       "end": 72.4
       }
      ]
     },
@@ -4711,29 +4711,29 @@
        "speaker": null,
        "text": "The car is fast.",
        "repeat": 1,
-       "start": 81.51,
-       "end": 82.79
+       "start": 77.18,
+       "end": 78.63
       },
       {
        "speaker": null,
        "text": "My room is small.",
        "repeat": 1,
-       "start": 84.12,
-       "end": 85.38
+       "start": 80.22,
+       "end": 81.63
       },
       {
        "speaker": null,
        "text": "This is easy.",
        "repeat": 1,
-       "start": 86.72,
-       "end": 87.87
+       "start": 83.18,
+       "end": 84.44
       },
       {
        "speaker": null,
        "text": "It's too expensive.",
        "repeat": 1,
-       "start": 89.24,
-       "end": 90.74
+       "start": 85.84,
+       "end": 87.42
       }
      ]
     },
@@ -4744,29 +4744,29 @@
        "speaker": "A",
        "text": "Is your new phone good?",
        "repeat": 1,
-       "start": 93.36,
-       "end": 94.72
+       "start": 90.35,
+       "end": 92.1
       },
       {
        "speaker": "B",
        "text": "Yes, it's fast, but it's expensive.",
        "repeat": 1,
-       "start": 95.18,
-       "end": 97.55
+       "start": 92.6,
+       "end": 95.29
       },
       {
        "speaker": "A",
        "text": "How much is it?",
        "repeat": 1,
-       "start": 97.91,
-       "end": 99.0
+       "start": 95.79,
+       "end": 97.2
       },
       {
        "speaker": "B",
        "text": "It's 3,000 riyals.",
        "repeat": 1,
-       "start": 99.43,
-       "end": 101.42
+       "start": 97.7,
+       "end": 99.58
       }
      ]
     }
@@ -4777,8 +4777,8 @@
    "title": "Feelings",
    "titleAr": "المشاعر",
    "src": "/books/a0/T17.mp3",
-   "duration": 84.4,
-   "hash": "558bcc027ef7",
+   "duration": 82.2,
+   "hash": "59bc6836553c",
    "sections": [
     {
      "heading": "Words",
@@ -4787,85 +4787,85 @@
        "speaker": null,
        "text": "happy",
        "repeat": 2,
-       "start": 0.28,
-       "end": 1.13
+       "start": 0.4,
+       "end": 1.06
       },
       {
        "speaker": null,
        "text": "sad",
        "repeat": 2,
-       "start": 4.13,
-       "end": 4.9
+       "start": 3.92,
+       "end": 4.54
       },
       {
        "speaker": null,
        "text": "angry",
        "repeat": 2,
-       "start": 7.85,
-       "end": 8.69
+       "start": 7.36,
+       "end": 8.04
       },
       {
        "speaker": null,
        "text": "tired",
        "repeat": 2,
-       "start": 11.79,
-       "end": 12.62
+       "start": 10.93,
+       "end": 11.61
       },
       {
        "speaker": null,
        "text": "hungry",
        "repeat": 2,
-       "start": 15.74,
-       "end": 16.61
+       "start": 14.49,
+       "end": 15.19
       },
       {
        "speaker": null,
        "text": "thirsty",
        "repeat": 2,
-       "start": 19.56,
-       "end": 20.54
+       "start": 18.1,
+       "end": 18.85
       },
       {
        "speaker": null,
        "text": "sick",
        "repeat": 2,
-       "start": 23.72,
-       "end": 24.47
+       "start": 21.79,
+       "end": 22.3
       },
       {
        "speaker": null,
        "text": "scared",
        "repeat": 2,
-       "start": 27.37,
-       "end": 28.23
+       "start": 25.01,
+       "end": 25.67
       },
       {
        "speaker": null,
        "text": "bored",
        "repeat": 2,
-       "start": 31.31,
-       "end": 31.99
+       "start": 28.53,
+       "end": 29.11
       },
       {
        "speaker": null,
        "text": "excited",
        "repeat": 2,
-       "start": 34.67,
-       "end": 35.62
+       "start": 31.9,
+       "end": 32.71
       },
       {
        "speaker": null,
        "text": "surprised",
        "repeat": 2,
-       "start": 38.83,
-       "end": 39.88
+       "start": 35.72,
+       "end": 36.61
       },
       {
        "speaker": null,
        "text": "calm",
        "repeat": 2,
-       "start": 43.05,
-       "end": 43.83
+       "start": 39.71,
+       "end": 40.35
       }
      ]
     },
@@ -4876,29 +4876,29 @@
        "speaker": null,
        "text": "very happy",
        "repeat": 2,
-       "start": 48.09,
-       "end": 49.22
+       "start": 44.39,
+       "end": 45.37
       },
       {
        "speaker": null,
        "text": "a bit tired",
        "repeat": 2,
-       "start": 52.48,
-       "end": 53.68
+       "start": 48.55,
+       "end": 49.7
       },
       {
        "speaker": null,
        "text": "feel sick",
        "repeat": 2,
-       "start": 56.94,
-       "end": 57.9
+       "start": 53.06,
+       "end": 53.91
       },
       {
        "speaker": null,
        "text": "so excited",
        "repeat": 2,
-       "start": 61.19,
-       "end": 62.27
+       "start": 56.96,
+       "end": 58.2
       }
      ]
     },
@@ -4909,29 +4909,29 @@
        "speaker": null,
        "text": "I'm tired.",
        "repeat": 1,
-       "start": 66.76,
-       "end": 67.82
+       "start": 62.84,
+       "end": 64.01
       },
       {
        "speaker": null,
        "text": "Are you OK?",
        "repeat": 1,
-       "start": 69.16,
-       "end": 70.28
+       "start": 65.41,
+       "end": 66.65
       },
       {
        "speaker": null,
        "text": "I'm happy today.",
        "repeat": 1,
-       "start": 71.62,
-       "end": 72.86
+       "start": 68.05,
+       "end": 69.5
       },
       {
        "speaker": null,
        "text": "Don't worry.",
        "repeat": 1,
-       "start": 74.18,
-       "end": 75.18
+       "start": 71.1,
+       "end": 72.18
       }
      ]
     },
@@ -4942,29 +4942,29 @@
        "speaker": "A",
        "text": "How are you today?",
        "repeat": 1,
-       "start": 77.68,
-       "end": 78.84
+       "start": 74.78,
+       "end": 76.34
       },
       {
        "speaker": "B",
        "text": "I'm tired.",
        "repeat": 1,
-       "start": 79.39,
-       "end": 80.49
+       "start": 76.84,
+       "end": 77.86
       },
       {
        "speaker": "A",
        "text": "Are you hungry?",
        "repeat": 1,
-       "start": 80.98,
-       "end": 82.06
+       "start": 78.36,
+       "end": 79.73
       },
       {
        "speaker": "B",
        "text": "Yes, and thirsty!",
        "repeat": 1,
-       "start": 82.44,
-       "end": 83.91
+       "start": 80.23,
+       "end": 81.72
       }
      ]
     }
@@ -4975,8 +4975,8 @@
    "title": "Free time",
    "titleAr": "وقت الفراغ",
    "src": "/books/a0/T18.mp3",
-   "duration": 96.4,
-   "hash": "5bbe32ac2f1e",
+   "duration": 94.5,
+   "hash": "542f17a83838",
    "sections": [
     {
      "heading": "Words",
@@ -4985,99 +4985,99 @@
        "speaker": null,
        "text": "football",
        "repeat": 2,
-       "start": 0.29,
-       "end": 1.23
+       "start": 0.4,
+       "end": 1.17
       },
       {
        "speaker": null,
        "text": "basketball",
        "repeat": 2,
-       "start": 4.27,
-       "end": 5.31
+       "start": 4.14,
+       "end": 5.07
       },
       {
        "speaker": null,
        "text": "tennis",
        "repeat": 2,
-       "start": 8.57,
-       "end": 9.42
+       "start": 8.21,
+       "end": 8.9
       },
       {
        "speaker": null,
        "text": "swimming",
        "repeat": 2,
-       "start": 12.61,
-       "end": 13.49
+       "start": 11.78,
+       "end": 12.48
       },
       {
        "speaker": null,
        "text": "cycling",
        "repeat": 2,
-       "start": 16.72,
-       "end": 17.63
+       "start": 15.39,
+       "end": 16.13
       },
       {
        "speaker": null,
        "text": "reading",
        "repeat": 2,
-       "start": 20.83,
-       "end": 21.68
+       "start": 19.08,
+       "end": 19.83
       },
       {
        "speaker": null,
        "text": "music",
        "repeat": 2,
-       "start": 24.93,
-       "end": 25.8
+       "start": 22.77,
+       "end": 23.52
       },
       {
        "speaker": null,
        "text": "games",
        "repeat": 2,
-       "start": 29.0,
-       "end": 29.89
+       "start": 26.47,
+       "end": 27.21
       },
       {
        "speaker": null,
        "text": "movies",
        "repeat": 2,
-       "start": 33.07,
-       "end": 33.98
+       "start": 30.16,
+       "end": 30.95
       },
       {
        "speaker": null,
        "text": "camping",
        "repeat": 2,
-       "start": 37.18,
-       "end": 38.09
+       "start": 33.94,
+       "end": 34.69
       },
       {
        "speaker": null,
        "text": "shopping",
        "repeat": 2,
-       "start": 41.25,
-       "end": 42.16
+       "start": 37.63,
+       "end": 38.29
       },
       {
        "speaker": null,
        "text": "travel",
        "repeat": 2,
-       "start": 45.18,
-       "end": 45.99
+       "start": 41.15,
+       "end": 41.86
       },
       {
        "speaker": null,
        "text": "photography",
        "repeat": 2,
-       "start": 49.09,
-       "end": 50.19
+       "start": 44.76,
+       "end": 45.7
       },
       {
        "speaker": null,
        "text": "drawing",
        "repeat": 2,
-       "start": 53.29,
-       "end": 54.09
+       "start": 48.84,
+       "end": 49.54
       }
      ]
     },
@@ -5088,29 +5088,29 @@
        "speaker": null,
        "text": "play football",
        "repeat": 2,
-       "start": 58.35,
-       "end": 59.42
+       "start": 53.65,
+       "end": 54.74
       },
       {
        "speaker": null,
        "text": "go shopping",
        "repeat": 2,
-       "start": 62.61,
-       "end": 63.65
+       "start": 58.02,
+       "end": 58.96
       },
       {
        "speaker": null,
        "text": "listen to music",
        "repeat": 2,
-       "start": 66.71,
-       "end": 68.07
+       "start": 62.1,
+       "end": 63.45
       },
       {
        "speaker": null,
        "text": "watch a movie",
        "repeat": 2,
-       "start": 71.3,
-       "end": 72.42
+       "start": 67.07,
+       "end": 68.2
       }
      ]
     },
@@ -5121,29 +5121,29 @@
        "speaker": null,
        "text": "I like football.",
        "repeat": 1,
-       "start": 76.79,
-       "end": 78.02
+       "start": 72.73,
+       "end": 74.07
       },
       {
        "speaker": null,
        "text": "I play games at night.",
        "repeat": 1,
-       "start": 79.37,
-       "end": 80.85
+       "start": 75.55,
+       "end": 77.19
       },
       {
        "speaker": null,
        "text": "Do you like reading?",
        "repeat": 1,
-       "start": 82.24,
-       "end": 83.5
+       "start": 79.0,
+       "end": 80.32
       },
       {
        "speaker": null,
        "text": "I love travel.",
        "repeat": 1,
-       "start": 84.8,
-       "end": 85.98
+       "start": 81.78,
+       "end": 83.1
       }
      ]
     },
@@ -5154,29 +5154,29 @@
        "speaker": "A",
        "text": "What do you do in your free time?",
        "repeat": 1,
-       "start": 88.52,
-       "end": 90.21
+       "start": 85.76,
+       "end": 87.83
       },
       {
        "speaker": "B",
        "text": "I play football. And you?",
        "repeat": 1,
-       "start": 90.74,
-       "end": 92.52
+       "start": 88.33,
+       "end": 90.39
       },
       {
        "speaker": "A",
        "text": "I like reading and travel.",
        "repeat": 1,
-       "start": 92.93,
-       "end": 94.5
+       "start": 90.89,
+       "end": 92.84
       },
       {
        "speaker": "B",
        "text": "Cool!",
        "repeat": 1,
-       "start": 95.0,
-       "end": 95.87
+       "start": 93.34,
+       "end": 94.04
       }
      ]
     }
@@ -5187,8 +5187,8 @@
    "title": "Your first 20 sentences",
    "titleAr": "أول 20 جملة",
    "src": "/books/a0/S.mp3",
-   "duration": 136.3,
-   "hash": "f6d3e7a58115",
+   "duration": 142.4,
+   "hash": "86ef980727f0",
    "sections": [
     {
      "heading": "Say each sentence",
@@ -5197,141 +5197,141 @@
        "speaker": null,
        "text": "Hello! My name is ___.",
        "repeat": 2,
-       "start": 0.3,
-       "end": 1.7
+       "start": 0.4,
+       "end": 3.09
       },
       {
        "speaker": null,
        "text": "I'm from ___.",
        "repeat": 2,
-       "start": 8.78,
-       "end": 9.64
+       "start": 9.55,
+       "end": 11.62
       },
       {
        "speaker": null,
        "text": "Nice to meet you.",
        "repeat": 2,
-       "start": 16.01,
-       "end": 17.26
+       "start": 16.78,
+       "end": 18.15
       },
       {
        "speaker": null,
        "text": "How are you? I'm fine, thanks.",
        "repeat": 2,
-       "start": 20.55,
-       "end": 22.61
+       "start": 21.81,
+       "end": 23.73
       },
       {
        "speaker": null,
        "text": "I don't understand.",
        "repeat": 2,
-       "start": 27.23,
-       "end": 28.57
+       "start": 28.57,
+       "end": 30.08
       },
       {
        "speaker": null,
        "text": "Can you repeat, please?",
        "repeat": 2,
-       "start": 32.04,
-       "end": 33.51
+       "start": 34.06,
+       "end": 35.68
       },
       {
        "speaker": null,
        "text": "Speak slowly, please.",
        "repeat": 2,
-       "start": 37.03,
-       "end": 38.55
+       "start": 39.89,
+       "end": 41.57
       },
       {
        "speaker": null,
        "text": "What does ___ mean?",
        "repeat": 2,
-       "start": 42.19,
-       "end": 45.18
+       "start": 45.91,
+       "end": 49.1
       },
       {
        "speaker": null,
        "text": "How do you say ___ in English?",
        "repeat": 2,
-       "start": 52.14,
-       "end": 55.44
+       "start": 56.58,
+       "end": 60.0
       },
       {
        "speaker": null,
        "text": "I'm learning English.",
        "repeat": 2,
-       "start": 63.14,
-       "end": 64.54
+       "start": 67.98,
+       "end": 69.39
       },
       {
        "speaker": null,
        "text": "I like ___.",
        "repeat": 2,
-       "start": 68.04,
-       "end": 68.94
+       "start": 73.14,
+       "end": 75.07
       },
       {
        "speaker": null,
        "text": "I don't like ___.",
        "repeat": 2,
-       "start": 75.44,
-       "end": 76.46
+       "start": 79.91,
+       "end": 82.24
       },
       {
        "speaker": null,
        "text": "I have ___.",
        "repeat": 2,
-       "start": 83.11,
-       "end": 84.0
+       "start": 87.94,
+       "end": 89.91
       },
       {
        "speaker": null,
        "text": "I want ___, please.",
        "repeat": 2,
-       "start": 90.41,
-       "end": 93.39
+       "start": 94.84,
+       "end": 98.04
       },
       {
        "speaker": null,
        "text": "Where is ___?",
        "repeat": 2,
-       "start": 100.61,
-       "end": 101.51
+       "start": 105.58,
+       "end": 107.59
       },
       {
        "speaker": null,
        "text": "How much is it?",
        "repeat": 2,
-       "start": 107.78,
-       "end": 108.94
+       "start": 112.61,
+       "end": 113.91
       },
       {
        "speaker": null,
        "text": "I'm hungry / tired / happy.",
        "repeat": 2,
-       "start": 112.12,
-       "end": 114.42
+       "start": 117.44,
+       "end": 119.77
       },
       {
        "speaker": null,
        "text": "Can I have ___?",
        "repeat": 2,
-       "start": 119.71,
-       "end": 120.74
+       "start": 125.45,
+       "end": 127.65
       },
       {
        "speaker": null,
        "text": "Excuse me.",
        "repeat": 2,
-       "start": 127.34,
-       "end": 128.49
+       "start": 133.08,
+       "end": 134.27
       },
       {
        "speaker": null,
        "text": "See you tomorrow!",
        "repeat": 2,
-       "start": 131.65,
-       "end": 132.84
+       "start": 137.67,
+       "end": 138.95
       }
      ]
     }
