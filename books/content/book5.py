@@ -20,9 +20,9 @@ BOOK = {
     "promise": "Twelve units for a confident B2: about 1,200 new words, the grammar of fluent speakers, and IELTS speaking in every unit.",
     "promise_ar": "اثنتا عشرة وحدة لمستوى B2 بثقة: نحو 1,200 كلمة جديدة، وقواعد المتحدثين بطلاقة، ومحادثة آيلتس في كل وحدة.",
     "outcomes": [
-        ("🗣️", "Discuss work, media, cities and society in detail", "تناقش العمل والإعلام والمدن والمجتمع بالتفصيل"),
-        ("🔍", "Speculate about the past and imagine other results", "تتوقّع ما حدث في الماضي وتتخيّل نتائج مختلفة"),
-        ("🎯", "Give organised IELTS answers at Band 6 and above", "تعطي إجابات آيلتس منظّمة بمستوى 6 فما فوق"),
+        ("🗣️", "Discuss work, media, cities and society", "تناقش العمل والإعلام والمدن والمجتمع"),
+        ("🔍", "Speculate about the past and the future", "تتوقّع ما حدث وتتخيّل ما سيحدث"),
+        ("🎯", "Give organised IELTS answers at Band 6+", "تعطي إجابات آيلتس منظّمة بمستوى 6 فأعلى"),
     ],
 }
 

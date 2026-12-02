@@ -56,6 +56,7 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `content/book4.py` | Book 4 content: 12 units of about 66 words, Stage 4 topics, `arabic="none"`, English grammar notes (`grammar.en`) |
 | `content/book5.py` | Book 5 content: 12 units of about 90 words, Stage 5 topics plus global issues and the mind |
 | `content/book6.py` | Book 6 content: 12 units of about 80 words, Stage 6 topics, C1 grammar (hedging, inversion, the subjunctive, ellipsis) and academic English |
+| `content/book7.py` | Book 7 content: 12 units of about 80 words, the ten Stage 7 topics plus media and truth and the IELTS exam itself (marking, paraphrase, describing data) |
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
@@ -76,22 +77,23 @@ The logo comes from the site (`public/brand/`).
 | 4 · Foundation | B1 → B1+ | 3,278 (795 new) | Done (104 pages) |
 | 5 · Development | B1+ → B2 | 4,354 (1,076 new) | Done (118 pages) |
 | 6 · Advanced | B2 → C1 | 5,314 (960 new) | Done (118 pages) |
-| 7 · Exam Mastery | C1 | ~6,500 | Not started |
+| 7 · Exam Mastery | C1 | 6,238 (924 new) | Done (114 pages) |
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Next task:** Book 7 (C1, "Exam Mastery") as `content/book7.py`, same format as `book6.py`,
-about 1,000 new words to reach ~6,500, following the platform's Stage 7 topics
-(`content/general/stage7.ts`). `arabic="none"`: only word meanings stay in Arabic, so goals, say,
-dialog and talk carry "-" in the Arabic field and each grammar box has an English note in `en`.
-The review groups units in threes, so a book with 10 or 11 units fails to build until it has 12. Books 3–7
-print an IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the examiner
-asks, then pauses for the answer).
+**Status:** all eight books are written. Next: record Books 6 and 7 (`audio.py --model DIR b6 b7`),
+then set the real site address in `content/site.json` and rebuild every book so the QR codes go live.
+Books 4–7 have `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk
+carry "-" in the Arabic field and each grammar box has an English note in `en`. The review groups
+units in threes, so a book with 10 or 11 units fails to build until it has 12. Books 3–7 print an
+IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the examiner asks,
+then pauses for the answer).
 
 Writing a book: `build_level.py` prints a note for every example that doesn't contain its word
 exactly (write the base form in the example) and lists words taught in an earlier book or unit:
 replace those so the new-word count is right. Units with more than 40 words get a third word page
-on their own. Inside Arabic text, write English phrases without parentheses around them and list
+on their own. The cover's promise and outcomes flow in one column above the footer: keep the promise
+to about two lines and each outcome short, or the column runs out of room. Inside Arabic text, write English phrases without parentheses around them and list
 them with «و» rather than long " / " lists, or the reading order breaks.
 
 The platform's own curriculum for the same stages is in `content/` at the repository root

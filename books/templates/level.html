@@ -96,14 +96,16 @@
     <div class="ar-title" lang="ar">{{ book.title_ar }}</div>
   </div>
   <div class="art">{% for p in book.cover_pics %}<span class="pic">{{ p }}</span>{% endfor %}</div>
+  <div class="lower">
   <div class="bottom">
     <div class="promise">{{ book.promise }}</div>
-    <div class="ar" lang="ar" style="font-size:13pt;margin-top:3mm">{{ book.promise_ar }}</div>
+    <div class="ar" lang="ar" style="font-size:12.5pt;margin-top:2.5mm">{{ book.promise_ar }}</div>
     <div class="chips"><span class="chip">{{ units|length }} units</span><span class="chip">{{ new_words }} new words</span><span class="chip">{{ total }} words in total</span><span class="chip">{{ partners }} word partners</span><span class="chip">Audio by QR code</span></div>
   </div>
   <div class="outcomes">
     <div class="oh">After this book you can</div>
     {% for p, en, ar in book.outcomes %}<div class="orow"><span class="pic">{{ p }}</span><span>{{ en }}</span><span lang="ar">{{ ar }}</span></div>{% endfor %}
+  </div>
   </div>
   <div class="foot"><span>Balbal Book {{ book.n }} · {{ book.level }}</span>{% if placeholder_links %}<span>Draft · audio links are placeholders</span>{% else %}<span class="mono">{{ book.audio_base|replace("https://", "") }}</span>{% endif %}</div>
 </div>

@@ -43,6 +43,14 @@ h3 { font-family: "Body", sans-serif; font-weight: 700; margin: 0; line-height: 
 .cover .orow { display: grid; grid-template-columns: 9mm 1fr 1fr; align-items: center; padding: 1.6mm 0; border-bottom: 1px solid var(--line); font-size: 11pt; }
 .cover .orow .pic { font-size: 15pt; }
 .cover .orow [lang="ar"] { font-size: 11pt; line-height: 1.4; }
+/* Level books: promise and outcomes flow in one column above the footer, so long text can't overlap. */
+.cover .lower { position: absolute; top: 172mm; bottom: 27mm; left: 20mm; right: 20mm; display: flex; flex-direction: column; }
+.cover .lower .bottom, .cover .lower .outcomes { position: static; }
+.cover .lower .promise { font-size: 13pt; max-width: 150mm; }
+.cover .lower .chips { margin-top: 5mm; gap: 2mm; flex-wrap: nowrap; }
+.cover .lower .chip { padding: 1.3mm 2.4mm; font-size: 9.5pt; white-space: nowrap; }
+.cover .lower .outcomes { margin-top: auto; padding-top: 4mm; }
+.cover .lower .orow { grid-template-columns: 9mm 1.15fr 1fr; padding: 1.2mm 0; }
 .cover .foot { position: absolute; bottom: 14mm; left: 20mm; right: 20mm; font-size: 9pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 3mm; display: flex; justify-content: space-between; }
 
 /* generic */

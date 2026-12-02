@@ -9,6 +9,7 @@ import b3 from "./b3.audio.json";
 import b4 from "./b4.audio.json";
 import b5 from "./b5.audio.json";
 import b6 from "./b6.audio.json";
+import b7 from "./b7.audio.json";
 
 export interface BookTrack {
   id: string;
@@ -24,4 +25,4 @@ export interface BookAudio {
   tracks: BookTrack[];
 }
 
-export const BOOK_AUDIO: Record<string, BookAudio> = { a0, b1, b2, b3, b4, b5, b6 };
+export const BOOK_AUDIO: Record<string, BookAudio> = { a0, b1, b2, b3, b4, b5, b6, b7 };

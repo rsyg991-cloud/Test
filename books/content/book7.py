@@ -17,11 +17,11 @@ BOOK = {
     "title_ar": "إتقان الاختبار", "arabic": "none", "prev_words": 5314,
     "audio_path": "/books/b7",  # audio page on the site; QR codes open <site>/books/b7#<unit>.<n>
     "cover_pics": ["⚖️", "🎤", "🔭", "📖", "🧑‍⚖️", "🧳", "🌅", "🎓", "🖼️", "🌍", "📰", "🏆"],
-    "promise": "Twelve units at C1: about 1,000 new words to reach 6,000+, precise grammar for complex ideas, and IELTS speaking at Band 7–8 in every unit.",
-    "promise_ar": "اثنتا عشرة وحدة بمستوى C1: نحو 1,000 كلمة جديدة لتتجاوز 6,000 كلمة، وقواعد دقيقة للأفكار المركّبة، ومحادثة آيلتس بمستوى 7 إلى 8 في كل وحدة.",
+    "promise": "Twelve C1 units: about 1,000 new words (6,000+ in all), precise grammar and IELTS speaking at Band 7–8.",
+    "promise_ar": "اثنتا عشرة وحدة بمستوى C1: نحو 1,000 كلمة جديدة، وقواعد دقيقة، ومحادثة آيلتس بمستوى متقدّم.",
     "outcomes": [
-        ("⚖️", "Argue, concede and persuade on complex issues", "تحاجّ وتتنازل وتُقنع في القضايا المركّبة"),
-        ("📖", "Understand long texts, talks and debates at C1", "تفهم النصوص والمحاضرات والمناظرات الطويلة بمستوى C1"),
+        ("⚖️", "Argue, concede and persuade", "تحاجّ وتتنازل وتُقنع"),
+        ("📖", "Follow long texts, talks and debates", "تفهم النصوص والمحاضرات والمناظرات الطويلة"),
         ("🏆", "Perform with confidence in the IELTS exam", "تؤدّي اختبار الآيلتس بثقة"),
     ],
 }
@@ -840,4 +840,807 @@ speaking=dict(
                points=["where it is", "how often you go there", "what you do there", "and explain why you feel you belong there"]),
     part3=["Why do people leave their home countries?", "What are the benefits of a multicultural society?",
            "Is it possible to belong to two countries?"])),
+# ─────────────────────────────────────────────── 7
+dict(id="goodlife", icon="🌅", title="The good life", ar="الحياة الطيبة",
+goals=[("I can discuss happiness, meaning and how to live well.", "-"),
+       ("I can compare precisely: the more… the more, nowhere near as, far, by far.", "-"),
+       ("I can distinguish between closely related ideas.", "-")],
+words="""
+🌱 | flourishing | الازدهار الإنساني | Aristotle wrote about human flourishing.
+🍰 | hedonism | مذهب اللذّة | Hedonism focuses on pleasure.
+😊 | life satisfaction | الرضا عن الحياة | Life satisfaction rises with age.
+🧭 | purpose in life | الهدف في الحياة | A purpose in life protects health.
+🔝 | self-actualisation | تحقيق الذات | Maslow placed self-actualisation at the top.
+😇 | virtue | فضيلة | Patience is a virtue.
+⚖️ | moderation | الاعتدال | Everything in moderation.
+🎯 | the golden mean | الوسط الذهبي | Courage is the golden mean between fear and recklessness.
+🍫 | indulgence | الانغماس في الملذّات | Chocolate is my only indulgence.
+⏳ | self-restraint | ضبط النفس | Self-restraint is a virtue.
+⚡ | instant gratification | الإشباع الفوري | Social media offers instant gratification.
+🏃 | hedonic treadmill | دوّامة اللذّة | Buying more puts us on a hedonic treadmill.
+🏡 | keep up with the Joneses | يجاري الآخرين في المظاهر | Don't try to keep up with the Joneses.
+⌚ | flashy | مبهرج | He drives a flashy car.
+💎 | flaunt | يتباهى بـ | Some people flaunt their wealth online.
+🧺 | pare down | يقلّص إلى الأساسيات | Pare down your possessions.
+🌿 | simple living | العيش البسيط | Simple living reduces stress.
+🪙 | careful with money | حريص في الإنفاق | My grandparents were careful with money.
+💰 | well-heeled | ميسور الحال | It's a well-heeled neighbourhood.
+🌾 | abundance | الوفرة | We live in an age of abundance.
+📉 | scarcity mindset | عقلية الندرة | A scarcity mindset makes people anxious.
+🍵 | savour | يتذوّق، يستمتع ببطء | Savour the moment.
+☮️ | inner peace | السلام الداخلي | Prayer gives me inner peace.
+🌊 | serenity | الصفاء والسكينة | The desert has a special serenity.
+⚖️ | equanimity | رباطة الجأش، الاتزان | She accepted the news with equanimity.
+🌧️ | adversity | الشدائد | Adversity builds character.
+😔 | hardship | المشقّة | They lived through great hardship.
+🤲 | solace | السلوى، العزاء | She found solace in her faith.
+🕌 | spirituality | الروحانية | Spirituality is part of a good life.
+❤️ | benevolence | الإحسان، الخيرية | Benevolence is a core value.
+🤝 | social ties | الروابط الاجتماعية | Strong social ties predict happiness.
+🧘 | solitude | العزلة الهادئة | Some solitude is healthy.
+🛋️ | leisure | وقت الفراغ، الترفيه | Leisure is not the same as laziness.
+🤔 | contemplation | التأمّل | Contemplation needs quiet.
+🔍 | introspection | التأمّل الذاتي | Too much introspection can be unhealthy.
+🪞 | authenticity | الأصالة، الصدق مع النفس | Authenticity means being true to yourself.
+✅ | live up to | يرقى إلى | He tried to live up to his father's name.
+😌 | tranquillity | الطمأنينة | The garden offers tranquillity.
+🏅 | a life well lived | حياة عِيشت بإحسان | His was a life well lived.
+❓ | the meaning of life | معنى الحياة | Philosophers debate the meaning of life.
+🏃 | pursuit of happiness | السعي وراء السعادة | The pursuit of happiness can make us unhappy.
+⏰ | quality time | وقت نوعي | Spend quality time with your family.
+🎁 | zest for life | حبّ الحياة والإقبال عليها | She has a real zest for life.
+🍃 | the simple pleasures | المُتع البسيطة | I enjoy the simple pleasures of life.
+🏆 | material success | النجاح المادي | Material success isn't everything.
+🙏 | counting your blessings | تَعداد النِّعَم | Counting your blessings improves mood.
+😟 | existential | وجودي | He's having an existential crisis.
+🌙 | transcendent | متسامٍ | Some experiences feel transcendent.
+🧠 | wellbeing economy | اقتصاد الرفاه | Some countries measure a wellbeing economy.
+📊 | gross national happiness | السعادة القومية الإجمالية | Bhutan measures gross national happiness.
+🔁 | diminishing returns | تناقص العوائد | Money brings diminishing returns.
+💸 | beyond a certain point | بعد حدّ معيّن | Beyond a certain point, money doesn't help.
+⚖️ | trade off | يقايض | People trade off time for money.
+🎢 | fleeting | عابر، زائل | Pleasure is fleeting.
+🌳 | lasting | دائم | Meaning brings lasting happiness.
+💫 | elusive | بعيد المنال | Happiness can be elusive.
+🧩 | intertwined | متشابك | Health and happiness are intertwined.
+🔀 | distinguish between | يميّز بين | We must distinguish between pleasure and meaning.
+🔗 | overlap | يتداخل | Happiness and meaning overlap.
+🎯 | at odds with | متعارض مع | His lifestyle is at odds with his values.
+🫶 | selflessness | نكران الذات | Selflessness is admired everywhere.
+🍽️ | gluttony | الشراهة | Gluttony is one of the old vices.
+🐢 | slow living | العيش ببطء | Slow living is a reaction to stress.
+🏞️ | being in nature | التواجد في الطبيعة | Being in nature lowers stress.
+🧑‍🤝‍🧑 | neighbourliness | حُسن الجوار | Neighbourliness is disappearing in big cities.
+🌍 | pay it forward | يردّ المعروف لغيره | Help others and pay it forward.
+🎨 | pastime | هواية، تسلية | Fishing is his favourite pastime.
+😴 | rest and recuperation | الراحة والاستجمام | You need rest and recuperation.
+🧾 | the more | كلّما زاد | The more you give, the more you receive.
+📏 | nothing like as | ليس قريبًا أبدًا من | Money is nothing like as important as health.
+📈 | a great deal | كثيرًا جدًا | Life is a great deal better now.
+🏆 | by far | بفارق كبير | It's by far the best decision I've made.
+🟰 | every bit as | بالقدر نفسه تمامًا | Rest is every bit as important as work.
+📉 | not nearly as | ليس بالقدر نفسه إطلاقًا | It's not nearly as hard as you think.
+✌️ | twice as | ضعف | She's twice as happy since she moved.
+🔼 | infinitely | بكثير جدًا، بلا حدود | Health is infinitely more valuable than money.
+➖ | marginally | بشكل طفيف | Richer people are only marginally happier.
+""",
+partners="""
+human flourishing | الازدهار الإنساني
+peace of mind | راحة البال
+quality time | وقت نوعي
+the simple pleasures | المتع البسيطة
+diminishing returns | تناقص العوائد
+live up to expectations | يرقى إلى التوقعات
+find solace in | يجد السلوى في
+at odds with | متعارض مع
+"""
+,
+grammar=dict(title="Precise comparison", ar="-",
+en="Make comparisons exact. Big difference: far / much / considerably / a great deal + comparative (far more important); by far + superlative (by far the best). Small difference: slightly / marginally / a little (marginally happier). No difference: every bit as… as, just as… as. Large negative: nowhere near as / not nearly as… as. Change together: The more you give, the happier you become.",
+rows=[("Big gap", "far / considerably + comparative", "Health is far more valuable."), ("Small gap", "marginally / slightly + comparative", "It's slightly cheaper."),
+      ("Equal", "every bit as / just as … as", "Rest is every bit as vital as work."), ("Parallel change", "The + comparative…, the + comparative…", "The older I get, the calmer I feel.")],
+practice="""
+Money is ___ near as important as health. | nowhere
+It's ___ far the best decision I've made. | by
+Rest is every ___ as important as work. | bit
+The more you give, the ___ you receive. | more
+Richer people are only ___ happier. (a small difference) | marginally
+"""),
+say="""
+Beyond a certain point, money brings diminishing returns. | -
+The more time I spend in nature, the calmer I feel. | -
+Pleasure is fleeting, but meaning is lasting. | -
+Friendship is far more important than material success. | -
+Rest is every bit as important as hard work. | -
+We need to distinguish between pleasure and a sense of purpose. | -
+""",
+dialog="""
+A | Do you think money makes people happy? | -
+B | Up to a point. Beyond that, there are diminishing returns. | -
+A | So what matters most? | -
+B | Social ties, by far. People with close friends are considerably happier. | -
+A | And having a purpose? | -
+B | That's every bit as important. Pleasure is fleeting; meaning is lasting. | -
+""",
+talk=[("What does a good life mean to you?", "-", "For me, a good life is ___."),
+      ("Compare happiness now and ten years ago.", "-", "I'm considerably ___ than ___."),
+      ("Is minimalism a good idea?", "-", "The less you own, the ___."),
+      ("Is pleasure the same as meaning?", "-", "We must distinguish between ___ and ___.")],
+challenge=("Talk for 60 seconds about what makes a good life. Use far / by far, nowhere near as, every bit as and the more… the more.", "-"),
+speaking=dict(
+    part1=["What makes you happy?", "Do you prefer a busy or a quiet life?",
+           "How do you relax?", "Do you spend enough time with your family?"],
+    part2=dict(topic="Describe a time when you felt truly content.",
+               points=["when it was", "where you were", "who you were with", "and explain why you felt so content"]),
+    part3=["Are people today happier than in the past?", "Can governments make people happier?",
+           "Is it selfish to pursue your own happiness?"])),
+
+# ─────────────────────────────────────────────── 8
+dict(id="education", icon="🎓", title="Education and merit", ar="التعليم والجدارة",
+goals=[("I can discuss fairness in education, exams and opportunity.", "-"),
+       ("I can express wishes and regrets: I wish, if only, it's high time, would rather.", "-"),
+       ("I can argue about talent, effort and privilege.", "-")],
+words="""
+🏅 | on merit | على أساس الجدارة | Places are awarded on merit.
+📝 | entrance exam | اختبار القبول | She passed the entrance exam.
+📊 | standardised testing | الاختبارات المعيارية | Standardised testing is controversial.
+🧠 | aptitude test | اختبار القدرات | The aptitude test measures reasoning.
+🚪 | admissions | القبول | University admissions are competitive.
+🏫 | selective school | مدرسة انتقائية | It's a selective school.
+🔀 | mixed-ability | متفاوت المستويات | Mixed-ability classes are harder to teach.
+🌟 | gifted and talented | الموهوبون والمتفوّقون | Mawhiba supports gifted and talented students.
+👑 | privilege | الامتياز | Privilege isn't always visible.
+😟 | disadvantaged | محروم، من فئة أقلّ حظًا | Disadvantaged pupils need more support.
+🏟️ | level playing field | تكافؤ الفرص | Exams should create a level playing field.
+🟰 | equal opportunity | تكافؤ الفرص | We believe in equal opportunity.
+🎯 | quota | حصّة | The university has a quota for rural students.
+💼 | tutoring industry | صناعة الدروس الخصوصية | The tutoring industry is booming.
+👩‍🏫 | private tutor | مدرّس خصوصي | Many families hire a private tutor.
+📚 | cramming | الحفظ المكثّف قبل الاختبار | Cramming doesn't lead to real learning.
+🧩 | holistic education | التعليم الشمولي | Holistic education develops the whole person.
+🎓 | credential | مؤهّل، شهادة | A degree is just one credential.
+📈 | grade inflation | تضخّم الدرجات | Grade inflation makes top grades meaningless.
+🧾 | honour code | ميثاق الشرف | Students sign an honour code.
+🤫 | contract cheating | الغشّ التعاقدي (شراء الأعمال) | Contract cheating is a growing problem.
+✅ | accreditation | الاعتماد الأكاديمي | The programme has international accreditation.
+📋 | league table | جدول الترتيب | The school is top of the league table.
+🏛️ | prestigious | مرموق | It's a prestigious university.
+🎓 | elite university | جامعة نخبوية | She got into an elite university.
+👥 | alumni | الخرّيجون | The alumni donate generously.
+🧾 | means-tested | حسب الدخل | The grant is means-tested.
+🆓 | tuition-free | بلا رسوم دراسية | Public universities are tuition-free.
+💳 | student debt | ديون الطلاب | Student debt is a crisis in the US.
+🚪 | dropout rate | نسبة التسرّب | The dropout rate has fallen.
+📉 | attainment gap | فجوة التحصيل | The attainment gap between rich and poor is wide.
+😕 | underachieve | يحقّق أقلّ من قدراته | Bright boys often underachieve.
+🏃 | overachiever | متفوّق بإفراط | She's an overachiever.
+🌸 | late bloomer | من يتألّق متأخرًا | Einstein was a late bloomer.
+💎 | innate ability | قدرة فطرية | Is talent an innate ability?
+🧬 | nature versus nurture | الوراثة مقابل البيئة | It's the old nature versus nurture debate.
+🌱 | fixed mindset | العقلية الثابتة | A fixed mindset limits learning.
+💪 | tenacity | الإصرار | Tenacity matters more than IQ.
+🏋️ | stick at it | يثابر عليه | If you stick at it, you'll improve.
+🧮 | IQ | معدّل الذكاء | IQ tests measure only some skills.
+🧠 | cognitive ability | القدرة المعرفية | Sleep improves cognitive ability.
+🚀 | fast-track | مسار سريع | She's on the fast-track programme.
+🎯 | setting by ability | التجميع حسب القدرة | Setting by ability is common in maths.
+🏠 | home-schooling | التعليم المنزلي | Home-schooling is growing.
+🌐 | blended learning | التعلّم المدمج | Blended learning combines online and classroom work.
+🎓 | gap year | سنة فاصلة | He took a gap year before university.
+🏆 | valedictorian | الأول على الدفعة | She was the valedictorian.
+🎖️ | with honours | مع مرتبة الشرف | He graduated with honours.
+🧾 | grade point average | المعدّل التراكمي | His grade point average is 3.9.
+✉️ | personal statement | خطاب الدافع الشخصي | Write a strong personal statement.
+✉️ | letter of recommendation | خطاب توصية | I need a letter of recommendation.
+📅 | deferred | مؤجَّل | Her place was deferred for a year.
+🧑‍🎓 | first-generation student | طالب من أول جيل جامعي | He's a first-generation student.
+🏫 | rural school | مدرسة ريفية | A rural school often lacks resources.
+👨‍👩‍👧 | parental involvement | مشاركة الوالدين | Parental involvement improves results.
+🔑 | gatekeeping | التحكّم في الوصول | Exams act as gatekeeping.
+📚 | curriculum reform | إصلاح المناهج | Curriculum reform takes years.
+🧑‍🏫 | pedagogy | علم التربية، أسلوب التدريس | Modern pedagogy focuses on the learner.
+🎯 | learning outcomes | نواتج التعلّم | Every course lists its learning outcomes.
+📝 | formative assessment | التقويم التكويني | Formative assessment guides learning.
+🏁 | summative assessment | التقويم الختامي | The final exam is a summative assessment.
+🤝 | peer tutoring | التعليم بالأقران | Peer tutoring helps both students.
+🧒 | early years | مرحلة الطفولة المبكرة | The early years shape everything.
+🎓 | brain drain | هجرة العقول | Poor countries suffer brain drain.
+⏳ | late starter | من بدأ متأخرًا | I was a late starter in English.
+🙏 | wish I'd | ليتني | I wish I'd studied harder.
+😔 | looking back | بالنظر إلى الماضي | Looking back, I should have studied medicine.
+⏰ | it's high time | آن الأوان | It's high time schools changed.
+🤔 | would rather | يفضّل أن | I'd rather you didn't use your phone in class. I would rather study alone.
+💭 | wish someone would | ليت أحدًا (تذمّر) | I wish someone would fix the air conditioning.
+🔄 | kick myself | ألوم نفسي بشدّة | I could kick myself for missing it.
+😮‍💨 | it's about time | حان الوقت | It's about time exams were reformed.
+""",
+partners="""
+a level playing field | تكافؤ الفرص
+equal opportunity | تكافؤ الفرص
+grade inflation | تضخّم الدرجات
+the attainment gap | فجوة التحصيل
+a late bloomer | من يتألّق متأخرًا
+nature versus nurture | الوراثة مقابل البيئة
+take a gap year | يأخذ سنة فاصلة
+graduate with honours | يتخرّج مع مرتبة الشرف
+"""
+,
+grammar=dict(title="Wishes, regrets and preferences", ar="-",
+en="Use wish / if only + past simple for a present situation you want to be different: I wish I spoke French. Use wish / if only + past perfect for past regrets: If only I had studied harder. Use wish + would to complain about other people's behaviour: I wish he would listen. It's (high / about) time + past simple says something should already have happened: It's high time schools changed. Would rather + past simple for preferences about other people: I'd rather you stayed.",
+rows=[("Present wish", "wish / if only + past simple", "I wish I had more time."), ("Past regret", "wish / if only + past perfect", "If only I had known."),
+      ("Complaint", "wish + someone + would", "I wish they would stop talking."), ("Urgency", "It's high time + past simple", "It's high time we left.")],
+practice="""
+I wish I ___ studied harder at school. (past regret) | had
+If ___ I had listened to my teacher! | only
+It's high time schools ___ (change). | changed
+I'd rather you ___ (not use) your phone in class. | didn't
+I wish teachers ___ give less homework. | would
+"""),
+say="""
+I wish I had studied harder when I was at school. | -
+It's high time universities stopped relying only on exams. | -
+Exams are meant to create a level playing field, but they don't always. | -
+Grit and perseverance matter more than innate ability. | -
+If only I had known about the scholarship earlier! | -
+I'd rather schools focused on curiosity than on cramming. | -
+""",
+dialog="""
+A | How did your exams go? | -
+B | Not great. I wish I had started revising earlier. | -
+A | Did you cram the night before? | -
+B | I did. If only I had listened to my teacher. | -
+A | Don't worry. Lots of people are late bloomers. | -
+B | True. But it's high time I took my studies seriously. | -
+""",
+talk=[("What do you regret about your education?", "-", "I wish I had ___. If only ___."),
+      ("Are exams a fair way to choose students?", "-", "They create a level playing field, but ___."),
+      ("What should change in schools?", "-", "It's high time schools ___."),
+      ("Talent or hard work: which matters more?", "-", "I'd say grit, because ___.")],
+challenge=("Talk for 60 seconds about your education: one regret, one wish for the future and one thing it's high time schools changed.", "-"),
+speaking=dict(
+    part1=["What did you enjoy most at school?", "Did you have a favourite teacher?",
+           "Do you prefer exams or coursework?", "Would you like to study again in the future?"],
+    part2=dict(topic="Describe something you wish you had learned when you were younger.",
+               points=["what it is", "why you didn't learn it", "how it would help you now", "and explain how you feel about it"]),
+    part3=["Is it fair to select students by exams?", "Should university education be free for everyone?",
+           "Does success depend more on talent or on hard work?"])),
+
+# ─────────────────────────────────────────────── 9
+dict(id="art", icon="🖼️", title="Art and value", ar="الفن والقيمة",
+goals=[("I can discuss the art market, museums and cultural value.", "-"),
+       ("I can use strong collocations: utterly, highly, deeply, bitterly, widely.", "-"),
+       ("I can argue about what makes art valuable.", "-")],
+words="""
+💰 | art market | سوق الفن | The art market is booming.
+🔨 | auction house | دار مزادات | The painting was sold by an auction house.
+💵 | appraise | يثمّن | An expert will appraise the painting.
+🏷️ | valuation | تقييم مالي | The valuation was ten million.
+💎 | priceless | لا يُقدَّر بثمن | The manuscript is priceless.
+🗑️ | worthless | بلا قيمة | The copy is worthless.
+🧑‍💼 | collector | جامع (تُحف) | He's a serious collector.
+🗃️ | curate | يُنسّق (معرضًا) | She will curate the exhibition.
+🔙 | solo show | معرض فردي | She had her first solo show.
+🏛️ | museum piece | قطعة متحفية | My old phone is a museum piece.
+🛒 | acquisition | اقتناء | The painting is the museum's latest acquisition.
+🤲 | philanthropist | محسن، فاعل خير | A philanthropist funded the museum.
+💼 | endowment | وقف، هِبة | The museum has a large endowment.
+🛠️ | painstaking | دقيق ومُضنٍ | The work was painstaking.
+🧑‍🔬 | conservator | مرمِّم | A conservator cleaned the painting.
+🖌️ | copyist | ناسخ لوحات | The copyist worked in the Louvre.
+🕵️ | forger | مزوِّر | The forger fooled experts for years.
+👁️ | aesthetic value | القيمة الجمالية | Its aesthetic value is undeniable.
+💡 | intrinsic value | القيمة الجوهرية | Does art have intrinsic value?
+📈 | market value | القيمة السوقية | Its market value has doubled.
+💼 | investment piece | قطعة استثمارية | Rich buyers see art as an investment piece.
+📦 | commodity | سلعة | Art has become a commodity.
+🏭 | commodify | يحوّل إلى سلعة | Social media can commodify creativity.
+🏭 | factory-made | مصنوع في مصنع | Factory-made rugs are cheaper.
+🧵 | handcrafted | مصنوع يدويًا | The rug is handcrafted.
+🧑‍🎨 | artisan | حِرفي | A local artisan made the pottery.
+🪡 | bespoke | مصنوع حسب الطلب | He wears bespoke suits.
+🔢 | limited edition | إصدار محدود | It's a limited edition print.
+🎨 | street art | فن الشارع | Street art is now in galleries.
+🖍️ | graffiti | الكتابة على الجدران | Graffiti can be art or vandalism.
+🧱 | mural | جدارية | A huge mural covers the wall.
+🏙️ | public art | الفن العام | Public art makes cities beautiful.
+👑 | patronage | الرعاية | Art has always depended on patronage.
+🤝 | cultural diplomacy | الدبلوماسية الثقافية | Exhibitions are a form of cultural diplomacy.
+🎩 | elitist | نخبوي | Opera is seen as elitist.
+🧠 | highbrow | راقٍ، للنخبة | It's a highbrow magazine.
+📺 | lowbrow | شعبي، سطحي | Reality TV is lowbrow.
+🙄 | philistine | جاهل بالفن | Don't be a philistine!
+🍷 | connoisseur | خبير ذوّاق | He's a connoisseur of Islamic art.
+🦩 | kitsch | فن رخيص مبتذل | The souvenir shop is full of kitsch.
+🏺 | antiquities | الآثار | Smuggling antiquities is a crime.
+🏛️ | repatriation | إعادة (الآثار) إلى موطنها | Many call for the repatriation of artefacts.
+🗿 | archaeological find | اكتشاف أثري | The archaeological find is 3,000 years old.
+🗺️ | archaeological site | موقع أثري | Hegra is an archaeological site.
+🏜️ | AlUla | العُلا | AlUla is an open-air museum.
+📜 | calligrapher | خطّاط | The calligrapher spent months on one page.
+🔷 | arabesque | الأرابيسك | Arabesque decorates the walls.
+🖼️ | miniature painting | المنمنمات | Persian miniature painting is detailed.
+🏺 | ceramics | الخزف | She studies Islamic ceramics.
+🎟️ | blockbuster exhibition | معرض جماهيري ضخم | The blockbuster exhibition drew a million visitors.
+🎫 | footfall | عدد الزوار | Footfall has doubled since the museum opened.
+📸 | selfie spot | مكان للسيلفي | The installation is a popular selfie spot.
+💬 | art criticism | النقد الفني | Art criticism is a profession.
+✍️ | art critic | ناقد فني | The art critic hated it.
+⭐ | rave review | مراجعة حماسية | The show got rave reviews. It received a rave review.
+👎 | scathing | لاذع | The review was scathing.
+🔥 | hyped | مُبالغ في الترويج له | The show was hyped.
+💡 | unsung | مجهول القدر | She's an unsung hero of Saudi art.
+🎯 | seminal | مؤسِّس، بالغ التأثير | It's a seminal work.
+🧠 | intellectually demanding | يتطلّب جهدًا ذهنيًا | Conceptual art is intellectually demanding.
+💸 | eye-watering | باهظ جدًا | It sold for an eye-watering sum.
+🤑 | record-breaking | محطّم للأرقام القياسية | It was a record-breaking sale.
+🔐 | private collection | مجموعة خاصة | It's in a private collection.
+🌍 | on loan | معار | The painting is on loan from Paris.
+🔄 | touring exhibition | معرض متنقّل | The touring exhibition visits five cities.
+🎨 | art for art's sake | الفن من أجل الفن | I believe in art for art's sake.
+😠 | utterly | تمامًا، كليًا | The idea is utterly ridiculous.
+📈 | highly | بدرجة عالية | It's highly unlikely to sell.
+💙 | deeply | بعمق | The film is deeply moving.
+😞 | bitterly | بمرارة، بشدّة | I was bitterly disappointed.
+📊 | vastly | إلى حدّ بعيد | It's vastly overrated.
+🐌 | painfully | بشكل مؤلم | The film is painfully slow.
+🌍 | widely regarded | يُعتبر على نطاق واسع | He's widely regarded as a genius.
+🙏 | sorely missed | يُفتقد بشدّة | She will be sorely missed.
+💯 | fully aware | مدرك تمامًا | I'm fully aware of the risks.
+🧐 | strongly disagree | يعارض بشدة | I strongly disagree with the critics.
+""",
+partners="""
+an eye-watering sum | مبلغ باهظ
+a rave review | مراجعة حماسية
+a scathing review | مراجعة لاذعة
+deeply moving | مؤثّر بعمق
+bitterly disappointed | خائب الأمل بشدة
+widely regarded as | يُعتبر على نطاق واسع
+on loan from | معار من
+a private collection | مجموعة خاصة
+"""
+,
+grammar=dict(title="Intensifying collocations", ar="-",
+en="Strong speakers choose the adverb that naturally goes with an adjective or verb. Learn them as pairs: utterly ridiculous / exhausted (with extreme adjectives), highly unlikely / successful / recommended, deeply moving / offended / committed, bitterly disappointed / cold, vastly overrated / different, painfully slow / shy, widely regarded / used, strongly disagree / believe, fully aware. Avoid very with extreme adjectives: utterly ridiculous, not very ridiculous.",
+rows=[("Extreme adjectives", "utterly / absolutely + adj.", "utterly exhausted"), ("Feelings", "deeply / bitterly + adj.", "deeply offended, bitterly disappointed"),
+      ("Probability / praise", "highly + adj.", "highly unlikely, highly recommended"), ("Opinion verbs", "strongly / fully + verb", "I strongly believe…")],
+practice="""
+The film is ___ moving; I cried at the end. | deeply
+I was ___ disappointed by the ending. | bitterly
+It's ___ unlikely to sell for that price. | highly
+He's ___ regarded as the greatest painter of his time. | widely
+The idea is ___ ridiculous. (extreme) | utterly
+"""),
+say="""
+The painting sold for an eye-watering sum at auction. | -
+Is art an investment piece or something with intrinsic value? | -
+Arabic calligraphy is widely regarded as the highest form of Islamic art. | -
+I was bitterly disappointed by the blockbuster exhibition. | -
+Some famous artists are vastly overrated. | -
+Many museums now face calls for the repatriation of antiquities. | -
+""",
+dialog="""
+A | Did you see the news? A painting sold for 400 million. | -
+B | That's utterly ridiculous. Can anything be worth that much? | -
+A | It's not about beauty. It's an investment piece. | -
+B | Exactly. Art has become a commodity. | -
+A | But the exhibition in AlUla was deeply moving. | -
+B | True. That's art for everyone, not just collectors. | -
+""",
+talk=[("What makes a work of art valuable?", "-", "Its value depends on ___."),
+      ("Should museums return artefacts to their countries?", "-", "I strongly believe ___."),
+      ("Describe an exhibition you visited.", "-", "It was deeply ___ / painfully ___."),
+      ("Is street art real art?", "-", "It's widely regarded as ___, but ___.")],
+challenge=("Give a 60-second review of a museum, gallery or piece of art. Use at least five intensifying collocations.", "-"),
+speaking=dict(
+    part1=["Do you like visiting museums?", "Is there any art in your home?",
+           "Did you study art at school?", "Do you prefer modern or traditional art?"],
+    part2=dict(topic="Describe a work of art or a museum that impressed you.",
+               points=["what or where it was", "when you saw it", "what it looked like", "and explain why it impressed you"]),
+    part3=["Why do some works of art cost so much?", "Should museums be free?",
+           "Should governments spend money on art when there are other needs?"])),
+# ─────────────────────────────────────────────── 10
+dict(id="climate", icon="🌍", title="Climate and responsibility", ar="المناخ والمسؤولية",
+goals=[("I can discuss climate policy and who should pay for climate change.", "-"),
+       ("I can explain cause and effect: give rise to, stem from, exacerbate, owing to.", "-"),
+       ("I can argue about individual and collective responsibility.", "-")],
+words="""
+⚖️ | climate justice | العدالة المناخية | Climate justice asks who should pay.
+👤 | per capita emissions | الانبعاثات للفرد | Per capita emissions vary widely.
+📜 | historical emissions | الانبعاثات التاريخية | Rich countries have higher historical emissions.
+💸 | polluter pays | مبدأ "الملوِّث يدفع" | The polluter pays principle is fair.
+🏭 | emitter | مُصدِر للانبعاثات | China is the largest emitter.
+🐄 | methane | الميثان | Methane traps more heat than CO2.
+💰 | fossil fuel subsidy | دعم الوقود الأحفوري | Fossil fuel subsidies encourage waste. A fossil fuel subsidy keeps prices low.
+⏬ | phase-out | الإلغاء التدريجي | A phase-out of coal is planned.
+🌫️ | carbon capture | احتجاز الكربون | Carbon capture is still expensive.
+🏷️ | carbon pricing | تسعير الكربون | Carbon pricing changes behaviour.
+💲 | carbon tax | ضريبة الكربون | A carbon tax makes pollution costly.
+🔄 | cap and trade | نظام الحدّ الأقصى والتداول | Cap and trade limits total emissions.
+📜 | Paris Agreement | اتفاقية باريس | The Paris Agreement aims to limit warming.
+🤝 | pledge | تعهّد | Countries made bold pledges. Each pledge must be met.
+🌐 | COP summit | قمّة مؤتمر الأطراف | The COP summit ended with an agreement.
+💵 | climate finance | التمويل المناخي | Poor countries need climate finance.
+💔 | loss and damage | الخسائر والأضرار | A loss and damage fund was created.
+🛡️ | emissions cuts | خفض الانبعاثات | Deep emissions cuts are needed.
+🔧 | adaptive capacity | القدرة على التكيّف | Poor regions have low adaptive capacity.
+🏗️ | climate resilience | الصمود المناخي | Cities must build climate resilience.
+🌊 | flash flood | سيل جارف | A flash flood hit Jeddah.
+🌪️ | sandstorm | عاصفة رملية | Sandstorms are becoming more frequent. A sandstorm closed the airport.
+🌊 | sea-level rise | ارتفاع منسوب البحر | Sea-level rise threatens coastal cities.
+🏖️ | coastal erosion | تآكل السواحل | Coastal erosion is speeding up.
+🌾 | failed harvest | محصول فاشل | A failed harvest means hunger.
+🧳 | climate refugee | لاجئ مناخي | Millions may become climate refugees. A climate refugee has nowhere to go.
+🔄 | offsetting | التعويض (الكربوني) | Offsetting is not a real solution.
+➖ | net-negative | سالب الانبعاثات | The company aims to be net-negative.
+🔗 | decouple | يفصل بين | Can we decouple growth from emissions?
+🏗️ | embodied carbon | الكربون المتجسّد | Concrete has high embodied carbon.
+🔁 | life cycle | دورة الحياة | Consider the product's whole life cycle.
+♻️ | upcycle | يعيد التدوير بقيمة أعلى | She upcycles old furniture. Let's upcycle these jars.
+🛒 | consumer choice | خيار المستهلك | Consumer choice alone won't fix it.
+👤 | individual responsibility | المسؤولية الفردية | Individual responsibility still matters.
+🤝 | collective action | العمل الجماعي | Climate change needs collective action.
+🚲 | free rider | المستفيد دون مساهمة | No country wants to be a free rider.
+🐑 | tragedy of the commons | مأساة المشاع | The ocean suffers a tragedy of the commons.
+😰 | eco-anxiety | القلق البيئي | Many young people feel eco-anxiety.
+🌑 | doomism | التشاؤم المناخي المفرط | Doomism stops people from acting.
+🔧 | techno-fix | الحلّ التقني | There's no single techno-fix.
+🛰️ | geoengineering | الهندسة المناخية | Geoengineering is risky.
+☀️ | solar farm | مزرعة طاقة شمسية | A huge solar farm opened in Sudair.
+🌬️ | wind farm | مزرعة رياح | The wind farm powers 70,000 homes.
+💧 | green hydrogen | الهيدروجين الأخضر | NEOM will produce green hydrogen.
+🌳 | Middle East Green Initiative | مبادرة الشرق الأوسط الخضراء | The Middle East Green Initiative plans to plant 50 billion trees.
+🌡️ | warming | الاحترار | Warming must stay below 1.5 degrees.
+📈 | overshoot | يتجاوز (الحدّ) | We may overshoot the target.
+🧭 | pathway | مسار | There's still a pathway to net zero.
+⏳ | window of opportunity | فرصة سانحة | The window of opportunity is closing.
+🎯 | binding target | هدف مُلزم | The EU set a binding target.
+📉 | emissions gap | فجوة الانبعاثات | The emissions gap is still large.
+🏭 | heavy industry | الصناعات الثقيلة | Heavy industry is hard to clean up.
+✈️ | aviation | الطيران | Aviation emissions are growing.
+🚢 | shipping | الشحن البحري | Shipping burns heavy oil.
+🌱 | nature-based solutions | الحلول القائمة على الطبيعة | Mangroves are nature-based solutions.
+🌍 | Global South | دول الجنوب | The Global South suffers most.
+🏦 | development bank | بنك تنمية | A development bank funded the project.
+🔥 | give rise to | يؤدّي إلى، يُنشئ | Warming will give rise to new diseases.
+🌱 | stem from | ينبع من | Most problems stem from burning fuel.
+➡️ | result in | يؤدّي إلى | Drought can result in famine.
+💥 | trigger | يُطلق، يُحدث | Heat can trigger wildfires.
+🔄 | bring about | يُحدث | Technology can bring about change.
+📈 | exacerbate | يفاقم | Heat will exacerbate water shortages.
+🩹 | temper | يلطّف | Trees temper the heat.
+🛡️ | curb | يكبح | We must curb emissions.
+🧾 | owing to | بسبب | Owing to the drought, crops failed.
+📌 | on account of | بسبب، نظرًا لـ | The flight was cancelled on account of the sandstorm.
+➡️ | accordingly | وبناءً على ذلك | Temperatures rose; accordingly, demand for power grew.
+🌊 | domino effect | تأثير الدومينو | Drought has a domino effect on food prices.
+💧 | ripple effect | أثر مُتموِّج | The decision had a ripple effect.
+🔁 | downward spiral | دوّامة هابطة | Heat and air conditioning create a downward spiral.
+✅ | virtuous circle | حلقة إيجابية | Cheaper solar creates a virtuous circle.
+🏁 | as a consequence | ونتيجة لذلك | As a consequence, many farmers left.
+🔗 | causal chain | سلسلة سببية | The causal chain is complex.
+🧱 | underlying cause | السبب الكامن | The underlying cause is overconsumption.
+⚡ | catalyst | محفّز | The crisis was a catalyst for change.
+🎯 | contributing factor | عامل مساهم | Deforestation is a contributing factor.
+""",
+partners="""
+climate justice | العدالة المناخية
+collective action | العمل الجماعي
+a binding target | هدف مُلزم
+the window of opportunity | الفرصة السانحة
+a knock-on effect | أثر غير مباشر متتابع
+a vicious circle | حلقة مفرغة
+the underlying cause | السبب الكامن
+a catalyst for change | محفّز للتغيير
+"""
+,
+grammar=dict(title="Cause and effect", ar="-",
+en="Vary the language of cause and effect. Cause → effect: give rise to, result in, lead to, trigger, bring about + noun (Warming gives rise to new diseases). Effect ← cause: stem from, result from, be caused by, be attributable to (Most problems stem from burning fuel). Prepositions: owing to, on account of, due to + noun (Owing to the drought, crops failed). Linkers: consequently, as a consequence, therefore. Making it worse or better: exacerbate, alleviate, mitigate.",
+rows=[("Cause → effect", "give rise to / result in + noun", "Drought can result in famine."), ("Effect ← cause", "stem from / result from + noun", "The floods stemmed from heavy rain."),
+      ("Preposition", "owing to / on account of + noun", "Owing to the heat, work stopped."), ("Worse / better", "exacerbate / alleviate", "Trees alleviate heat.")],
+practice="""
+Most of the damage stems ___ burning fossil fuels. | from
+Drought can result ___ famine. | in
+___ to the sandstorm, the flight was cancelled. | Owing
+Warming will give ___ to new diseases. | rise
+Heat will ___ water shortages. (make worse) | exacerbate
+"""),
+say="""
+Most climate problems stem from burning fossil fuels. | -
+Drought has a knock-on effect on food prices around the world. | -
+Climate justice asks who should pay for loss and damage. | -
+Individual responsibility matters, but climate change needs collective action. | -
+Owing to rising temperatures, sandstorms are becoming more frequent. | -
+The window of opportunity to limit warming is closing. | -
+""",
+dialog="""
+A | Should individuals feel guilty about flying? | -
+B | Partly. But most emissions stem from heavy industry and power. | -
+A | So it's governments' responsibility? | -
+B | Mainly. Without collective action, everyone becomes a free rider. | -
+A | And poor countries? | -
+B | They emit least but suffer most. That's why climate finance matters. | -
+""",
+talk=[("What are the causes of climate change in your region?", "-", "Most of it stems from ___."),
+      ("Who should pay for climate change?", "-", "The polluter pays principle suggests ___."),
+      ("Describe a knock-on effect of hotter summers.", "-", "Hotter summers result in ___, which ___."),
+      ("Can individuals make a difference?", "-", "Consumer choice matters, but ___.")],
+challenge=("Explain the causes and effects of one climate problem in 60 seconds. Use at least five cause-and-effect expressions.", "-"),
+speaking=dict(
+    part1=["Has the weather changed where you live?", "Do you try to save energy at home?",
+           "Do you prefer hot or cold weather?", "How do you usually travel?"],
+    part2=dict(topic="Describe an environmental problem in your area.",
+               points=["what the problem is", "what causes it", "how it affects people", "and explain what could be done about it"]),
+    part3=["Should rich countries pay more to fight climate change?", "Is it too late to stop climate change?",
+           "Should flying be more expensive?"])),
+
+# ─────────────────────────────────────────────── 11
+dict(id="media", icon="📰", title="Media and truth", ar="الإعلام والحقيقة",
+goals=[("I can discuss journalism, misinformation and media literacy.", "-"),
+       ("I can focus attention with cleft sentences: It was… that, What… is, All I…", "-"),
+       ("I can evaluate sources and claims critically.", "-")],
+words="""
+🎭 | disinformation | التضليل المتعمَّد | Disinformation is spread on purpose.
+✅ | check the facts | يتحقّق من الحقائق | Always check the facts before sharing.
+🔍 | fact-checker | مدقّق حقائق | A fact-checker found three errors.
+🧾 | verification | التحقّق | Verification takes time.
+🕶️ | unnamed source | مصدر لم يُذكر اسمه | The story relied on an unnamed source.
+🤐 | off the record | غير قابل للنشر | He spoke off the record.
+🎙️ | on the record | للنشر رسميًا | Will you say that on the record?
+🗞️ | scoop | سبق صحفي | The paper got a big scoop.
+⭐ | exclusive | حصري | It's an exclusive interview.
+🫧 | algorithmic feed | الموجز الخوارزمي | An algorithmic feed shows you what you like.
+🧠 | motivated reasoning | الاستدلال المدفوع بالرغبة | Motivated reasoning makes us believe what we like.
+↔️ | polarisation | الاستقطاب | Social media increases polarisation.
+🚩 | partisan | حزبي، متحيّز | The coverage was partisan.
+⚖️ | impartiality | الحياد | Journalists aim for impartiality.
+🟰 | balanced coverage | تغطية متوازنة | We need balanced coverage.
+📝 | leader column | المقال الافتتاحي | The leader column criticised the plan.
+🗣️ | op-ed | مقال رأي | She wrote an op-ed about schools.
+🕵️ | investigative reporter | صحفي استقصائي | An investigative reporter exposed the fraud.
+🗽 | press freedom | حرية الصحافة | Press freedom is under threat.
+🛡️ | editorial independence | الاستقلالية التحريرية | The channel guarantees editorial independence.
+😱 | sensationalism | الإثارة الإعلامية | Sensationalism sells newspapers.
+📰 | gutter press | الصحافة الصفراء | The gutter press invented the story.
+📰 | quality press | الصحافة الرصينة | The quality press is more serious.
+📡 | public broadcaster | هيئة البثّ العامة | The public broadcaster is trusted.
+🏢 | legacy media | الإعلام التقليدي | Young people distrust legacy media.
+📱 | citizen journalism | صحافة المواطن | Citizen journalism filmed the protest.
+👥 | user-generated content | المحتوى الذي ينشئه المستخدمون | Platforms rely on user-generated content.
+📈 | hashtag campaign | حملة وسم | The hashtag campaign spread fast.
+📢 | amplify | يضخّم | Algorithms amplify outrage.
+❌ | myth-busting | تفنيد الخرافات | The programme does myth-busting.
+🔙 | retraction | سحب (خبر أو بحث) | The paper published a retraction.
+✏️ | correction | تصحيح | The newspaper printed a correction.
+⚖️ | gagging order | أمر بحظر النشر | The court issued a gagging order.
+🗣️ | defamation | التشهير | Defamation can destroy a career.
+🗯️ | slander | القذف (الشفهي) | That's slander!
+🎯 | smear campaign | حملة تشويه | It was a smear campaign.
+🌗 | half-truth | نصف حقيقة | The advert was full of half-truths. Every half-truth misleads.
+🌫️ | post-truth | ما بعد الحقيقة | We live in a post-truth era.
+🛸 | cover-up | تستّر | Many believe it was a cover-up.
+🤪 | conspiracy theorist | مؤمن بنظرية المؤامرة | My uncle is a conspiracy theorist.
+🐑 | gullible | سهل الخداع | Don't be so gullible.
+🙏 | credulous | سريع التصديق | Credulous readers believed it.
+📚 | news literacy | الوعي الإخباري | Schools should teach news literacy.
+🧂 | a pinch of salt | بتحفّظ | Take online reviews with a pinch of salt.
+📊 | misleading statistics | إحصاءات مضلِّلة | The article used misleading statistics.
+🍒 | cherry-pick | ينتقي ما يناسبه | Don't cherry-pick the data.
+🧩 | selectively edited | محرَّر بانتقائية | The video was selectively edited.
+🎭 | doctored | مُعدَّل، مزوَّر | The photo was doctored.
+🖼️ | reverse image search | البحث العكسي عن الصور | Use a reverse image search.
+🔗 | first-hand account | رواية مباشرة | Look for a first-hand account.
+🔗 | hearsay | كلام منقول | Hearsay is not evidence.
+🏛️ | reputable | ذو سمعة جيدة | Use reputable sources.
+🧐 | dubious | مشكوك فيه | The claim is dubious.
+⚖️ | cross-check | يتحقّق عبر مصادر متعدّدة | Cross-check the story with two sources.
+📜 | media statement | بيان إعلامي | The ministry issued a media statement.
+🎤 | spin doctor | خبير تحوير إعلامي | A spin doctor wrote the speech.
+🎙️ | press officer | مسؤول إعلامي | A press officer denied the report.
+🙅 | decline to comment | يرفض التعليق | Officials often decline to comment.
+⏱️ | news cycle | دورة الأخبار | The 24-hour news cycle never stops.
+📣 | outrage | غضب عارم | The post caused outrage.
+🧲 | click-through rate | نسبة النقر | Outrage raises the click-through rate.
+💰 | ad revenue | عائدات الإعلانات | Newspapers lost ad revenue.
+🔓 | free-to-read | مجاني للقراءة | The article is free-to-read.
+📬 | digital subscription | اشتراك رقمي | A digital subscription costs very little.
+🌐 | news aggregator | مُجمِّع أخبار | I read the news on an aggregator. A news aggregator collects stories.
+🎯 | niche audience | جمهور متخصص | The podcast has a niche audience.
+🧠 | critical consumer | مستهلك ناقد | Be a critical consumer of news.
+🗳️ | swing | يغيّر (الرأي)، يرجّح | Fake stories can swing an election.
+🏷️ | warning label | علامة تحذيرية | Platforms add a warning label to false posts.
+🛑 | content moderation | الإشراف على المحتوى | Content moderation is difficult.
+🤖 | bot | حساب آلي | Many accounts were bots. A bot posted thousands of times.
+🧪 | astroturfing | الحملات الشعبية المزيّفة | Astroturfing creates fake public support.
+💬 | it was not until | لم … إلا عندما | It was not until 2010 that the truth came out.
+❓ | what worries me is | ما يقلقني هو | What worries me is the speed.
+🔂 | all I want is | كل ما أريده هو | All I want is the truth.
+🎯 | the thing that | الشيء الذي | The thing that surprised me was the reaction.
+🧾 | the one thing | الشيء الوحيد | The one thing I trust is the radio.
+👤 | the person who | الشخص الذي | The person who leaked it was never found.
+""",
+partners="""
+take it with a pinch of salt | يأخذه بتحفّظ
+taken out of context | أُخذ خارج سياقه
+cherry-pick the data | ينتقي البيانات
+a reputable source | مصدر موثوق
+a smear campaign | حملة تشويه
+press freedom | حرية الصحافة
+the news cycle | دورة الأخبار
+media literacy | التربية الإعلامية
+"""
+,
+grammar=dict(title="Cleft sentences for emphasis", ar="-",
+en="Cleft sentences split one sentence into two parts to focus on new or important information. It-clefts: It was a student that / who exposed the story (not a journalist). Wh-clefts: What worries me is the speed (= The speed worries me). All-clefts: All I want is the truth (= only the truth). Other focus phrases: The thing that…, The reason why… is…, The person who… These are very useful for sounding natural and emphatic in IELTS speaking.",
+rows=[("It-cleft", "It is / was + focus + that / who…", "It was the photo that went viral."), ("Wh-cleft", "What + clause + is / was…", "What I need is evidence."),
+      ("All-cleft", "All + subject + verb + is…", "All you have to do is check."), ("Reason", "The reason why… is that…", "The reason why it spread is that it was shocking.")],
+practice="""
+___ was a student that exposed the story. | It
+___ worries me is how fast lies spread. | What
+All I want ___ the truth. | is
+The reason ___ people share fake news is emotion. | why
+It was the photo ___ went viral, not the article. | that
+"""),
+say="""
+What worries me most is how quickly false stories spread. | -
+It was a citizen journalist who filmed the event, not a TV crew. | -
+Always fact-check a story before you share it. | -
+Take anything you read online with a pinch of salt. | -
+The quote was taken out of context to start a smear campaign. | -
+All we need is a little more media literacy. | -
+""",
+dialog="""
+A | Did you see that video of the shark in the street? | -
+B | It was doctored. A fact-checker debunked it. | -
+A | Really? Everyone was sharing it. | -
+B | That's the problem. What spreads fastest is what makes people emotional. | -
+A | How did they know it was fake? | -
+B | They did a reverse image search. It was an old photo taken out of context. | -
+""",
+talk=[("Where do you get your news?", "-", "What I usually read is ___."),
+      ("Why do people believe conspiracy theories?", "-", "The reason why is that ___."),
+      ("How can you check if a story is true?", "-", "All you have to do is ___."),
+      ("Should social media remove false posts?", "-", "What worries me is ___.")],
+challenge=("Talk for 60 seconds about misinformation: why it spreads and how to fight it. Use an it-cleft, a what-cleft and an all-cleft.", "-"),
+speaking=dict(
+    part1=["How do you usually get the news?", "Do you trust what you read online?",
+           "Have you ever shared something that wasn't true?", "Do you watch the news on TV?"],
+    part2=dict(topic="Describe a piece of news that surprised you.",
+               points=["what the news was", "where you saw or heard it", "how people reacted", "and explain why it surprised you"]),
+    part3=["Why does fake news spread so quickly?", "Should media literacy be taught in schools?",
+           "Will traditional newspapers disappear?"])),
+
+# ─────────────────────────────────────────────── 12
+dict(id="exam", icon="🏆", title="Exam mastery", ar="إتقان الاختبار",
+goals=[("I understand how IELTS is marked and what each band needs.", "-"),
+       ("I can paraphrase with synonyms, word forms and changed structures.", "-"),
+       ("I can describe data and trends accurately for Writing Task 1.", "-")],
+words="""
+🎯 | overall band | الدرجة الكلية | Her overall band was 7.5.
+📋 | band descriptor | وصف مستويات الحزم | Each band descriptor lists the criteria.
+🗣️ | fluency and coherence | الطلاقة والترابط | Fluency and coherence is a quarter of the speaking mark.
+📚 | lexical resource | الحصيلة اللغوية | Lexical resource means range of vocabulary.
+🧩 | grammatical range | التنوّع النحوي | Show your grammatical range.
+🎯 | task response | الاستجابة للمهمة | Task response checks that you answered the question.
+📊 | task achievement | إنجاز المهمة | Task achievement is marked in Task 1.
+🃏 | cue card | بطاقة الموضوع | You get a cue card in Part 2.
+🔁 | follow-up question | سؤال متابعة | The examiner asked a follow-up question.
+💬 | idiomatic | اصطلاحي | Use idiomatic language naturally.
+🌟 | less common vocabulary | المفردات غير الشائعة | Band 7 needs less common vocabulary.
+😶 | hesitation | التردّد | Too much hesitation lowers your score.
+🧱 | filler | كلمة حشو | "Well" is a natural filler.
+✏️ | self-correction | التصحيح الذاتي | Self-correction is fine.
+🧭 | discourse marker | أداة ربط الخطاب | "However" is a discourse marker.
+🪧 | signposting | الإشارات التنظيمية | Signposting helps the listener follow.
+⏩ | skim-read | يقرأ قراءة سريعة | Skim-read the text first.
+🔎 | locate information | يحدّد موقع المعلومة | Locate information quickly.
+💡 | gist | الفكرة العامة | Read for gist first.
+🪤 | distractor | خيار مضلِّل | That answer is a distractor.
+🗝️ | keyword | كلمة مفتاحية | Underline every keyword.
+❓ | not given | غير مذكور | If the text doesn't say, choose "not given".
+🏷️ | matching headings | مطابقة العناوين | Matching headings is a hard task.
+🕳️ | gap-fill | ملء الفراغات | Check the word limit in a gap-fill.
+🔢 | word limit | الحدّ الأقصى للكلمات | Respect the word limit: no more than two words.
+🔤 | spelling counts | الإملاء محسوب | Remember: spelling counts.
+📄 | answer sheet | ورقة الإجابة | Transfer your answers to the answer sheet.
+⏰ | pace yourself | يوزّع وقته بحكمة | Pace yourself in the reading test.
+🗓️ | plan your answer | خطّط لإجابتك | Plan your answer for five minutes.
+📉 | underlength | أقلّ من الطول المطلوب | An underlength essay loses marks.
+🚫 | off-topic | خارج الموضوع | Off-topic answers score low.
+🤖 | memorised answer | إجابة محفوظة | Examiners spot a memorised answer.
+🧑‍🏫 | examiner | الممتحِن | The examiner was friendly.
+👀 | invigilator | المراقب | Raise your hand to call the invigilator.
+🏢 | test centre | مركز الاختبار | Arrive at the test centre early.
+💻 | computer-delivered | محوسب | I took the computer-delivered test.
+📬 | results day | يوم النتائج | Results day is in two weeks.
+🔁 | remark | إعادة تصحيح | You can request a remark.
+🎓 | academic module | الوحدة الأكاديمية | Universities require the academic module.
+🧳 | general training | التدريب العام | Migration needs general training.
+📈 | line graph | رسم بياني خطّي | The line graph shows sales.
+📊 | bar chart | رسم بالأعمدة | The bar chart compares five countries.
+🥧 | pie chart | رسم دائري | The pie chart shows energy sources.
+⚙️ | process diagram | مخطّط عملية | The process diagram shows how glass is recycled.
+🗺️ | map comparison | مقارنة خرائط | Map comparison shows how a town changed.
+📉 | fluctuate | يتذبذب | Prices tend to fluctuate.
+⬇️ | plummet | يهوي بشدّة | Sales may plummet.
+⬆️ | soar | يرتفع بشدّة | Prices could soar.
+⛰️ | peak at | يبلغ ذروته عند | It peaked at 40%. Sales will peak at 2 million.
+🧾 | account for | يشكّل (نسبة) | Oil and gas account for half of exports.
+🍰 | a fraction of | جزء ضئيل من | Solar is a fraction of the total.
+🔝 | the vast majority | الغالبية العظمى | The vast majority prefer trains.
+🔻 | a minority | أقلية | Only a minority agreed.
+📏 | roughly | تقريبًا | Roughly a third used buses.
+🎯 | just over | أكثر بقليل من | Just over half voted yes.
+🎯 | just under | أقلّ بقليل من | Just under 20% walked.
+➗ | percentage point | نقطة مئوية | It rose by one percentage point.
+📊 | respectively | على التوالي | They scored 60 and 70 respectively.
+↔️ | as opposed to | على عكس | Trains, as opposed to buses, were full.
+🌐 | the overview | الفقرة العامة | Start Task 1 with the overview.
+🔄 | steady | ثابت، مطّرد | There was a steady rise.
+📈 | sharp | حادّ | There was a sharp fall.
+🐢 | gradual | تدريجي | A gradual increase followed.
+➡️ | level out | يستقرّ | Prices levelled out. Sales will level out soon.
+🔁 | that is to say | أي، بمعنى | That is to say, it doubled.
+🔂 | to put it another way | بصياغة أخرى | To put it another way, we failed.
+🔤 | word form | صيغة الكلمة | Change the word form: decide → decision.
+🔄 | synonym | مرادف | Use a synonym instead of repeating.
+🧠 | word partnership | شراكة لفظية | "Make a decision" is a word partnership.
+🗣️ | connected speech | الكلام المتّصل | Connected speech sounds natural.
+🎵 | word stress | نبر الكلمة | Word stress changes meaning: REcord, reCORD.
+🔊 | chunking | التقطيع الصوتي | Chunking makes speech clearer.
+🙂 | that's an interesting question | هذا سؤال مثير للاهتمام | That's an interesting question; let me think.
+🤔 | I've never really thought about it | لم أفكّر في ذلك حقًا | I've never really thought about it, but…
+🧾 | all things considered | بأخذ كل شيء في الاعتبار | All things considered, both views have merit.
+🧘 | pre-exam jitters | رهبة ما قبل الاختبار | Breathe slowly to calm pre-exam jitters.
+🏆 | target band | الدرجة المستهدفة | My target band is 7.5.
+""",
+partners="""
+a band score of 7 | درجة 7
+read for gist | يقرأ للفكرة العامة
+scan for details | يبحث عن التفاصيل
+respect the word limit | يلتزم بحدّ الكلمات
+a sharp rise | ارتفاع حادّ
+a steady decline | انخفاض مطّرد
+account for half | يشكّل النصف
+calm pre-exam jitters | يهدّئ رهبة الاختبار
+"""
+,
+grammar=dict(title="Paraphrasing techniques", ar="-",
+en="IELTS rewards you for saying the same idea in your own words, in the Writing introduction and in Speaking. Use a synonym: rise → increase, important → crucial. Change the word form: Prices rose sharply → There was a sharp rise in prices. Change the structure: active ↔ passive, or a clause ↔ a noun phrase: Many people believe that… → It is widely believed that… Change the order of ideas. Never copy more than three words in a row from the question.",
+rows=[("Synonym", "rise → increase", "Sales increased."), ("Word form", "verb + adverb → adjective + noun", "rose sharply → a sharp rise"),
+      ("Structure", "active → passive", "People believe… → It is believed…"), ("Order", "cause and effect reversed", "Rain caused floods → Floods were caused by rain.")],
+practice="""
+Prices rose sharply. → There was a ___ rise in prices. | sharp
+Many people believe that… → It is widely ___ that… | believed
+Sales fell slightly. → There was a ___ fall in sales. | slight
+The number of tourists doubled. → The number of tourists ___ by 100%. | increased
+Oil makes up half of exports. → Oil ___ for half of exports. | accounts
+"""),
+say="""
+The line graph shows that sales rose sharply and then levelled out. | -
+Overall, the vast majority of people preferred public transport. | -
+Oil accounts for roughly half of all exports. | -
+That's an interesting question. I've never really thought about it, but… | -
+Read for gist first, then scan for details. | -
+To sum up, both views have merit, but I lean towards the first. | -
+""",
+dialog="""
+A | My exam is next month. What's your best advice? | -
+B | Learn the band descriptors. Then you know what the examiner wants. | -
+A | What about Writing Task 1? | -
+B | Give an overview first. Say what the main trend is overall. | -
+A | And Speaking? | -
+B | Don't use memorised answers. Paraphrase the question, give a reason and an example. | -
+""",
+talk=[("Paraphrase: Some people think university should be free.", "-", "It is argued by some that ___."),
+      ("Describe a trend you know about.", "-", "There has been a sharp / steady ___."),
+      ("How do you prepare for exams?", "-", "What works for me is ___."),
+      ("What is your target band and why?", "-", "My target band is ___ because ___.")],
+challenge=("Describe a graph or chart from your imagination in 60 seconds: overview first, then the main trends, with exact numbers and at least two paraphrases.", "-"),
+speaking=dict(
+    part1=["Why are you learning English?", "What do you find hardest about English?",
+           "How do you feel before exams?", "How will you use English in the future?"],
+    part2=dict(topic="Describe a test or exam you did well in.",
+               points=["what the test was", "how you prepared for it", "how you felt during it", "and explain why you did well"]),
+    part3=["Are exams the best way to measure ability?", "Should English be compulsory in schools?",
+           "Will English always be the world's main language?"])),
 ]

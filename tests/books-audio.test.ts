@@ -16,6 +16,7 @@ const EXPECTED: Record<string, string[]> = {
   b4: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
   b5: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
   b6: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
+  b7: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
 };
 
 describe("book audio", () => {
