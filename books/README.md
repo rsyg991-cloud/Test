@@ -51,6 +51,7 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 |---|---|
 | `content/a0.py` | A0 book content: letters, numbers, 18 picture topics, dialogs, word partners |
 | `content/book1.py` | Book 1 content: 12 units (words, word partners, grammar, say-it sentences, dialog, talk, 60-second challenge) |
+| `content/book2.py` | Book 2 content, same format: 12 units of about 66 words, following the platform's Stage 2 topics |
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
@@ -66,7 +67,7 @@ The logo comes from the site (`public/brand/`).
 |---|---|---|---|
 | A0 · First words | A0 | 331 + 72 phrases | Done (62 pages) |
 | 1 · First steps | A0 → A1 | 812 (481 new) | Done (78 pages) |
-| 2 · Everyday English | A1 → A2 | ~1,600 | Not started |
+| 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (94 pages) |
 | 3 · Ready for IELTS | A2 → B1 | ~2,500 | Not started |
 | 4 · Foundation | B1 → B1+ | ~3,300 | Not started |
 | 5 · Development | B1+ → B2 | ~4,500 | Not started |
@@ -75,10 +76,16 @@ The logo comes from the site (`public/brand/`).
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Next task:** Book 2 (A1 → A2) as `content/book2.py`, same format as `book1.py`, about 800
-new words (12 units × ~65). From Book 3 on, add `speaking=dict(part1=[...], part2=dict(topic=...,
-points=[...]), part3=[...])` to each unit for IELTS speaking, and set `arabic` to "summary"
-(Book 3) or "none" (Books 4–7; word meanings stay in Arabic).
+**Next task:** Book 3 (A2 → B1, "Ready for IELTS") as `content/book3.py`, same format as
+`book2.py`, about 900 new words. From Book 3 on, add `speaking=dict(part1=[...], part2=dict(topic=...,
+points=[...]), part3=[...])` to each unit for IELTS speaking (the engine and `level.html` need a
+page for it), and set `arabic` to "summary" (Book 3) or "none" (Books 4–7; word meanings stay in Arabic).
+
+Writing a book: `build_level.py` prints a note for every example that doesn't contain its word
+exactly (write the base form in the example) and lists words taught in an earlier book or unit:
+replace those so the new-word count is right. Units with more than 40 words get a third word page
+on their own. Inside Arabic text, write English phrases without parentheses around them and list
+them with «و» rather than long " / " lists, or the reading order breaks.
 
 The platform's own curriculum for the same stages is in `content/` at the repository root
 (`content/stageList.ts`, General English units in `content/general/`): use it to keep a book's

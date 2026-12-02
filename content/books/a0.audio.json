@@ -12,8 +12,8 @@
    "title": "The English alphabet",
    "titleAr": "الحروف الإنجليزية",
    "src": "/books/a0/0.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 43.5,
+   "hash": "29e9aac95676",
    "sections": [
     {
      "heading": "Say the letters",
@@ -242,8 +242,8 @@
    "title": "Letters D, E and F",
    "titleAr": "الحروف D، E، F",
    "src": "/books/a0/LD.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 42.2,
+   "hash": "27c95215d7f9",
    "sections": [
     {
      "heading": "D",
@@ -327,8 +327,8 @@
    "title": "Letters G, H and I",
    "titleAr": "الحروف G، H، I",
    "src": "/books/a0/LG.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 41.0,
+   "hash": "7642dcbf2cd4",
    "sections": [
     {
      "heading": "G",
@@ -412,8 +412,8 @@
    "title": "Letters J, K and L",
    "titleAr": "الحروف J، K، L",
    "src": "/books/a0/LJ.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 42.0,
+   "hash": "5f8686b7a48f",
    "sections": [
     {
      "heading": "J",
@@ -497,8 +497,8 @@
    "title": "Letters M, N and O",
    "titleAr": "الحروف M، N، O",
    "src": "/books/a0/LM.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 42.5,
+   "hash": "3fc4f2c5a55b",
    "sections": [
     {
      "heading": "M",
@@ -582,8 +582,8 @@
    "title": "Letters P, Q and R",
    "titleAr": "الحروف P، Q، R",
    "src": "/books/a0/LP.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 42.4,
+   "hash": "2843078efdb7",
    "sections": [
     {
      "heading": "P",
@@ -667,8 +667,8 @@
    "title": "Letters S, T and U",
    "titleAr": "الحروف S، T، U",
    "src": "/books/a0/LS.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 42.4,
+   "hash": "4b050c5bd759",
    "sections": [
     {
      "heading": "S",
@@ -752,8 +752,8 @@
    "title": "Letters V, W and X",
    "titleAr": "الحروف V، W، X",
    "src": "/books/a0/LV.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 43.0,
+   "hash": "a2c7d9b5b857",
    "sections": [
     {
      "heading": "V",
@@ -837,8 +837,8 @@
    "title": "Letters Y and Z",
    "titleAr": "الحروف Y، Z",
    "src": "/books/a0/LY.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 28.2,
+   "hash": "b4ab76e05689",
    "sections": [
     {
      "heading": "Y",
@@ -897,8 +897,8 @@
    "title": "Numbers",
    "titleAr": "الأرقام",
    "src": "/books/a0/N.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 83.1,
+   "hash": "dcc0827cc997",
    "sections": [
     {
      "heading": "0 to 20",
@@ -1107,8 +1107,8 @@
    "title": "Colors",
    "titleAr": "الألوان",
    "src": "/books/a0/T1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 83.0,
+   "hash": "b1f6e3561a68",
    "sections": [
     {
      "heading": "Words",
@@ -1257,8 +1257,8 @@
    "title": "Family",
    "titleAr": "العائلة",
    "src": "/books/a0/T2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 90.0,
+   "hash": "10494b64542a",
    "sections": [
     {
      "heading": "Words",
@@ -1407,8 +1407,8 @@
    "title": "My body",
    "titleAr": "جسمي",
    "src": "/books/a0/T3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 84.6,
+   "hash": "62e5dd0aac36",
    "sections": [
     {
      "heading": "Words",
@@ -1557,8 +1557,8 @@
    "title": "Clothes",
    "titleAr": "الملابس",
    "src": "/books/a0/T4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 88.7,
+   "hash": "b65b8b157387",
    "sections": [
     {
      "heading": "Words",
@@ -1707,8 +1707,8 @@
    "title": "Food and drinks",
    "titleAr": "الطعام والمشروبات",
    "src": "/books/a0/T5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 102.3,
+   "hash": "e9f3277064fb",
    "sections": [
     {
      "heading": "Words",
@@ -1877,8 +1877,8 @@
    "title": "Fruit and vegetables",
    "titleAr": "الفواكه والخضروات",
    "src": "/books/a0/T6.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 99.0,
+   "hash": "83382e822d02",
    "sections": [
     {
      "heading": "Words",
@@ -2037,8 +2037,8 @@
    "title": "My home",
    "titleAr": "بيتي",
    "src": "/books/a0/T7.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 91.8,
+   "hash": "e10b2112f979",
    "sections": [
     {
      "heading": "Words",
@@ -2197,8 +2197,8 @@
    "title": "School and work",
    "titleAr": "المدرسة والعمل",
    "src": "/books/a0/T8.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 95.6,
+   "hash": "ef2d9d01c67d",
    "sections": [
     {
      "heading": "Words",
@@ -2357,8 +2357,8 @@
    "title": "Animals",
    "titleAr": "الحيوانات",
    "src": "/books/a0/T9.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 92.3,
+   "hash": "3c277e37cf5e",
    "sections": [
     {
      "heading": "Words",
@@ -2517,8 +2517,8 @@
    "title": "Places in town",
    "titleAr": "أماكن في المدينة",
    "src": "/books/a0/T10.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 96.2,
+   "hash": "551218b3dc3a",
    "sections": [
     {
      "heading": "Words",
@@ -2677,8 +2677,8 @@
    "title": "Getting around",
    "titleAr": "المواصلات",
    "src": "/books/a0/T11.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 85.5,
+   "hash": "c3fd850c4475",
    "sections": [
     {
      "heading": "Words",
@@ -2827,8 +2827,8 @@
    "title": "Jobs",
    "titleAr": "الوظائف",
    "src": "/books/a0/T12.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 88.6,
+   "hash": "2112a5374309",
    "sections": [
     {
      "heading": "Words",
@@ -2977,8 +2977,8 @@
    "title": "Weather and seasons",
    "titleAr": "الطقس والفصول",
    "src": "/books/a0/T13.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 85.5,
+   "hash": "ae8779cd65d8",
    "sections": [
     {
      "heading": "Words",
@@ -3127,8 +3127,8 @@
    "title": "Days and time",
    "titleAr": "الأيام والوقت",
    "src": "/books/a0/T14.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 95.1,
+   "hash": "bfc551c1e340",
    "sections": [
     {
      "heading": "Words",
@@ -3287,8 +3287,8 @@
    "title": "Action words",
    "titleAr": "أفعال يومية",
    "src": "/books/a0/T15.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 101.7,
+   "hash": "a39300a6e87e",
    "sections": [
     {
      "heading": "Words",
@@ -3457,8 +3457,8 @@
    "title": "Describing things",
    "titleAr": "الصفات والأضداد",
    "src": "/books/a0/T16.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 102.0,
+   "hash": "2ce2d8220cce",
    "sections": [
     {
      "heading": "Words",
@@ -3627,8 +3627,8 @@
    "title": "Feelings",
    "titleAr": "المشاعر",
    "src": "/books/a0/T17.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 84.4,
+   "hash": "930d8b83daba",
    "sections": [
     {
      "heading": "Words",
@@ -3777,8 +3777,8 @@
    "title": "Free time",
    "titleAr": "وقت الفراغ",
    "src": "/books/a0/T18.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 96.4,
+   "hash": "279b62d0a0ca",
    "sections": [
     {
      "heading": "Words",
@@ -3937,8 +3937,8 @@
    "title": "Your first 20 sentences",
    "titleAr": "أول 20 جملة",
    "src": "/books/a0/S.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 136.3,
+   "hash": "175eb25a1efb",
    "sections": [
     {
      "heading": "Say each sentence",

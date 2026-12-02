@@ -54,7 +54,7 @@ def blankify(q: str):
     return markupsafe.Markup(out.replace("___", "<span class='blank'></span>"))
 
 
-LATIN = re.compile(r"[A-Za-z0-9'’][A-Za-z0-9'’ ,/\-]*[A-Za-z0-9'’]|[A-Za-z0-9'’]")
+LATIN = re.compile(r"[A-Za-z0-9'’][A-Za-z0-9'’ ,/+\-]*[A-Za-z0-9'’]|[A-Za-z0-9'’]")
 
 
 def isolate_latin(page: str) -> str:

@@ -10,6 +10,7 @@ const LETTER_GROUPS = ["A", "D", "G", "J", "M", "P", "S", "V", "Y"];
 const EXPECTED: Record<string, string[]> = {
   a0: ["0.1", ...LETTER_GROUPS.map((l) => `L${l}`), "N", ...Array.from({ length: 18 }, (_, i) => `T${i + 1}`), "S"],
   b1: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4].map((k) => `${u + 1}.${k}`)).flat(),
+  b2: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4].map((k) => `${u + 1}.${k}`)).flat(),
 };
 
 describe("book audio", () => {

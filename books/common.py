@@ -107,7 +107,7 @@ def qr_svg(data: str, size_mm: float = 18) -> str:
             f'<path d="{"".join(parts)}" fill="#0A2540"/></svg>')
 
 
-LATIN = re.compile(r"[A-Za-z0-9'’][A-Za-z0-9'’ ,/\-]*[A-Za-z0-9'’]|[A-Za-z0-9'’]")
+LATIN = re.compile(r"[A-Za-z0-9'’][A-Za-z0-9'’ ,/+\-]*[A-Za-z0-9'’]|[A-Za-z0-9'’]")
 
 
 def isolate_latin(page: str) -> str:
