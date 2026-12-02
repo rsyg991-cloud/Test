@@ -4,13 +4,11 @@
 <meta charset="utf-8">
 <title>Balbal A1 — English from zero · {{ edition }}</title>
 <style>
-/* The site's fonts (app/layout.tsx): Thmanyah Serif Display Black for headlines, Thmanyah Sans for
-   all other text in both scripts, JetBrains Mono for numbers. "Body" and "Arab" are one family. */
-@font-face { font-family: "Head"; src: url("{{ fonts.display }}"); font-weight: 900; }
-{% for w, f in fonts.sans.items() %}@font-face { font-family: "Body"; src: url("{{ f }}"); font-weight: {{ w }}; }
-@font-face { font-family: "Arab"; src: url("{{ f }}"); font-weight: {{ w }}; }
-{% endfor %}{% for w, f in fonts.mono.items() %}@font-face { font-family: "Mono"; src: url("{{ f }}"); font-weight: {{ w }}; }
-{% endfor %}
+/* The site's fonts, shared with the other books (books/common.py): Thmanyah Serif Display Black
+   for headlines, Thmanyah Sans for all other text in both scripts, JetBrains Mono for numbers,
+   DejaVu only for the few symbols they lack (♪ ✓ ✗ →). "Body" and "Arab" are one family. */
+{{ font_faces|safe }}
+
 /* Balbal "Sky" tokens, light theme (app/globals.css). */
 :root {
   --paper: #FFFFFF; --sheet: #F2F9FE; --sunken: #E3F1FB; --line: #D2E7F5;

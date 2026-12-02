@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Balbal Book {{ book.n }} — {{ book.title }}</title>
+<style>
+{% include "base.css" %}
+/* level books */
+.uhead { display: grid; grid-template-columns: 1fr auto; gap: 4mm; align-items: end; border-bottom: 2px solid var(--ink); padding-bottom: 3mm; margin-bottom: 4mm; }
+.uhead .un { font: 700 10pt "Mono"; color: var(--action); letter-spacing: .08em; }
+.uhead h2 { font-size: 30pt; font-weight: 900; }
+.uhead .ar { font: 700 15pt "Arab"; }
+.uhead .icon { font: 30pt "Pic"; margin-right: 2mm; }
+.goals { display: grid; grid-template-columns: 1fr; gap: 1mm; margin-bottom: 4mm; }
+.goals .g { display: grid; grid-template-columns: 6mm 1fr 1fr; gap: 2mm; align-items: center; font-size: 10.5pt; }
+.goals .g [lang="ar"] { font-size: 10pt; line-height: 1.5; }
+.wt { width: 100%; border-collapse: collapse; }
+.wt td { border-bottom: 1px solid var(--line); padding: 1.35mm 1.5mm; vertical-align: middle; }
+.wt td.p { width: 9mm; font: 16pt "Pic"; text-align: center; }
+.wt td.e { width: 38mm; font-weight: 700; font-size: 12pt; }
+.wt td.e .old { font: 600 7pt "Mono"; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 1mm; margin-left: 1mm; vertical-align: middle; }
+.wt td.a { width: 38mm; font-size: 10.5pt; line-height: 1.35; }
+.wt td.x { font-size: 10pt; color: var(--muted); font-style: italic; }
+.wt tr:nth-child(odd) td { background: #FAFDFF; }
+.wsub { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 2mm; }
+.gbox { border: 1.5px solid var(--action); border-radius: 12px; padding: 4mm; margin-top: 4mm; break-inside: avoid; }
+.gbox h3 { font-size: 15pt; margin-bottom: 1.5mm; }
+.gt { width: 100%; border-collapse: collapse; margin-top: 2mm; font-size: 11pt; }
+.gt td { border-top: 1px solid var(--line); padding: 1.8mm 2mm; }
+.gt td.k { font: 700 9pt "Mono"; color: var(--action); width: 30mm; text-transform: uppercase; }
+.gt td.f { font-weight: 700; width: 62mm; }
+.gp { margin: 0; padding-left: 5mm; font-size: 11.5pt; }
+.gp li { padding: 1.4mm 0; }
+.wordbox { display: flex; flex-wrap: wrap; gap: 2mm; margin-bottom: 2.5mm; }
+.wordbox span { border: 1px solid var(--action); color: var(--action); border-radius: 99px; padding: .6mm 3mm; font-size: 10.5pt; font-weight: 600; }
+.gapl { margin: 0; padding-left: 5mm; font-size: 11.5pt; }
+.gapl li { padding: 1.1mm 0; }
+.trg { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm 6mm; }
+.trg div { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; align-items: end; border-bottom: 1px solid var(--line); padding-bottom: 1.5mm; }
+.trg .h { font: 11pt "Mono"; color: var(--muted); letter-spacing: .02em; }
+.trg [lang="ar"] { font-size: 11pt; line-height: 1.4; }
+.dlg { width: 100%; border-collapse: collapse; }
+.dlg td { padding: 1.8mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+.dlg td.s { width: 7mm; font: 700 10pt "Mono"; color: var(--speak); }
+.dlg td.en { font-weight: 600; font-size: 11.5pt; }
+.dlg td.ar, .say td.ar { width: 72mm; font-size: 10pt; line-height: 1.45; }
+.chal { border-radius: 12px; background: #FFF4F7; border: 1px solid #F3C9D5; padding: 4mm; break-inside: avoid; }
+.chal .t { font: 700 9pt "Mono"; letter-spacing: .1em; color: var(--speak); }
+.chal .en { font-weight: 700; font-size: 12.5pt; margin: 1mm 0; }
+.timer { display: flex; gap: 6mm; margin-top: 2mm; font-size: 10.5pt; }
+.pq { margin: 0; padding-left: 5mm; } .pq li { padding: 1.2mm 0; font-weight: 600; }
+.cue { border: 1.5px dashed var(--speak); border-radius: 10px; padding: 3.5mm 4mm; }
+.cue ul { margin: 1mm 0 0; padding-left: 5mm; }
+.mtch { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 8mm; font-size: 11pt; }
+.mtch div { border-bottom: 1px solid var(--line); padding: 1mm 0; display: flex; gap: 2mm; }
+.mtch b { font: 700 9.5pt "Mono"; color: var(--action); width: 6mm; }
+.map { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 3mm; }
+.map th { text-align: left; font: 700 8.5pt "Body"; letter-spacing: .08em; text-transform: uppercase; color: var(--action); border-bottom: 2px solid var(--ink); padding: 1.5mm 2mm; }
+.map td { border-bottom: 1px solid var(--line); padding: 1.8mm 2mm; }
+.map td.i { font: 18pt "Pic"; width: 10mm; }
+.map td.nn { font: 700 10pt "Mono"; color: var(--action); width: 8mm; }
+.cando { font-size: 10.5pt; }
+.cando .u { font: 700 9pt "Mono"; color: var(--action); margin-top: 2.5mm; }
+.cando div.g { display: grid; grid-template-columns: 6mm 1fr 1fr; gap: 2mm; padding: .8mm 0; border-bottom: 1px dotted var(--line); }
+.cando [lang="ar"] { font-size: 9.5pt; line-height: 1.4; }
+.selfc { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; font-size: 10.5pt; }
+.selfc [lang="ar"] { display: block; font-size: 9.5pt; line-height: 1.4; margin-left: 5.5mm; }
+.pr .ex { margin-bottom: 3mm; padding: 3mm 4mm; }
+</style>
+</head>
+<body>
+{% set AR = book.arabic == "full" %}
+{% set ARS = book.arabic in ("full", "summary") %}
+{% macro audiobox(id) -%}
+<div class="audio">{{ qr(book.audio_base ~ "#" ~ id, 14)|safe }}<div class="lbl">♪<br>AUDIO<br>{{ id }}</div></div>
+{%- endmacro %}
+{% macro ex(no, en, ar="") -%}
+<div class="exh"><span class="exno">{{ no }}</span><div><div class="instr">{{ en }}</div>{% if AR and ar %}<div class="instr-ar" lang="ar">{{ ar }}</div>{% endif %}</div></div>
+{%- endmacro %}
+{% macro hltitle(t) -%}{% set ws = t.split(" ") %}{% if ws|length == 1 %}<span class="hl">{{ t }}</span>{% else %}{{ ws[:-1]|join(" ") }} <span class="hl">{{ ws[-1] }}</span>{% endif %}{%- endmacro %}
+
+{% if part == "cover" %}<style>@page { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } } body{margin:0}</style>{% endif %}
+<!-- COVER -->
+<div class="cover">
+  <div class="band"></div>
+  <div class="logo">{{ logo|safe }}</div>
+  <div class="titles">
+    <div class="level">Book {{ book.n }} · {{ book.stage }}</div>
+    <h1>{{ hltitle(book.title) }}.</h1>
+    <div class="ar-title" lang="ar">{{ book.title_ar }}</div>
+  </div>
+  <div class="art">{% for p in book.cover_pics %}<span class="pic">{{ p }}</span>{% endfor %}</div>
+  <div class="bottom">
+    <div class="promise">{{ book.promise }}</div>
+    <div class="ar" lang="ar" style="font-size:13pt;margin-top:3mm">{{ book.promise_ar }}</div>
+    <div class="chips"><span class="chip">{{ units|length }} units</span><span class="chip">{{ new_words }} new words</span><span class="chip">{{ total }} words in total</span><span class="chip">{{ partners }} word partners</span><span class="chip">Audio by QR code</span></div>
+  </div>
+  <div class="outcomes">
+    <div class="oh">After this book you can</div>
+    {% for p, en, ar in book.outcomes %}<div class="orow"><span class="pic">{{ p }}</span><span>{{ en }}</span><span lang="ar">{{ ar }}</span></div>{% endfor %}
+  </div>
+  <div class="foot"><span>Balbal Book {{ book.n }} · {{ book.level }}</span><span>Prototype edition · audio links are placeholders</span></div>
+</div>
+
+{% if part != "cover" %}
+<!-- HOW TO USE -->
+<div class="pb">
+  <div class="eyebrow">Start here</div>
+  <h2 style="font-size:24pt;margin-bottom:3mm">How to use this <span class="hl">book</span></h2>
+  {% if ARS %}<p class="ar" lang="ar">كل وحدة خمس صفحات: الكلمات، ثم العبارات والقواعد، ثم التمارين، ثم الكلام. ادرس وحدة كل أسبوع: 20 إلى 30 دقيقة في اليوم، وقل كل شيء بصوت مسموع. بعد كل ثلاث وحدات توجد مراجعة.</p>{% else %}<p>Each unit has five pages: words, word partners and grammar, practice, and speaking. Study one unit a week, 20–30 minutes a day, and say everything out loud. There is a review after every three units.</p>{% endif %}
+  <div class="steps">
+    <div class="step"><div class="k">📖</div><div class="t">1 · Learn the words</div>{% if AR %}<div class="ar" lang="ar">اقرأ الكلمة والمعنى والمثال. استمع وكرّر.</div>{% else %}<div class="small">Read the word, the meaning and the example. Listen and repeat.</div>{% endif %}</div>
+    <div class="step"><div class="k">🔗</div><div class="t">2 · Learn words in pairs</div>{% if AR %}<div class="ar" lang="ar">احفظ العبارات كاملة، لا الكلمات وحدها.</div>{% else %}<div class="small">Learn word partners as one piece, not single words.</div>{% endif %}</div>
+    <div class="step"><div class="k">✍️</div><div class="t">3 · Practise</div>{% if AR %}<div class="ar" lang="ar">حلّ التمارين بدون النظر إلى صفحة الكلمات، ثم صحّح من مفتاح الإجابات.</div>{% else %}<div class="small">Do the exercises without looking back, then check the answer key.</div>{% endif %}</div>
+    <div class="step"><div class="k">🗣️</div><div class="t">4 · Speak</div>{% if AR %}<div class="ar" lang="ar">قل الجمل، ومثّل المحادثة، وسجّل صوتك في تحدي الـ60 ثانية.</div>{% else %}<div class="small">Say the sentences, act out the dialog and record your 60-second challenge.</div>{% endif %}</div>
+  </div>
+  <h3 style="font-size:14pt">What's inside</h3>
+  <table class="map">
+    <tr><th></th><th>#</th><th>Unit</th><th>Grammar for speaking</th><th style="text-align:right">New words</th></tr>
+    {% for u in units %}<tr><td class="i">{{ u.icon }}</td><td class="nn">{{ u.n }}</td><td><b>{{ u.title }}</b>{% if ARS %} <span class="ar" lang="ar" style="font-size:9.5pt">· {{ u.ar }}</span>{% endif %}</td><td>{{ u.grammar.title }}</td><td class="mono" style="text-align:right">{{ u.new }}</td></tr>{% endfor %}
+  </table>
+</div>
+
+{% for u in units %}
+<!-- UNIT {{ u.n }} · words -->
+<div class="pb">
+  <div class="uhead">
+    <div><div class="un">UNIT {{ u.n }} OF {{ units|length }}</div><h2><span class="icon pic">{{ u.icon }}</span>{{ hltitle(u.title) }}</h2>{% if ARS %}<div class="ar" lang="ar" style="text-align:left">{{ u.ar }}</div>{% endif %}</div>
+    {{ audiobox(u.n ~ ".1") }}
+  </div>
+  <div class="goals box">
+    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}
+  </div>
+  <div class="wsub"><span class="eyebrow">Key words · 1</span>{% if AR %}<span class="instr-ar" lang="ar">استمع وكرّر كل كلمة ومثالها.</span>{% endif %}</div>
+  <table class="wt">{% for w in u.words[:18] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
+</div>
+<div class="pb">
+  <div class="wsub"><span class="eyebrow">{{ u.title }} · Key words · 2</span>{{ audiobox(u.n ~ ".2") }}</div>
+  <table class="wt">{% for w in u.words[18:] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
+  <div class="counter"><span>Words so far</span><div class="bar"><span style="width:{{ (u.running / total * 100)|round(1) }}%"></span></div><b>{{ u.running }}</b></div>
+</div>
+
+<!-- UNIT {{ u.n }} · partners and grammar -->
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · Words that go together</div><h2>{{ u.title }}: word <span class="hl">partners</span></h2></div>{{ audiobox(u.n ~ ".3") }}</div>
+  {% if AR %}<p class="ar" lang="ar" style="margin:0 0 2mm">الإنجليز يتكلمون بعبارات جاهزة. احفظ كل عبارة كقطعة واحدة وقلها في جملة عنك.</p>{% endif %}
+  <div class="chunks" style="margin-top:0">{% for en, ar in u.partners %}<div class="ch"><b>{{ en }}</b><span lang="ar">{{ ar }}</span></div>{% endfor %}</div>
+  <div class="gbox">
+    <div class="eyebrow">Grammar for speaking</div>
+    <h3>{{ u.grammar.title }}</h3>
+    {% if ARS %}<p class="ar" lang="ar" style="margin:0">{{ u.grammar.ar }}</p>{% endif %}
+    <table class="gt">{% for k, f, e in u.grammar.rows %}<tr><td class="k">{{ k }}</td><td class="f">{{ f }}</td><td>{{ e }}</td></tr>{% endfor %}</table>
+  </div>
+  <div class="ex" style="margin-top:4mm">
+    {{ ex(u.n ~ ".1", "Complete the sentences.", "أكمل الجمل.") }}
+    <ol class="gp">{% for s, a in u.grammar.practice %}<li>{{ s.replace("___", "<span class='blank'></span>")|safe }}</li>{% endfor %}</ol>
+  </div>
+</div>
+
+<!-- UNIT {{ u.n }} · practice -->
+<div class="pb pr">
+  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · Practice</div><h2>{{ u.title }}: practise and <span class="hl">talk</span></h2></div></div>
+  <div class="ex">
+    {{ ex(u.n ~ ".2", "Cover the word pages. Complete each sentence with a word from the box.", "غطِّ صفحات الكلمات. أكمل كل جملة بكلمة من الصندوق.") }}
+    <div class="wordbox">{% for w in u.gap_box %}<span>{{ w }}</span>{% endfor %}</div>
+    <ol class="gapl">{% for g in u.gap %}<li>{{ g.s }}</li>{% endfor %}</ol>
+  </div>
+  <div class="ex">
+    {{ ex(u.n ~ ".3", "What's the English word? The first letter is there to help you.", "ما الكلمة بالإنجليزية؟ الحرف الأول موجود لمساعدتك.") }}
+    <div class="trg">{% for t in u.tr %}<div><span lang="ar">{{ t.ar }}</span><span class="h">{{ t.h }}</span></div>{% endfor %}</div>
+  </div>
+  <div class="ex">
+    {{ ex(u.n ~ ".4", "Write two sentences about you. Use two word partners from this unit.", "اكتب جملتين عنك. استخدم عبارتين من هذه الوحدة.") }}
+    <div class="line"></div><div class="line"></div>
+  </div>
+  <div class="ex">
+    {{ ex(u.n ~ ".5", "Talk about you. Answer out loud in full sentences.", "تكلّم عن نفسك. أجب بصوت مسموع بجمل كاملة.") }}
+    <table class="say">{% for q, qa, f in u.talk %}<tr><td class="en" style="font-size:11pt;width:70mm">{{ q }}</td><td class="muted" style="font-size:10.5pt">{{ f }}</td>{% if AR %}<td class="ar" lang="ar" style="width:48mm">{{ qa }}</td>{% endif %}</tr>{% endfor %}</table>
+  </div>
+</div>
+
+<!-- UNIT {{ u.n }} · speaking -->
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · Speak</div><h2>{{ u.title }}: say <span class="hl">it</span></h2></div>{{ audiobox(u.n ~ ".4") }}</div>
+  <div class="ex">
+    {{ ex(u.n ~ ".6", "Listen and say each sentence three times. Then change one word to make it true for you.", "استمع وقل كل جملة ثلاث مرات. ثم غيّر كلمة لتصبح صحيحة عنك.") }}
+    <table class="say">{% for en, ar in u.say %}<tr><td class="ic">🔊</td><td class="en" style="font-size:11.5pt">{{ en }}</td>{% if AR %}<td class="ar" lang="ar">{{ ar }}</td>{% endif %}</tr>{% endfor %}</table>
+  </div>
+  <div class="ex">
+    {{ ex(u.n ~ ".7", "Conversation. Listen, then act it out with a friend. Swap roles.", "محادثة. استمع ثم مثّلها مع صديق. تبادلا الأدوار.") }}
+    <table class="dlg">{% for s, en, ar in u.dialog %}<tr><td class="s">{{ s }}</td><td class="en">{{ en }}</td>{% if AR %}<td class="ar" lang="ar">{{ ar }}</td>{% endif %}</tr>{% endfor %}</table>
+  </div>
+  <div class="chal">
+    <div class="t">60-SECOND CHALLENGE · {{ u.n }}.8</div>
+    <div class="en">{{ u.challenge[0] }}</div>
+    {% if AR %}<div class="ar" lang="ar" style="font-size:10.5pt">{{ u.challenge[1] }}</div>{% endif %}
+    <div class="timer"><span><span class="cb"></span>I spoke for 30 s</span><span><span class="cb"></span>45 s</span><span><span class="cb"></span>60 s</span><span><span class="cb"></span>I recorded myself</span></div>
+    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Then I checked:</b><span><span class="cb"></span>5+ new words</span><span><span class="cb"></span>2 word partners</span><span><span class="cb"></span>the grammar</span><span><span class="cb"></span>no long stops</span></div>
+  </div>
+</div>
+
+{% if u.speaking %}
+<!-- UNIT {{ u.n }} · IELTS speaking -->
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · IELTS Speaking</div><h2>{{ u.title }}: exam <span class="hl">practice</span></h2></div></div>
+  <div class="ex">{{ ex("Part 1", "Answer each question in 2–3 sentences. Give a reason or an example.") }}<ol class="pq">{% for q in u.speaking.part1 %}<li>{{ q }}</li>{% endfor %}</ol></div>
+  <div class="ex">{{ ex("Part 2", "You have one minute to prepare. Then speak for up to two minutes.") }}
+    <div class="cue"><b>{{ u.speaking.part2.topic }}</b><div class="small">You should say:</div><ul>{% for p in u.speaking.part2.points %}<li>{{ p }}</li>{% endfor %}</ul></div></div>
+  <div class="ex">{{ ex("Part 3", "Discuss. Give your opinion, a reason and an example.") }}<ol class="pq">{% for q in u.speaking.part3 %}<li>{{ q }}</li>{% endfor %}</ol></div>
+</div>
+{% endif %}
+
+{% if reviews[u.n] %}{% set r = reviews[u.n] %}
+<!-- REVIEW {{ r.n }} -->
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Review {{ r.n }} · Units {{ r.units[0].n }}–{{ r.units[-1].n }}</div><h2>Do you <span class="hl">remember</span>?</h2></div>{% if ARS %}<div class="ar" lang="ar">مراجعة</div>{% endif %}</div>
+  <div class="ex">
+    {{ ex("R" ~ r.n ~ ".1", "Write the English word.", "اكتب الكلمة بالإنجليزية.") }}
+    <div class="trg">{% for t in r.tr %}<div><span lang="ar">{{ t.ar }}</span><span class="h">{{ t.h }}</span></div>{% endfor %}</div>
+  </div>
+  <div class="ex">
+    {{ ex("R" ~ r.n ~ ".2", "Match the word partners with their meanings. Write the letter.", "صِل كل عبارة بمعناها. اكتب الحرف.") }}
+    <div class="mtch">{% for i in range(8) %}<div><b>{{ i + 1 }}</b>{{ r.match.left[i] }} <span class="blank" style="min-width:8mm;margin-left:auto"></span></div><div><b>{{ "abcdefgh"[i] }}</b><span lang="ar">{{ r.match.right[i] }}</span></div>{% endfor %}</div>
+  </div>
+  <div class="ex">
+    {{ ex("R" ~ r.n ~ ".3", "Odd one out. Circle the word that is not in the group.", "الكلمة الغريبة. ضع دائرة حول الكلمة التي ليست من المجموعة.") }}
+    <div class="odd">{% for o in r.odd %}<div><span class="mono">{{ loop.index }}</span>{% for w in o["items"] %}<span>{{ w }}</span>{% endfor %}</div>{% endfor %}</div>
+  </div>
+</div>
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Review {{ r.n }} · Speaking</div><h2>Speak and <span class="hl">race</span></h2></div></div>
+  <div class="ex">
+    {{ ex("R" ~ r.n ~ ".4", "Word race: for each unit, write all the words you remember in two minutes.", "سباق الكلمات: لكل وحدة اكتب كل الكلمات التي تتذكرها في دقيقتين.") }}
+    <div class="wgrid">{% for x in r.units %}<div><div class="small" style="font-weight:700">{{ x.icon }} {{ x.title }}</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>{% endfor %}</div>
+  </div>
+  <div class="ex">
+    {{ ex("R" ~ r.n ~ ".5", "Speaking circuit: one minute for each topic, no stopping. Record yourself and listen.", "دائرة الكلام: دقيقة لكل موضوع بدون توقف. سجّل صوتك واستمع.") }}
+    <table class="say">{% for x in r.units %}<tr><td class="ic">{{ x.icon }}</td><td class="en" style="font-size:11pt">{{ x.challenge[0] }}</td></tr>{% endfor %}</table>
+  </div>
+  <div class="chal">
+    <div class="t">YOUR PROGRESS</div>
+    <div class="en">You now know about {{ r.units[-1].running }} English words.</div>
+    {% if AR %}<div class="ar" lang="ar" style="font-size:10.5pt">أنت الآن تعرف نحو {{ r.units[-1].running }} كلمة إنجليزية. استمر!</div>{% endif %}
+  </div>
+  <div class="ex" style="margin-top:4mm">
+    {{ ex("R" ~ r.n ~ ".6", "Can you do it? Tick the goals you can do now. Go back to any unit you are not sure about.", "هل تستطيع؟ ضع علامة على الأهداف التي تستطيعها الآن، وارجع إلى أي وحدة لست متأكدًا منها.") }}
+    <div class="cando">{% for x in r.units %}<div class="u">{{ x.icon }} UNIT {{ x.n }} · {{ x.title|upper }}</div>{% for en, ar in x.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}{% endfor %}</div>
+  </div>
+</div>
+{% endif %}
+{% endfor %}
+
+<!-- WORD LIST -->
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Word list</div><h2>Words A–<span class="hl">Z</span></h2></div>{% if ARS %}<div class="ar" lang="ar">قائمة الكلمات</div>{% endif %}</div>
+  <div class="idx">{% for en, ar in index %}<div><span>{{ en }}</span><span class="ar" lang="ar">{{ ar }}</span></div>{% endfor %}</div>
+</div>
+
+<!-- ANSWER KEY -->
+<div class="pb">
+  <div class="head"><div><h2>Answer <span class="hl">key</span></h2></div>{% if ARS %}<div class="ar" lang="ar">مفتاح الإجابات</div>{% endif %}</div>
+  <div class="key">
+  {% for u in units %}
+    <div><div class="id">{{ u.n }}.1</div>{% for s, a in u.grammar.practice %}{{ loop.index }} {{ a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">{{ u.n }}.2</div>{% for g in u.gap %}{{ loop.index }} {{ g.a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">{{ u.n }}.3</div>{% for t in u.tr %}{{ t.a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    {% if reviews[u.n] %}{% set r = reviews[u.n] %}
+    <div><div class="id">R{{ r.n }}.1</div>{% for t in r.tr %}{{ t.a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">R{{ r.n }}.2</div>{% for a in r.match.answer %}{{ loop.index }}{{ a }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">R{{ r.n }}.3</div>{% for o in r.odd %}{{ loop.index }} {{ o.answer }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    {% endif %}
+  {% endfor %}
+  </div>
+</div>
+
+<!-- CAN DO -->
+<div class="pb">
+  <div class="head"><div><h2>Can you <span class="hl">do it</span>?</h2></div>{% if ARS %}<div class="ar" lang="ar">هل تستطيع؟</div>{% endif %}</div>
+  <div class="cando">
+  {% for u in units %}<div class="u">{{ u.icon }} UNIT {{ u.n }} · {{ u.title|upper }}</div>
+    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}
+  {% endfor %}
+  </div>
+  <p class="small muted" style="margin-top:5mm">This book prepares you for {{ book.level }}; it does not give a CEFR certificate. Pictures: Noto Emoji by Google, SIL Open Font License 1.1.</p>
+</div>
+{% endif %}
+</body>
+</html>

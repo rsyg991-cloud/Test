@@ -53,12 +53,12 @@ python3 scripts/a1/build.py --site-url https://YOUR-DOMAIN --publish  # also pub
 
 - `--site-url` (or `A1_SITE_URL`) is the address the QR codes open. The build stops without it, so a book
   is never printed with dead codes. Publish only with the production domain.
-- Fonts are the site's own files: Thmanyah Serif Display Black (headlines), Thmanyah Sans 400/500/700/900
-  (all other text, Arabic and English) from `app/fonts/thmanyah/`, JetBrains Mono 500/700 for numbers.
+- Fonts are the site's own files, set up in `books/common.py` and shared with every book: Thmanyah
+  Serif Display Black (headlines), Thmanyah Sans 400/500/700/900 (all other text, Arabic and English)
+  from `app/fonts/thmanyah/`, JetBrains Mono 500/700 for numbers, and DejaVu only for ♪ ✓ ✗ →.
   Colours, highlighter, radii and the logo follow `app/globals.css` and `public/brand/`.
 - Chrome or Chromium prints the PDF (`--chrome PATH` or `$CHROME` if it isn't on the PATH).
-- Thmanyah ends up embedded (subset) in the PDF. Check the Thmanyah licence covers a PDF you sell or
-  give away before publishing (see the Brand section of the README).
+- Thmanyah ends up embedded (subset) in the PDF: approved by the owner for the books (December 2026).
 
 ## n8n
 

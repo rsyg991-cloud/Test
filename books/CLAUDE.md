@@ -1,0 +1,79 @@
+# Balbal books · بلبل
+
+PDF workbooks that teach English to Arabic speakers, sold online under the Balbal brand.
+Goal of every book: a big vocabulary and the confidence to speak from page one.
+
+## Build
+
+Run from `books/`. Once, at the repository root: `npm install` (it brings JetBrains Mono).
+
+```bash
+pip install -r requirements.txt     # Python 3.10+
+python build_a0.py                  # → out/balbal-a0-first-words.pdf
+python build_level.py 1             # → out/balbal-book1-first-steps.pdf (Books 1–7: pass the number)
+```
+
+Needs Google Chrome (or Edge). If it is not found, set `CHROME=/path/to/chrome`. `out/` is not
+committed: rebuild the PDFs.
+
+The detailed A1 Unit 1 sample (the free unit behind the `/a1` landing page) has its own builder:
+`scripts/a1/build.py` from `content/a1/u01.yaml`, with recorded audio. See `docs/a1-workbook.md`.
+
+## How it works
+
+One content file per book → Jinja2 HTML template → headless Chrome → A4 PDF.
+
+| Path | What it is |
+|---|---|
+| `content/a0.py` | A0 book content: letters, numbers, 18 picture topics, dialogs, word partners |
+| `content/book1.py` | Book 1 content: 12 units (words, word partners, grammar, say-it sentences, dialog, talk, 60-second challenge) |
+| `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
+| `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
+| `templates/base.css` | Styles shared by every book |
+| `common.py` | Shared helpers: fonts (`font_faces`), logo, `qr_svg`, `isolate_latin`, `find_chrome` |
+| `assets/fonts/` | Noto Color Emoji (pictures) and DejaVu (only the symbols Thmanyah lacks), with licences |
+
+The logo comes from the site (`public/brand/`).
+
+## Series plan (8 books, tied to the platform's 7 stages)
+
+| Book | Level | Words (cumulative, approx.) | Status |
+|---|---|---|---|
+| A0 · First words | A0 | 331 + 72 phrases | Done (62 pages) |
+| 1 · First steps | A0 → A1 | 812 (481 new) | Done (78 pages) |
+| 2 · Everyday English | A1 → A2 | ~1,600 | Not started |
+| 3 · Ready for IELTS | A2 → B1 | ~2,500 | Not started |
+| 4 · Foundation | B1 → B1+ | ~3,300 | Not started |
+| 5 · Development | B1+ → B2 | ~4,500 | Not started |
+| 6 · Advanced | B2 → C1 | ~5,500 + Academic Word List | Not started |
+| 7 · Exam Mastery | C1 | ~6,500 | Not started |
+
+Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
+
+**Next task:** Book 2 (A1 → A2) as `content/book2.py`, same format as `book1.py`, about 800
+new words (12 units × ~65). From Book 3 on, add `speaking=dict(part1=[...], part2=dict(topic=...,
+points=[...]), part3=[...])` to each unit for IELTS speaking, and set `arabic` to "summary"
+(Book 3) or "none" (Books 4–7; word meanings stay in Arabic).
+
+The platform's own curriculum for the same stages is in `content/` at the repository root
+(`content/stageList.ts`, General English units in `content/general/`): use it to keep a book's
+topics and grammar in step with its stage.
+
+## Rules
+
+- English learning material stays English and left-to-right. Arabic explanations use simple
+  Modern Standard Arabic in the books; marketing text uses Saudi/Gulf dialect.
+- Wrap English inside Arabic text through `isolate_latin` (already done in the builders), or
+  the word order breaks.
+- Brand: the site's tokens (`app/globals.css`): paper #FFFFFF, sheet #F2F9FE, ink #0A2540,
+  action #0B5E8E, tile #4CC3F5, highlighter #BFE8FB; one highlighted word per headline;
+  headlines in Thmanyah Serif Display Black only.
+- Fonts: the books use the site's fonts, Thmanyah and JetBrains Mono (the owner's decision,
+  December 2026). `common.py` reads them from `app/fonts/thmanyah/` and `node_modules/`; never
+  copy the Thmanyah files into `books/` or share them as files. They are embedded in the PDFs.
+- No passwords, API keys or database URLs in any file.
+- Do not use the n8n account that is linked in Claude (n8n.ftcksu.com). It is a work account,
+  not Balbal's.
+- Check every build visually: `pdftoppm -r 45 -png out/<file>.pdf out/p`, then look at the pages.
+  Check for empty space, overflow and broken Arabic/English order. `pdffonts out/<file>.pdf`
+  should list only Thmanyah, JetBrains Mono, DejaVu and Noto Color Emoji.

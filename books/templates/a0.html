@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Balbal A0 — First words</title>
+<style>
+{% include "base.css" %}
+</style>
+</head>
+<body>
+
+{% macro audiobox(id) -%}
+<div class="audio">{{ qr(book.audio_base ~ "#" ~ id, 14)|safe }}<div class="lbl">♪<br>AUDIO<br>{{ id }}</div></div>
+{%- endmacro %}
+{% macro picture(p, cls="") -%}
+{% if p.startswith("#") %}<div class="swatch {{ cls }}" style="background:{{ p }}"></div>{% else %}<div class="pic {{ cls }}">{{ p }}</div>{% endif %}
+{%- endmacro %}
+
+{% if part == "cover" %}<style>@page { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } } body{margin:0}</style>{% endif %}
+<!-- COVER -->
+<div class="cover">
+  <div class="band"></div>
+  <div class="logo">{{ logo|safe }}</div>
+  <div class="titles">
+    <div class="level">A0 · Absolute beginner</div>
+    <h1>First <span class="hl">words</span>.</h1>
+    <div class="ar-title" lang="ar">أول كلماتك بالإنجليزي</div>
+  </div>
+  <div class="art"><span class="pic">🍎</span><span class="pic">🐫</span><span class="pic">🏠</span><span class="pic">☕</span><span class="pic">🚗</span><span class="pic">☀️</span><span class="pic">📱</span><span class="pic">🕌</span><span class="pic">⚽</span></div>
+  <div class="bottom">
+    <div class="promise">Start from zero: the alphabet, numbers and more than {{ (total_words // 50) * 50 }} everyday words with pictures, and sentences to say them out loud from the first day.</div>
+    <div class="ar" lang="ar" style="font-size:13pt;margin-top:3mm">ابدأ من الصفر: الحروف والأرقام وأكثر من {{ (total_words // 50) * 50 }} كلمة يومية بالصور، وجمل تقولها بصوتك من أول يوم.</div>
+    <div class="chips"><span class="chip">26 letters</span><span class="chip">{{ themes|length }} topics</span><span class="chip">{{ total_words }} words</span><span class="chip">{{ total_chunks }} word partners</span><span class="chip">Audio by QR code</span></div>
+  </div>
+  <div class="outcomes">
+    <div class="oh">After this book you can</div>
+    <div class="orow"><span class="pic">🙋</span><span>Say who you are and where you’re from</span><span lang="ar">تعرّف بنفسك ومن وين أنت</span></div>
+    <div class="orow"><span class="pic">👨‍👩‍👧</span><span>Talk about your family, home and day</span><span lang="ar">تتكلم عن عائلتك وبيتك ويومك</span></div>
+    <div class="orow"><span class="pic">🛒</span><span>Ask for things and prices in a shop</span><span lang="ar">تطلب أشياء وتسأل عن السعر</span></div>
+  </div>
+  <div class="foot"><span>Balbal A0 · English from zero</span><span>Prototype edition · audio links are placeholders</span></div>
+</div>
+
+{% if part != "cover" %}
+<!-- HOW TO USE -->
+<div class="pb">
+  <div class="eyebrow">Start here</div>
+  <h2 style="font-size:24pt;margin-bottom:4mm">How to use this <span class="hl">book</span></h2>
+  <p class="ar" lang="ar">هذا الكتاب لمن يبدأ من الصفر. هدفه أن تعرف الحروف، وأن تتعلم أكثر من {{ (total_words // 50) * 50 }} كلمة يومية، وأن تقول بها جملًا قصيرة بصوتك. ادرس 20 دقيقة في اليوم: موضوع واحد كل يومين.</p>
+  <div class="steps">
+    <div class="step"><div class="k">👀</div><div class="t">Look</div><div class="ar" lang="ar">انظر إلى الصورة والكلمة والمعنى.</div></div>
+    <div class="step"><div class="k">🎧</div><div class="t">Listen</div><div class="ar" lang="ar">امسح رمز QR واستمع إلى كل كلمة.</div></div>
+    <div class="step"><div class="k">🗣️</div><div class="t">Say it out loud</div><div class="ar" lang="ar">كرّر كل كلمة بصوت مسموع ثلاث مرات.</div></div>
+    <div class="step"><div class="k">✋</div><div class="t">Cover and remember</div><div class="ar" lang="ar">غطِّ الكلمات وانظر إلى الصور فقط. هل تتذكّر؟</div></div>
+    <div class="step"><div class="k">✍️</div><div class="t">Write</div><div class="ar" lang="ar">اكتب الكلمات في التمرين أو في دفترك.</div></div>
+    <div class="step"><div class="k">💬</div><div class="t">Talk about you</div><div class="ar" lang="ar">أكمل الجمل عن نفسك وقلها بصوتك. هذا أهم جزء.</div></div>
+  </div>
+  <div class="box"><div class="ar" lang="ar"><b>قاعدة ذهبية:</b> لا تحفظ الكلمة وحدها. قلها في جملة: لا تقل «apple» فقط، بل «I like apples». كل موضوع في هذا الكتاب فيه جمل جاهزة لتتكلم من أول يوم.</div></div>
+  <h3 style="margin:6mm 0 2mm">What's inside</h3>
+  <table class="say">
+    <tr><td class="ic">🔤</td><td class="en">Part 1 · Letters and sounds</td><td class="ar" lang="ar">الحروف وأصواتها</td></tr>
+    <tr><td class="ic">🔢</td><td class="en">Part 2 · Numbers</td><td class="ar" lang="ar">الأرقام</td></tr>
+    <tr><td class="ic">🖼️</td><td class="en">Part 3 · {{ themes|length }} picture topics and reviews</td><td class="ar" lang="ar">مواضيع مصوّرة ومراجعات</td></tr>
+    <tr><td class="ic">💬</td><td class="en">Part 4 · Little words and your first 20 sentences</td><td class="ar" lang="ar">كلمات صغيرة وأول 20 جملة</td></tr>
+    <tr><td class="ic">📒</td><td class="en">Part 5 · Word list A–Z and answer key</td><td class="ar" lang="ar">قائمة الكلمات ومفتاح الإجابات</td></tr>
+  </table>
+</div>
+
+<!-- PART 1 -->
+<div class="pb part"><div class="n">PART 1</div><h1>Letters and <span class="hl">sounds</span></h1><div class="ar" lang="ar">الحروف وأصواتها</div><div class="bigpics">🔤 ✍️ 🗣️</div></div>
+
+<div class="pb">
+  <div class="head"><h2>The English alphabet</h2><div class="ar" lang="ar">الحروف الإنجليزية</div></div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:4mm">
+    <div class="ar" lang="ar" style="flex:1">في الإنجليزية 26 حرفًا، ولكل حرف شكلان: كبير (A) وصغير (a). نكتب من اليسار إلى اليمين، ونبدأ الجملة وأسماء الناس والأماكن بحرف كبير. والحروف لا تتصل ببعضها كما في العربية.</div>
+    {{ audiobox("0.1") }}
+  </div>
+  <div class="abc-grid">{% for l in letters %}<div>{{ l[0] }}<span>{{ l[0]|lower }}</span></div>{% endfor %}</div>
+  <div class="ex keep"><div class="exh"><span class="exno">0.1</span><span class="instr">Listen and say the alphabet. Then sing it from A to Z.</span></div><div class="instr-ar ar" lang="ar">استمع وقل الحروف، ثم ردّدها من A إلى Z.</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">0.2</span><span class="instr">Vowels and consonants</span></div>
+    <div class="ar" lang="ar">الحروف المتحركة الخمسة هي <b class="lat">A E I O U</b>. لكل منها صوت قصير وصوت طويل مثل اسمه. الباقي حروف ساكنة. أكثر ما يخلط بينه المتعلم العربي: <b class="lat">P / B</b> و<b class="lat">V / F</b>.</div></div>
+</div>
+
+{% for l in letters %}
+{% if loop.index0 % 3 == 0 %}<div class="pb"><div class="head"><h2>Letters {{ l[0] }}{% for x in letters[loop.index0+1:loop.index0+3] %}{% if loop.last %} and {% else %}, {% endif %}{{ x[0] }}{% endfor %}</h2>{{ audiobox("L" ~ l[0]) }}</div>{% endif %}
+  <div class="letter">
+    <div class="tile"><div class="big">{{ l[0] }}<span>{{ l[0]|lower }}</span></div><div class="snd">{{ l[1] }}</div></div>
+    <div>
+      <div class="tip ar" lang="ar">{{ l[2] }}</div>
+      <div class="lwords">{% for pic, en, ar, st in l[3] %}<div class="lw"><div class="pic">{{ pic }}</div><div class="w">{% if en[0]|upper == l[0] %}<b>{{ en[0] }}</b>{{ en[1:] }}{% else %}{{ en }}{% endif %}</div><div class="ar" lang="ar">{{ ar }}</div></div>{% endfor %}</div>
+      <div class="trace"><span class="first">{{ l[0] }}{{ l[0]|lower }}</span><span>{{ l[0] }}{{ l[0]|lower }}</span><span>{{ l[0] }}{{ l[0]|lower }}</span><span>{{ l[0] }}{{ l[0]|lower }}</span><span>{{ l[0] }}{{ l[0]|lower }}</span></div>
+      <div class="trace"><span class="first">{{ l[3][0][1] }}</span><span>{{ l[3][0][1] }}</span><span>{{ l[3][0][1] }}</span></div>
+    </div>
+  </div>
+{% if loop.index0 % 3 == 2 or loop.last %}</div>{% endif %}
+{% endfor %}
+
+<div class="pb">
+  <div class="head"><h2>Letter pairs</h2><div class="ar" lang="ar">حرفان وصوت واحد</div></div>
+  <div class="ar" lang="ar" style="margin-bottom:4mm">بعض الحروف تأتي معًا وتعطي صوتًا واحدًا جديدًا. هذه أهمها.</div>
+  <div class="pairs">{% for p in pairs %}<div class="pair"><div class="pp">{{ p[0] }}</div><div><div class="mono small" style="color:var(--action)">{{ p[1] }} <span class="ar" lang="ar" style="display:inline;font-size:9.5pt">{{ p[2] }}</span></div><div class="pw">{% for pic, en, ar in p[3] %}<div><div class="pic">{{ pic }}</div><b>{{ en }}</b><div class="ar small" lang="ar" style="text-align:center">{{ ar }}</div></div>{% endfor %}</div></div></div>{% endfor %}</div>
+  <div class="ex keep" style="margin-top:5mm"><div class="exh"><span class="exno">0.3</span><span class="instr">Write the missing letters.</span></div><div class="instr-ar ar" lang="ar">اكتب الحروف الناقصة.</div>
+    <div class="mono" style="font-size:15pt;letter-spacing:1.5mm;line-height:2.2">A B _ D E _ G H _ J K _ M N _ P Q _ S T _ V W _ Y Z</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">0.4</span><span class="instr">Write the small letters.</span></div><div class="instr-ar ar" lang="ar">اكتب الحرف الصغير بجانب الكبير.</div>
+    <div class="mono" style="font-size:15pt;letter-spacing:1mm;line-height:2.2">B __ &nbsp; D __ &nbsp; G __ &nbsp; Q __ &nbsp; R __ &nbsp; E __ &nbsp; H __ &nbsp; N __</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">0.5</span><span class="instr">Spell your name out loud. Then write it in English.</span></div><div class="instr-ar ar" lang="ar">تهجَّ اسمك بصوتك، ثم اكتبه بالإنجليزية.</div><div class="line"></div></div>
+</div>
+
+<!-- PART 2 -->
+<div class="pb">
+  <div class="eyebrow">Part 2</div>
+  <div class="head"><h2>Numbers</h2><div style="display:flex;gap:3mm;align-items:center"><div class="ar" lang="ar">الأرقام</div>{{ audiobox("N") }}</div></div>
+  <div class="nums">{% for n, en, ar in numbers %}<div class="num"><div class="d">{{ n }}</div><div class="w">{{ en }}</div><div class="ar" lang="ar">{{ ar }}</div></div>{% endfor %}</div>
+  <div class="nums" style="grid-template-columns:repeat(8,1fr);margin-top:3mm">{% for n, en in tens %}<div class="num"><div class="d">{{ n }}</div><div class="w">{{ en }}</div></div>{% endfor %}</div>
+  <div class="box" style="margin-top:4mm"><div class="ar" lang="ar">بعد العشرين نجمع: <b class="lat">twenty-one</b> = 21، <b class="lat">thirty-five</b> = 35. انتبه إلى الفرق بين <b class="lat">thirteen (13)</b> و<b class="lat">thirty (30)</b>: الضغط في 13 على آخر الكلمة، وفي 30 على أولها.</div></div>
+  <div class="ex keep" style="margin-top:4mm"><div class="exh"><span class="exno">0.6</span><span class="instr">Say these numbers out loud: 7 · 12 · 15 · 18 · 20 · 34 · 50 · 99</span></div><div class="instr-ar ar" lang="ar">قل هذه الأرقام بصوتك.</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">0.7</span><span class="instr">Talk about you.</span></div>
+    <div class="talk"><div><span class="f">I'm ___ years old.</span><div class="line"></div></div><div><span class="f">My phone number is ___.</span><div class="line"></div></div></div>
+    <ul class="check"><li><span class="cb"></span>I said them out loud 3 times.</li></ul></div>
+</div>
+
+<!-- PART 3 -->
+<div class="pb part"><div class="n">PART 3</div><h1>Picture <span class="hl">topics</span></h1><div class="ar" lang="ar">مواضيع مصوّرة</div><div class="bigpics">👨‍👩‍👧 🍞 🏠 🚗 ☀️</div></div>
+
+{% for t in themes %}
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Topic {{ loop.index }} of {{ themes|length }}</div><h2>{{ t.title }}</h2></div><div style="display:flex;gap:3mm;align-items:center"><div class="ar" lang="ar">{{ t.ar }}</div>{{ audiobox("T" ~ loop.index) }}</div></div>
+  <div class="pd{% if t.words|length <= 12 %} few{% endif %}">{% for pic, en, ar, st in t.words %}<div class="card">{{ picture(pic) }}<div class="w">{{ en }}</div><div class="st">{{ st }}</div><div class="ar" lang="ar">{{ ar }}</div></div>{% endfor %}</div>
+  <div class="chunks"><div class="ct">Word partners <span class="ar" lang="ar" style="display:inline;font-size:10pt">كلمات تأتي معًا</span></div>{% for en, ar in t.chunks %}<div class="ch"><b>{{ en }}</b><span class="ar" lang="ar">{{ ar }}</span></div>{% endfor %}</div>
+  <div class="counter"><span>Words so far</span><div class="bar"><span style="width:{{ (t.running / total_words * 100)|round(1) }}%"></span></div><b>{{ t.running }}</b></div>
+</div>
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Topic {{ loop.index }} · Speak and practise</div><h2>{{ t.title }}: <span class="hl">say it</span></h2></div><div class="ar" lang="ar">تكلّم وتدرّب</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">{{ loop.index }}.1</span><span class="instr">Listen and say these sentences. Then change one word and say them again.</span></div><div class="instr-ar ar" lang="ar">استمع وقل هذه الجمل، ثم غيّر كلمة واحدة وقلها من جديد.</div>
+    <table class="say">{% for en, ar in t.say %}<tr><td class="ic">🗣️</td><td class="en">{{ en }}</td><td class="ar" lang="ar">{{ ar }}</td></tr>{% endfor %}</table></div>
+  <div class="ex keep"><div class="exh"><span class="exno">{{ loop.index }}.2</span><span class="instr">Cover the last page. Look at the pictures and write the words.</span></div><div class="instr-ar ar" lang="ar">غطِّ الصفحة السابقة، وانظر إلى الصور واكتب الكلمات.</div>
+    <div class="wgrid">{% for i in t.write %}{% set w = t.words[i] %}<div class="wg">{{ picture(w[0]) }}<div class="line"></div></div>{% endfor %}</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">{{ loop.index }}.3</span><span class="instr">Talk about you. Complete, then say each sentence 3 times.</span></div><div class="instr-ar ar" lang="ar">أكمل الجمل عن نفسك، ثم قل كل جملة ثلاث مرات بصوتك.</div>
+    <div class="talk">{% for f in t.talk %}<div><span class="f">{{ f }}</span><div class="line"></div></div>{% endfor %}</div>
+    <ul class="check"><li><span class="cb"></span>I said them out loud.</li><li><span class="cb"></span>I recorded myself.</li><li><span class="cb"></span>I said them to a friend.</li></ul></div>
+  <div class="ex keep"><div class="exh"><span class="exno">{{ loop.index }}.4</span><span class="instr">Conversation. Listen, then say it with a friend. Change one answer to make it true for you.</span></div><div class="instr-ar ar" lang="ar">محادثة: استمع، ثم مثّلها مع صديق، وغيّر إجابة واحدة لتكون صحيحة عنك.</div>
+    <table class="say">{% for who, en, ar in t.dialog %}<tr><td class="ic mono" style="font:700 11pt Mono;color:var(--action)">{{ who }}</td><td class="en">{{ en }}</td><td class="ar" lang="ar">{{ ar }}</td></tr>{% endfor %}</table></div>
+</div>
+{% if reviews.get(loop.index) %}{% set r = reviews[loop.index] %}
+<div class="pb">
+  <div class="head"><div><div class="eyebrow">Review · Topics {{ loop.index - r.titles|length + 1 }}–{{ loop.index }}</div><h2>Do you <span class="hl">remember</span>?</h2></div><div class="ar" lang="ar">مراجعة</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">R{{ loop.index }}.1</span><span class="instr">What is it? Write the word.</span></div><div class="instr-ar ar" lang="ar">ما هذا؟ اكتب الكلمة.</div>
+    <div class="wgrid" style="grid-template-columns:repeat(4,1fr)">{% for w in r.quiz %}<div class="wg">{{ picture(w[0]) }}<div class="line"></div></div>{% endfor %}</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">R{{ loop.index }}.2</span><span class="instr">Odd one out. Circle the word that is not in the group.</span></div><div class="instr-ar ar" lang="ar">ضع دائرة حول الكلمة المختلفة عن المجموعة.</div>
+    <div class="odd">{% for o in r.odd %}<div><span class="mono small" style="border:0">{{ loop.index }}</span>{% for w in o.words %}<span>{{ w }}</span>{% endfor %}</div>{% endfor %}</div></div>
+  <div class="ex keep"><div class="exh"><span class="exno">R{{ loop.index }}.3</span><span class="instr">Speaking challenge: say one sentence for each picture. Try to talk for 30 seconds.</span></div><div class="instr-ar ar" lang="ar">تحدٍّ: قل جملة عن كل صورة، وحاول أن تتكلم 30 ثانية دون توقف.</div>
+    <div class="talkpics">{% for w in r.talk %}<div>{{ picture(w[0]) }}</div>{% endfor %}</div>
+    <div class="small muted" style="margin-top:2mm">Example: I like {{ r.talk[0][1] }}. · This is a … · I have a … · My … is …</div>
+    <ul class="check"><li><span class="cb"></span>30 seconds</li><li><span class="cb"></span>45 seconds</li><li><span class="cb"></span>60 seconds</li></ul></div>
+  <div class="ex keep"><div class="exh"><span class="exno">R{{ loop.index }}.4</span><span class="instr">Word race: for each topic, write all the words you remember in one minute.</span></div><div class="instr-ar ar" lang="ar">سباق الكلمات: لكل موضوع، اكتب كل الكلمات التي تتذكرها في دقيقة واحدة.</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm">{% for title in r.titles %}<div><b class="small">{{ title }}</b><div class="line"></div><div class="line"></div></div>{% endfor %}</div></div>
+</div>
+{% endif %}
+{% endfor %}
+
+<!-- PART 4 -->
+<div class="pb">
+  <div class="eyebrow">Part 4</div>
+  <div class="head"><h2>Little <span class="hl">words</span></h2><div class="ar" lang="ar">كلمات صغيرة مهمة جدًا</div></div>
+  <div class="ar" lang="ar" style="margin-bottom:3mm">هذه الكلمات ليس لها صور، لكنك ستستعملها في كل جملة تقريبًا.</div>
+  <table class="say">{% for en, ar, ex in little %}<tr><td class="en">{{ en }}</td><td class="ar" lang="ar">{{ ar }}</td><td class="muted">{{ ex }}</td></tr>{% endfor %}</table>
+</div>
+<div class="pb">
+  <div class="head"><h2>Your first 20 <span class="hl">sentences</span></h2><div style="display:flex;gap:3mm;align-items:center"><div class="ar" lang="ar">أول 20 جملة</div>{{ audiobox("S") }}</div></div>
+  <div class="ar" lang="ar" style="margin-bottom:3mm">قل هذه الجمل كل يوم حتى تقولها دون أن تنظر. ضع علامة على كل جملة تحفظها.</div>
+  <table class="sent">{% for en, ar in starters %}<tr><td class="n">{{ loop.index }}</td><td class="en">{{ en }}</td><td class="ar" lang="ar">{{ ar }}</td><td style="width:7mm"><span class="cb"></span></td></tr>{% endfor %}</table>
+</div>
+
+<!-- PART 5 -->
+<div class="pb">
+  <div class="eyebrow">Part 5</div>
+  <div class="head"><h2>Word list A–Z</h2><div class="ar" lang="ar">قائمة الكلمات</div></div>
+  <div class="idx">{% for en, ar in index_items %}<div><span>{{ en }}</span><span class="ar" lang="ar">{{ ar }}</span></div>{% endfor %}</div>
+</div>
+
+<div class="pb">
+  <div class="head"><h2>Answer <span class="hl">key</span></h2><div class="ar" lang="ar">مفتاح الإجابات</div></div>
+  <div class="key">
+    <div><div class="id">0.3</div>C · F · I · L · O · R · U · X</div>
+    <div><div class="id">0.4</div>b · d · g · q · r · e · h · n</div>
+    {% for t in themes %}<div><div class="id">{{ loop.index }}.2</div>{% for i in t.write %}{{ t.words[i][1] }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    {% if reviews.get(loop.index) %}{% set r = reviews[loop.index] %}<div><div class="id">R{{ loop.index }}.1</div>{% for w in r.quiz %}{{ w[1] }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    <div><div class="id">R{{ loop.index }}.2</div>{% for o in r.odd %}{{ loop.index }} {{ o.answer }}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}{% endfor %}
+  </div>
+  <div class="box" style="margin-top:6mm">
+    <h3 style="font-size:13pt;margin-bottom:2mm">Can you do it?</h3>
+    <ul class="check" style="display:block">
+      <li style="margin:1.5mm 0"><span class="cb"></span>I can say and write the alphabet. <span class="ar" lang="ar" style="display:inline">أعرف الحروف نطقًا وكتابة.</span></li>
+      <li style="margin:1.5mm 0"><span class="cb"></span>I can spell my name and say my phone number. <span class="ar" lang="ar" style="display:inline">أتهجّى اسمي وأقول رقمي.</span></li>
+      <li style="margin:1.5mm 0"><span class="cb"></span>I know {{ total_words }} words with their pictures. <span class="ar" lang="ar" style="display:inline">أعرف الكلمات مع صورها.</span></li>
+      <li style="margin:1.5mm 0"><span class="cb"></span>I can say my first 20 sentences without looking. <span class="ar" lang="ar" style="display:inline">أقول أول 20 جملة دون أن أنظر.</span></li>
+    </ul>
+  </div>
+  <p class="small muted" style="margin-top:6mm">This book prepares you for A1. It does not give a CEFR certificate. Pictures: Noto Emoji by Google, SIL Open Font License 1.1.</p>
+</div>
+
+{% endif %}
+</body>
+</html>

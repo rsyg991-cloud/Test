@@ -1,0 +1,176 @@
+"""Build any Balbal level book (Books 1–7) from content/bookN.py.
+
+    python build_level.py 1            # → out/balbal-book1-<slug>.pdf
+
+Vocabulary is checked against A0 and every earlier book: a word that was taught before
+is reported, and only new words count towards the "words so far" total.
+"""
+import sys, re, random, pathlib, subprocess, importlib.util
+import jinja2, pypdf, markupsafe
+
+ROOT = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+from common import qr_svg, isolate_latin, find_chrome, font_faces, logo_svg  # noqa: E402
+
+
+def load(path, name):
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def rows(text, n):
+    out = []
+    for line in text.strip().splitlines():
+        if line.strip():
+            parts = [p.strip() for p in line.split("|")]
+            if len(parts) != n:
+                raise SystemExit(f"Expected {n} fields: {line}")
+            out.append(parts)
+    return out
+
+
+def a0_words():
+    a0 = load(ROOT / "content" / "a0.py", "a0")
+    w = set()
+    for l in a0.LETTERS:
+        w |= {x[1] for x in l[3]}
+    for t in a0.THEMES:
+        w |= {x[1] for x in t["words"]}
+    for p in a0.PAIRS:
+        w |= {x[1] for x in p[3]}
+    w |= {x[1] for x in a0.NUMBERS} | {x[1] for x in a0.TENS} | {x[0] for x in a0.LITTLE_WORDS}
+    return {x.lower() for x in w}
+
+
+def find(word, sentence):
+    return re.search(r"(?<![A-Za-z])" + re.escape(word) + r"(?![A-Za-z])", sentence, re.I)
+
+
+def blank_html(sentence, m):
+    return (markupsafe.escape(sentence[:m.start()]) + markupsafe.Markup('<span class="blank"></span>')
+            + markupsafe.escape(sentence[m.end():]))
+
+
+def hint(word):
+    """first letter, then one dash per letter: 'b _ _ _ _' (spaces and hyphens kept)."""
+    out = [word[0]]
+    for ch in word[1:]:
+        out.append(" / " if ch == " " else ("-" if ch == "-" else "_"))
+    return " ".join(out).replace(" /  ", "  ").replace("  / ", "  ")
+
+
+def prepare(book, units, seen_before):
+    rng = random.Random(book["n"] * 101)
+    seen = set(seen_before)
+    repeats = []
+    running = book["prev_words"]
+    for i, u in enumerate(units, 1):
+        u["n"] = i
+        u["words"] = [dict(pic=(p if p != "-" else ""), en=e, ar=a, ex=x) for p, e, a, x in rows(u["words"], 4)]
+        u["partners"] = rows(u["partners"], 2)
+        u["say"] = rows(u["say"], 2)
+        u["dialog"] = rows(u["dialog"], 3)
+        u["grammar"]["practice"] = rows(u["grammar"]["practice"], 2)
+        new = 0
+        for w in u["words"]:
+            key = w["en"].lower()
+            w["new"] = key not in seen
+            if w["new"]:
+                new += 1
+                seen.add(key)
+            else:
+                repeats.append((u["id"], w["en"]))
+            if not find(w["en"], w["ex"]):
+                print(f"  note: example does not contain the word: {u['id']} · {w['en']}")
+        running += new
+        u["new"], u["running"] = new, running
+
+        fillable = [w for w in u["words"] if find(w["en"], w["ex"])]
+        gap = rng.sample(fillable, min(8, len(fillable)))
+        u["gap"] = [dict(s=blank_html(w["ex"], find(w["en"], w["ex"])), a=find(w["en"], w["ex"]).group(0)) for w in gap]
+        u["gap_box"] = sorted({g["a"] for g in u["gap"]}, key=str.lower)
+        rest = [w for w in u["words"] if w not in gap]
+        u["tr"] = [dict(ar=w["ar"], h=hint(w["en"]), a=w["en"]) for w in rng.sample(rest, min(8, len(rest)))]
+    return running, repeats
+
+
+def reviews(units, every=3, seed=11):
+    rng = random.Random(seed)
+    out = {}
+    for start in range(0, len(units), every):
+        block = units[start:start + every]
+        used = {t["a"] for u in block for t in u["tr"]}
+        pool = [w for u in block for w in u["words"] if w["en"] not in used]
+        tr = [dict(ar=w["ar"], h=hint(w["en"]), a=w["en"]) for w in rng.sample(pool, min(12, len(pool)))]
+        odd = []
+        for k in range(4):
+            a, b = rng.sample(block, 2)
+            three = rng.sample([w["en"] for w in a["words"]], 3)
+            one = rng.choice([w["en"] for w in b["words"]])
+            items = three + [one]
+            rng.shuffle(items)
+            odd.append(dict(items=items, answer=one, topic=a["title"]))
+        part = rng.sample([p for u in block for p in u["partners"]], 8)
+        left = [p[0] for p in part]
+        right = [p[1] for p in part]
+        order = list(range(8))
+        rng.shuffle(order)
+        match = dict(left=left, right=[right[i] for i in order],
+                     answer=[chr(97 + order.index(i)) for i in range(8)])
+        out[block[-1]["n"]] = dict(n=len(out) + 1, units=block, tr=tr, odd=odd, match=match)
+    return out
+
+
+def main():
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+    mod = load(ROOT / "content" / f"book{n}.py", f"book{n}")
+    book, units = mod.BOOK, mod.UNITS
+    seen = a0_words()
+    for k in range(1, n):
+        prev = load(ROOT / "content" / f"book{k}.py", f"book{k}")
+        seen |= {r[1].lower() for u in prev.UNITS for r in rows(u["words"], 4)}
+    total, repeats = prepare(book, units, seen)
+    if repeats:
+        print(f"  {len(repeats)} words were taught before (not counted as new):", ", ".join(w for _, w in repeats))
+    revs = reviews(units)
+    index = sorted({w["en"]: w["ar"] for u in units for w in u["words"]}.items(), key=lambda kv: kv[0].lower())
+    new_words = total - book["prev_words"]
+
+    slug = re.sub(r"[^a-z0-9]+", "-", book["title"].lower()).strip("-")
+    out_dir = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else ROOT / "out").resolve()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    env = jinja2.Environment(loader=jinja2.FileSystemLoader(ROOT / "templates"),
+                             autoescape=jinja2.select_autoescape(["html"]))
+    env.globals.update(qr=qr_svg, font_faces=font_faces(),
+                       footer=f"Balbal Book {n} · {book['title']} · {book['level']}")
+    ctx = dict(book=book, units=units, reviews=revs, index=index, total=total, new_words=new_words,
+               partners=sum(len(u["partners"]) for u in units),
+               logo=logo_svg())
+    pdf_path = out_dir / f"balbal-book{n}-{slug}.pdf"
+    parts = {}
+    for part in ("body", "cover"):
+        page = isolate_latin(env.get_template("level.html").render(part=part, **ctx))
+        html_path = out_dir / f"balbal-book{n}-{part}.html"
+        html_path.write_text(page, encoding="utf-8")
+        parts[part] = out_dir / f"_book{n}-{part}.pdf"
+        subprocess.run([find_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu",
+                        "--no-pdf-header-footer", "--run-all-compositor-stages-before-draw",
+                        f"--print-to-pdf={parts[part]}", html_path.as_uri()],
+                       check=True, capture_output=True, timeout=300)
+    body, cover = pypdf.PdfReader(parts["body"]), pypdf.PdfReader(parts["cover"])
+    w = pypdf.PdfWriter()
+    w.add_page(cover.pages[0])
+    for pg in body.pages[1:]:
+        w.add_page(pg)
+    w.add_metadata({"/Title": f"Balbal Book {n} · {book['title']}", "/Author": "Balbal"})
+    with open(pdf_path, "wb") as f:
+        w.write(f)
+    for f in parts.values():
+        f.unlink()
+    print(pdf_path, f"pages: {len(w.pages)} · new words: {new_words} · total: {total}")
+
+
+if __name__ == "__main__":
+    main()

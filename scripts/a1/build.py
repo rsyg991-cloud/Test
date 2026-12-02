@@ -3,8 +3,8 @@
   python3 scripts/a1/build.py --site-url https://YOUR-DOMAIN [--out out/a1] [--publish]
 
 Renders scripts/a1/book.html with Jinja2, then prints an A4 PDF with headless Chrome.
-- Fonts: Thmanyah Sans + Thmanyah Serif Display from app/fonts/thmanyah/ and JetBrains Mono from
-  @fontsource/jetbrains-mono (npm install first), the same files and weights the site uses.
+- Fonts: the site's own, set up in books/common.py (Thmanyah from app/fonts/thmanyah/, JetBrains Mono
+  from @fontsource/jetbrains-mono: npm install first), the same as every other Balbal book.
 - Audio: every QR code opens <site-url>/a1/<slug>#<track>, the audio page (app/a1/[unit]).
   --site-url falls back to $A1_SITE_URL; without either the build stops, so no book is printed
   with dead QR codes.
@@ -27,14 +27,11 @@ from reportlab.graphics.barcode import qrencoder
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parents[1] / "books"))
 import a1lib  # noqa: E402
+from common import font_faces  # noqa: E402  the same fonts as every other book
 
 ROOT = a1lib.ROOT
-FONTS = {
-    "display": ROOT / "app/fonts/thmanyah/thmanyahserifdisplay-Black.woff2",
-    "sans": {w: ROOT / f"app/fonts/thmanyah/thmanyahsans-{n}.woff2" for w, n in ((400, "Regular"), (500, "Medium"), (700, "Bold"), (900, "Black"))},
-    "mono": {w: ROOT / f"node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-{w}-normal.woff2" for w in (500, 700)},
-}
 PDF_NAME = "balbal-a1-unit1.pdf"
 
 
@@ -116,15 +113,6 @@ def main():
         sys.exit("Give the site address for the QR codes: --site-url https://YOUR-DOMAIN (or set A1_SITE_URL).")
     site = args.site_url.rstrip("/")
 
-    missing = [str(p) for p in [FONTS["display"], *FONTS["sans"].values(), *FONTS["mono"].values()] if not p.exists()]
-    if missing:
-        sys.exit("Missing font files (run npm install for JetBrains Mono):\n  " + "\n  ".join(missing))
-    fonts = {
-        "display": FONTS["display"].as_uri(),
-        "sans": {w: p.as_uri() for w, p in FONTS["sans"].items()},
-        "mono": {w: p.as_uri() for w, p in FONTS["mono"].items()},
-    }
-
     units = a1lib.load_units(pathlib.Path(args.content))
     for u in units:  # Fail before printing if a track can't be read out.
         for t in u["audio"]["tracks"]:
@@ -142,7 +130,7 @@ def main():
     logo = (ROOT / "public/brand/balbal-logo.svg").read_text(encoding="utf-8")
     mark = (ROOT / "public/brand/balbal-mark.svg").read_text(encoding="utf-8")
     page = env.get_template("book.html").render(
-        units=units, answers=answers, logo=logo, mark=mark, fonts=fonts, edition=args.edition,
+        units=units, answers=answers, logo=logo, mark=mark, font_faces=font_faces(), edition=args.edition,
         audio_home=re.sub(r"^https?://", "", site) + "/a1/" + units[0]["slug"],
     )
     page = isolate_latin(page)
