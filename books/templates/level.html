@@ -207,11 +207,18 @@
 {% if u.speaking %}
 <!-- UNIT {{ u.n }} · IELTS speaking -->
 <div class="pb">
-  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · IELTS Speaking</div><h2>{{ u.title }}: exam <span class="hl">practice</span></h2></div></div>
+  <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · IELTS Speaking</div><h2>{{ u.title }}: exam <span class="hl">practice</span></h2></div>{{ audiobox(u.n ~ ".5") }}</div>
+  {% if ARS %}<p class="ar" lang="ar" style="margin:0 0 2mm">شغّل التسجيل: يقرأ الممتحن كل سؤال ثم يتوقف لتجيب. سجّل صوتك، ثم استمع وقيّم نفسك.</p>{% else %}<p class="small muted" style="margin:0 0 2mm">Play the recording: the examiner asks each question, then pauses for your answer. Record yourself, then listen and check.</p>{% endif %}
   <div class="ex">{{ ex("Part 1", "Answer each question in 2–3 sentences. Give a reason or an example.") }}<ol class="pq">{% for q in u.speaking.part1 %}<li>{{ q }}</li>{% endfor %}</ol></div>
   <div class="ex">{{ ex("Part 2", "You have one minute to prepare. Then speak for up to two minutes.") }}
     <div class="cue"><b>{{ u.speaking.part2.topic }}</b><div class="small">You should say:</div><ul>{% for p in u.speaking.part2.points %}<li>{{ p }}</li>{% endfor %}</ul></div></div>
   <div class="ex">{{ ex("Part 3", "Discuss. Give your opinion, a reason and an example.") }}<ol class="pq">{% for q in u.speaking.part3 %}<li>{{ q }}</li>{% endfor %}</ol></div>
+  <div class="chal">
+    <div class="t">CHECK YOUR ANSWERS · THE FOUR IELTS CRITERIA</div>
+    <div class="timer"><span><span class="cb"></span>Fluency: no long stops</span><span><span class="cb"></span>Vocabulary: 5+ words from this unit</span></div>
+    <div class="timer" style="margin-top:1.5mm"><span><span class="cb"></span>Grammar: this unit's grammar, used correctly</span><span><span class="cb"></span>Pronunciation: clear and not too fast</span></div>
+    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Part 2:</b><span><span class="cb"></span>1 minute</span><span><span class="cb"></span>1½ minutes</span><span><span class="cb"></span>2 minutes</span><span><span class="cb"></span>all four points</span></div>
+  </div>
 </div>
 {% endif %}
 

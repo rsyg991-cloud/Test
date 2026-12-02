@@ -34,7 +34,7 @@ python audio.py --json-only a0 b1          # page data only
 A0 has `0.1` (alphabet), `LA`, `LD` … (three letters each), `N` (numbers), `T1`–`T18` (topic:
 words, word partners, sentences, conversation) and `S` (first 20 sentences); level books have
 four per unit: `<unit>.1` and `.2` (key words with examples), `.3` (word partners and grammar
-examples) and `.4` (say-it sentences and the conversation). A new book needs no code if it keeps
+examples) and `.4` (say-it sentences and the conversation), plus `.5` from Book 3 on (IELTS speaking). A new book needs no code if it keeps
 `book1.py`'s format: run `audio.py` with its slug (`b2` …) and add its JSON to
 `content/books/index.ts`; `tests/books-audio.test.ts` checks every QR code has its recording.
 Setup (Python 3.12, model files) is in `tts.py`. A gap (`___`) becomes a pause; names Kokoro gets
@@ -52,6 +52,7 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `content/a0.py` | A0 book content: letters, numbers, 18 picture topics, dialogs, word partners |
 | `content/book1.py` | Book 1 content: 12 units (words, word partners, grammar, say-it sentences, dialog, talk, 60-second challenge) |
 | `content/book2.py` | Book 2 content, same format: 12 units of about 66 words, following the platform's Stage 2 topics |
+| `content/book3.py` | Book 3 content: 12 units of about 74 words, Stage 3 topics, `arabic="summary"`, plus `speaking` (IELTS Parts 1–3) |
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
@@ -68,7 +69,7 @@ The logo comes from the site (`public/brand/`).
 | A0 · First words | A0 | 331 + 72 phrases | Done (62 pages) |
 | 1 · First steps | A0 → A1 | 812 (481 new) | Done (77 pages) |
 | 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (93 pages) |
-| 3 · Ready for IELTS | A2 → B1 | ~2,500 | Not started |
+| 3 · Ready for IELTS | A2 → B1 | 2,483 (882 new) | Done (104 pages) |
 | 4 · Foundation | B1 → B1+ | ~3,300 | Not started |
 | 5 · Development | B1+ → B2 | ~4,500 | Not started |
 | 6 · Advanced | B2 → C1 | ~5,500 + Academic Word List | Not started |
@@ -76,10 +77,11 @@ The logo comes from the site (`public/brand/`).
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Next task:** Book 3 (A2 → B1, "Ready for IELTS") as `content/book3.py`, same format as
-`book2.py`, about 900 new words. From Book 3 on, add `speaking=dict(part1=[...], part2=dict(topic=...,
-points=[...]), part3=[...])` to each unit for IELTS speaking (the engine and `level.html` need a
-page for it), and set `arabic` to "summary" (Book 3) or "none" (Books 4–7; word meanings stay in Arabic).
+**Next task:** Book 4 (B1 → B1+, "Foundation") as `content/book4.py`, same format as
+`book3.py` (with `speaking` in every unit), about 800 new words, `arabic="none"`: only word
+meanings stay in Arabic, so say, dialog and talk lines carry "-" in the Arabic field. Books 3–7
+print an IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the examiner
+asks, then pauses for the answer).
 
 Writing a book: `build_level.py` prints a note for every example that doesn't contain its word
 exactly (write the base form in the example) and lists words taught in an earlier book or unit:

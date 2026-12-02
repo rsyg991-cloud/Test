@@ -25,6 +25,7 @@ REPO = ROOT.parent
 sys.path.insert(0, str(ROOT))
 
 NARRATOR = "af_heart"
+EXAMINER = "bm_george"  # IELTS examiner on the speaking pages
 VOICES = {"female": ["af_bella", "af_nicole"], "male": ["am_michael", "am_puck"]}
 
 
@@ -98,6 +99,17 @@ def level_tracks(mod):
             (f"{n}.6 Say each sentence three times", [seg(s[0]) for s in rows(u["say"], 2)]),
             (f"{n}.7 Conversation", dialog([(d[0], d[1]) for d in rows(u["dialog"], 3)])),
         ]))
+        sp = u.get("speaking")
+        if sp:  # IELTS speaking page (Book 3 on): the examiner asks, then waits for the answer.
+            cue = sp["part2"]
+            tracks.append(dict(id=f"{n}.5", title=f"{u['title']}: IELTS speaking", titleAr=f"{u['ar']}: محادثة IELTS", sections=[
+                ("Part 1", [seg(q, pause=9, voice=EXAMINER) for q in sp["part1"]]),
+                ("Part 2", [seg("Now I'm going to give you a topic. You have one minute to prepare.", voice=EXAMINER, pause=0.8),
+                            seg(cue["topic"], voice=EXAMINER, pause=0.8),
+                            seg("You should say: " + "; ".join(cue["points"]) + ".", voice=EXAMINER, pause=5),
+                            seg("Please start speaking now. You can talk for up to two minutes.", voice=EXAMINER, pause=3)]),
+                ("Part 3", [seg(q, pause=14, voice=EXAMINER) for q in sp["part3"]]),
+            ]))
     return tracks
 
 

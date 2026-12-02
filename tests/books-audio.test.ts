@@ -11,6 +11,8 @@ const EXPECTED: Record<string, string[]> = {
   a0: ["0.1", ...LETTER_GROUPS.map((l) => `L${l}`), "N", ...Array.from({ length: 18 }, (_, i) => `T${i + 1}`), "S"],
   b1: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4].map((k) => `${u + 1}.${k}`)).flat(),
   b2: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4].map((k) => `${u + 1}.${k}`)).flat(),
+  // From Book 3 on, each unit also has an IELTS speaking page (<unit>.5).
+  b3: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
 };
 
 describe("book audio", () => {
