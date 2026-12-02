@@ -1,0 +1,22 @@
+/**
+ * The books' audio on the website (app/books/[book]). Written by books/audio.py from the books'
+ * content files; don't edit the JSON by hand.
+ */
+import a0 from "./a0.audio.json";
+import b1 from "./b1.audio.json";
+
+export interface BookTrack {
+  id: string;
+  title: string;
+  titleAr: string;
+  src: string;
+  duration: number | null;
+  sections: { heading: string; lines: { speaker: string | null; text: string; repeat: number }[] }[];
+}
+
+export interface BookAudio {
+  book: { slug: string; level: string; title: string; titleAr: string; n: number | null };
+  tracks: BookTrack[];
+}
+
+export const BOOK_AUDIO: Record<string, BookAudio> = { a0, b1 };

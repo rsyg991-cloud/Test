@@ -1018,4 +1018,11 @@ export const en = {
       getBook: "Don't have the book yet? Get Unit 1 free",
     },
   },
+  books: {
+    metaTitle: "{title} audio · Balbal books",
+    eyebrow: "Balbal book · {level} · Audio",
+    intro: "Scan a QR code in the book to open its recording here, or pick any track below.",
+    jump: "Tracks",
+    trackCount: "{n} recordings",
+  },
 };

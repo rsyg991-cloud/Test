@@ -6,7 +6,7 @@ BOOK = {
     "level": "A0",
     "title": "First words",
     "title_ar": "أول كلماتك",
-    "audio_base": "https://balbal.example/a0",
+    "audio_path": "/books/a0",  # audio page on the site; QR codes open <site>/books/a0#<track>
 }
 
 LETTERS = [

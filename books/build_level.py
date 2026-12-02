@@ -10,7 +10,7 @@ import jinja2, pypdf, markupsafe
 
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from common import qr_svg, isolate_latin, find_chrome, font_faces, logo_svg  # noqa: E402
+from common import qr_svg, isolate_latin, find_chrome, font_faces, logo_svg, site_url  # noqa: E402
 
 
 def load(path, name):
@@ -127,6 +127,11 @@ def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 1
     mod = load(ROOT / "content" / f"book{n}.py", f"book{n}")
     book, units = mod.BOOK, mod.UNITS
+    # QR codes open the book's audio page: <site>/books/b<n>#<unit>.<n> (content/site.json).
+    site, placeholder = site_url()
+    book["audio_base"] = site + book["audio_path"]
+    if placeholder:
+        print("  note: no site address in content/site.json, so the QR codes are placeholders (draft)")
     seen = a0_words()
     for k in range(1, n):
         prev = load(ROOT / "content" / f"book{k}.py", f"book{k}")
@@ -143,7 +148,7 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(ROOT / "templates"),
                              autoescape=jinja2.select_autoescape(["html"]))
-    env.globals.update(qr=qr_svg, font_faces=font_faces(),
+    env.globals.update(qr=qr_svg, font_faces=font_faces(), placeholder_links=placeholder,
                        footer=f"Balbal Book {n} · {book['title']} · {book['level']}")
     ctx = dict(book=book, units=units, reviews=revs, index=index, total=total, new_words=new_words,
                partners=sum(len(u["partners"]) for u in units),

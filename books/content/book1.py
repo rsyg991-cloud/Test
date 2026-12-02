@@ -10,7 +10,7 @@ Grammar practice: sentence with ___ | answer
 BOOK = {
     "n": 1, "level": "A1", "stage": "Stage 1 · A0 → A1", "title": "First steps",
     "title_ar": "خطواتك الأولى", "arabic": "full", "prev_words": 331,
-    "audio_base": "https://balbal.example/b1",
+    "audio_path": "/books/b1",  # audio page on the site; QR codes open <site>/books/b1#<unit>.<n>
     "cover_pics": ["👋", "⏰", "📅", "🏠", "🍽️", "🛍️", "🗺️", "✈️", "💼", "🩺", "⚽", "🎉"],
     "promise": "Twelve units of everyday English: about 480 new words, the grammar you need to speak, and a conversation in every unit.",
     "promise_ar": "اثنتا عشرة وحدة من الإنجليزية اليومية: نحو 480 كلمة جديدة، والقواعد التي تحتاجها لتتكلم، ومحادثة في كل وحدة.",

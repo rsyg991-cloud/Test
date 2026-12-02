@@ -16,6 +16,30 @@ python build_level.py 1             # → out/balbal-book1-first-steps.pdf (Book
 Needs Google Chrome (or Edge). If it is not found, set `CHROME=/path/to/chrome`. `out/` is not
 committed: rebuild the PDFs.
 
+**Site address (QR codes):** every book's QR codes open `<site>/books/<slug>#<track>` (A0 is `a0`,
+Book 1 is `b1`). The site is set once for all books in `content/site.json` at the repository root.
+While it is `null` the books build as drafts with placeholder codes; set the real domain and rebuild.
+
+## Audio
+
+One recording per QR code, made with Kokoro (the site's voices) and served on `/books/<slug>`:
+
+```bash
+python audio.py --model DIR a0 b1          # records what changed; --force records everything
+python audio.py --model DIR b1 --only 3.2  # one track
+python audio.py --json-only a0 b1          # page data only
+```
+
+`audio.py` reads the same content files as the builders, so a track says what its page prints:
+A0 has `0.1` (alphabet), `LA`, `LD` … (three letters each), `N` (numbers), `T1`–`T18` (topic:
+words, word partners, sentences, conversation) and `S` (first 20 sentences); level books have
+four per unit: `<unit>.1` and `.2` (key words with examples), `.3` (word partners and grammar
+examples) and `.4` (say-it sentences and the conversation). A new book needs no code if it keeps
+`book1.py`'s format: run `audio.py` with its slug (`b2` …) and add its JSON to
+`content/books/index.ts`; `tests/books-audio.test.ts` checks every QR code has its recording.
+Setup (Python 3.12, model files) is in `tts.py`. A gap (`___`) becomes a pause; names Kokoro gets
+wrong go in `scripts/audio/pronunciations.py`. Dialogue voices follow the names speakers give.
+
 The detailed A1 Unit 1 sample (the free unit behind the `/a1` landing page) has its own builder:
 `scripts/a1/build.py` from `content/a1/u01.yaml`, with recorded audio. See `docs/a1-workbook.md`.
 
@@ -30,7 +54,8 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
-| `common.py` | Shared helpers: fonts (`font_faces`), logo, `qr_svg`, `isolate_latin`, `find_chrome` |
+| `common.py` | Shared helpers: fonts (`font_faces`), site address (`site_url`), logo, `qr_svg`, `isolate_latin`, `find_chrome` |
+| `audio.py` + `tts.py` | The recordings behind the QR codes (see Audio) |
 | `assets/fonts/` | Noto Color Emoji (pictures) and DejaVu (only the symbols Thmanyah lacks), with licences |
 
 The logo comes from the site (`public/brand/`).

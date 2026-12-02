@@ -6,7 +6,7 @@ import sys, subprocess, pathlib, random, importlib.util
 import jinja2
 import pypdf
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import qr_svg, isolate_latin, find_chrome, font_faces, logo_svg  # noqa: E402  shared helpers
+from common import qr_svg, isolate_latin, find_chrome, font_faces, logo_svg, site_url  # noqa: E402  shared helpers
 
 ROOT = pathlib.Path(__file__).resolve().parent
 out_dir = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "out").resolve()
@@ -75,6 +75,12 @@ def main():
     env.globals["qr"] = qr_svg
     env.globals["font_faces"] = font_faces()
     env.globals["footer"] = "Balbal A0 · First words"
+    # QR codes open the book's audio page: <site>/books/a0#<track> (content/site.json).
+    site, placeholder = site_url()
+    a0.BOOK["audio_base"] = site + a0.BOOK["audio_path"]
+    env.globals["placeholder_links"] = placeholder
+    if placeholder:
+        print("  note: no site address in content/site.json, so the QR codes are placeholders (draft)")
     logo = logo_svg()
     ctx = dict(
         book=a0.BOOK, letters=a0.LETTERS, pairs=a0.PAIRS, numbers=a0.NUMBERS, tens=a0.TENS,

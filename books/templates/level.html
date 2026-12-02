@@ -99,7 +99,7 @@
     <div class="oh">After this book you can</div>
     {% for p, en, ar in book.outcomes %}<div class="orow"><span class="pic">{{ p }}</span><span>{{ en }}</span><span lang="ar">{{ ar }}</span></div>{% endfor %}
   </div>
-  <div class="foot"><span>Balbal Book {{ book.n }} · {{ book.level }}</span><span>Prototype edition · audio links are placeholders</span></div>
+  <div class="foot"><span>Balbal Book {{ book.n }} · {{ book.level }}</span>{% if placeholder_links %}<span>Draft · audio links are placeholders</span>{% else %}<span class="mono">{{ book.audio_base|replace("https://", "") }}</span>{% endif %}</div>
 </div>
 
 {% if part != "cover" %}

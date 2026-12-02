@@ -1,0 +1,175 @@
+"""
+Records the audio behind every QR code in the books, one file per code, with Kokoro (books/tts.py).
+
+  python audio.py --model DIR a0            # A0 · First words
+  python audio.py --model DIR b1            # Book 1 (b2 … b7 for the next books)
+  python audio.py --model DIR b1 --only 3.2 # one track
+  python audio.py --json-only a0 b1         # page data only, keeping the recordings
+  python audio.py --json-only --accept a0   # …and take the recordings on disk as current
+
+Writes public/books/<slug>/<id>.mp3 and content/books/<slug>.audio.json (read by the audio page,
+app/books/[book]/page.tsx). What each track says comes from the book's content file, in the order
+the page prints it, so the book and the audio can't drift apart. Skips tracks whose text hasn't
+changed since the last recording (the JSON keeps a hash of each script); --force records again.
+"""
+import argparse
+import hashlib
+import importlib.util
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent
+REPO = ROOT.parent
+sys.path.insert(0, str(ROOT))
+
+NARRATOR = "af_heart"
+VOICES = {"female": ["af_bella", "af_nicole"], "male": ["am_michael", "am_puck"]}
+
+
+def load(name):
+    path = ROOT / "content" / ("a0.py" if name == "a0" else f"book{name[1:]}.py")
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# A segment: (voice key, speaker label or None, text, repeat, pause after in seconds or None = automatic).
+def seg(text, repeat=1, pause=None, speaker=None, voice=NARRATOR):
+    return dict(voice=voice, speaker=speaker, text=text, repeat=repeat, pause=pause)
+
+
+def dialog(lines):
+    from tts import dialog_voices
+    voices = dialog_voices([(w, t) for w, t in lines], VOICES)
+    return [seg(t, speaker=w, voice=voices[w], pause=0.5) for w, t in lines]
+
+
+def a0_tracks(mod):
+    tracks = []
+    letters = mod.LETTERS
+    tracks.append(dict(id="0.1", title="The English alphabet", titleAr="الحروف الإنجليزية",
+                       sections=[("Say the letters", [seg(f"{l[0]}.", pause=1.0) for l in letters])]))
+    for i in range(0, len(letters), 3):
+        group = letters[i:i + 3]
+        names = [l[0] for l in group]
+        title = "Letters " + (", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0])
+        sections = [(f"Letter {l[0]}", [seg(f"{l[0]}.", pause=1.0)] + [seg(w[1], repeat=2) for w in l[3]]) for l in group]
+        tracks.append(dict(id=f"L{group[0][0]}", title=title, titleAr="الحروف " + "، ".join(names), sections=sections))
+    tracks.append(dict(id="N", title="Numbers", titleAr="الأرقام", sections=[
+        ("0 to 20", [seg(n[1], pause=1.2) for n in mod.NUMBERS]),
+        ("Tens", [seg(t[1], pause=1.2) for t in mod.TENS]),
+        ("Say these numbers", [seg(x, pause=1.6) for x in ["seven", "twelve", "fifteen", "eighteen", "twenty", "thirty-four", "fifty", "ninety-nine"]]),
+    ]))
+    for i, t in enumerate(mod.THEMES, 1):
+        tracks.append(dict(id=f"T{i}", title=t["title"], titleAr=t["ar"], sections=[
+            ("Words", [seg(w[1], repeat=2) for w in t["words"]]),
+            ("Word partners", [seg(c[0], repeat=2) for c in mod.CHUNKS[t["id"]]]),
+            (f"{i}.1 Say these sentences", [seg(s[0]) for s in t["say"]]),
+            (f"{i}.4 Conversation", dialog([(d[0], d[1]) for d in mod.DIALOGS[t["id"]]])),
+        ]))
+    tracks.append(dict(id="S", title="Your first 20 sentences", titleAr="أول 20 جملة",
+                       sections=[("Say each sentence", [seg(s[0], repeat=2) for s in mod.STARTER_SENTENCES])]))
+    return tracks
+
+
+def level_tracks(mod):
+    from build_level import rows
+    tracks = []
+    for n, u in enumerate(mod.UNITS, 1):
+        words = rows(u["words"], 4)
+        def key_words(ws):
+            out = []
+            for _, en, _, ex in ws:
+                out.append(seg(en, pause=0.8))
+                out.append(seg(ex))
+            return out
+        tracks.append(dict(id=f"{n}.1", title=f"{u['title']}: key words 1", titleAr=f"{u['ar']}: الكلمات 1",
+                           sections=[("Each word, then its example", key_words(words[:18]))]))
+        tracks.append(dict(id=f"{n}.2", title=f"{u['title']}: key words 2", titleAr=f"{u['ar']}: الكلمات 2",
+                           sections=[("Each word, then its example", key_words(words[18:]))]))
+        tracks.append(dict(id=f"{n}.3", title=f"{u['title']}: word partners", titleAr=f"{u['ar']}: كلمات تأتي معًا", sections=[
+            ("Word partners", [seg(p[0], repeat=2) for p in rows(u["partners"], 2)]),
+            (f"Grammar: {u['grammar']['title']}", [seg(r[2]) for r in u["grammar"]["rows"] if re.search(r"[a-z]", r[2])]),
+        ]))
+        tracks.append(dict(id=f"{n}.4", title=f"{u['title']}: say it", titleAr=f"{u['ar']}: تكلّم", sections=[
+            (f"{n}.6 Say each sentence three times", [seg(s[0]) for s in rows(u["say"], 2)]),
+            (f"{n}.7 Conversation", dialog([(d[0], d[1]) for d in rows(u["dialog"], 3)])),
+        ]))
+    return tracks
+
+
+def script_hash(track):
+    """What the recording says (headings are page text only, so they don't count)."""
+    said = [segs for _, segs in track["sections"]]
+    return hashlib.sha1(json.dumps(said, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def record(voice, track):
+    import numpy as np
+    from tts import silence
+    chunks = [silence(0.4)]
+    for i, (_, segs) in enumerate(track["sections"]):
+        if i:
+            chunks.append(silence(1.2))
+        for s in segs:
+            line = voice.say(s["text"], s["voice"])
+            dur = len(line) / 24000
+            for r in range(s["repeat"]):
+                chunks.append(line)
+                last = r == s["repeat"] - 1
+                chunks.append(silence(0.8 if not last else (s["pause"] if s["pause"] is not None else max(1.4, 1.1 * dur))))
+    return np.concatenate(chunks)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("books", nargs="+", help="a0, b1, b2 …")
+    ap.add_argument("--model")
+    ap.add_argument("--only")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--json-only", action="store_true")
+    ap.add_argument("--accept", action="store_true", help="with --json-only: take the recordings on disk as up to date")
+    args = ap.parse_args()
+    if not args.json_only and not args.model:
+        ap.error("--model DIR is required to record (or pass --json-only)")
+    voice = None
+    for slug in args.books:
+        mod = load(slug)
+        tracks = a0_tracks(mod) if slug == "a0" else level_tracks(mod)
+        json_path = REPO / "content" / "books" / f"{slug}.audio.json"
+        old = {t["id"]: t for t in json.loads(json_path.read_text())["tracks"]} if json_path.exists() else {}
+        out = []
+        for t in tracks:
+            src = f"/books/{slug}/{t['id']}.mp3"
+            dest = REPO / "public" / src.lstrip("/")
+            h = script_hash(t)
+            prev = old.get(t["id"], {})
+            duration = prev.get("duration")
+            todo = not args.json_only and (args.only in (None, t["id"])) and (args.force or prev.get("hash") != h or not dest.exists())
+            if todo:
+                if voice is None:
+                    from tts import Voice
+                    voice = Voice(args.model, speed=0.9)
+                audio = record(voice, t)
+                from tts import write_mp3
+                write_mp3(audio, dest)
+                duration = round(len(audio) / 24000, 1)
+                print(f"{slug} {t['id']}: {duration}s", flush=True)
+            elif prev.get("hash") != h and not (args.json_only and args.accept and dest.exists()):
+                h = prev.get("hash")  # not recorded again: keep the old hash so the next run records it
+            out.append(dict(id=t["id"], title=t["title"], titleAr=t["titleAr"], src=src, duration=duration, hash=h,
+                            sections=[dict(heading=hd, lines=[dict(speaker=s["speaker"], text=s["text"], repeat=s["repeat"]) for s in segs])
+                                      for hd, segs in t["sections"]]))
+        book = mod.BOOK
+        data = dict(book=dict(slug=slug, level=book["level"], title=book["title"], titleAr=book["title_ar"],
+                              n=book.get("n")), tracks=out)
+        json_path.parent.mkdir(parents=True, exist_ok=True)
+        json_path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(json_path.relative_to(REPO), f"{len(out)} tracks")
+
+
+if __name__ == "__main__":
+    main()

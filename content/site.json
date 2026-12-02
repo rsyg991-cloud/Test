@@ -1,0 +1,4 @@
+{
+  "url": null,
+  "note": "The site address printed in every book's QR codes (books/, scripts/a1/). Set it to the real domain, e.g. \"https://balbal.co\", then rebuild the PDFs. null = draft books with placeholder links."
+}

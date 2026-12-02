@@ -47,12 +47,13 @@ What each track says is in the unit's `audio:` section: either `read:` (blocks o
 ```bash
 npm install                                    # JetBrains Mono comes from @fontsource/jetbrains-mono
 pip install pyyaml jinja2 reportlab            # ReportLab draws the QR codes
-python3 scripts/a1/build.py --site-url https://YOUR-DOMAIN            # → out/a1/
-python3 scripts/a1/build.py --site-url https://YOUR-DOMAIN --publish  # also public/a1/ + content/a1/book.json
+python3 scripts/a1/build.py                                         # → out/a1/ (draft until content/site.json has the domain)
+python3 scripts/a1/build.py --publish                               # also public/a1/ + content/a1/book.json
 ```
 
-- `--site-url` (or `A1_SITE_URL`) is the address the QR codes open. The build stops without it, so a book
-  is never printed with dead codes. Publish only with the production domain.
+- The QR codes open the address in `content/site.json`, shared with every book (`--site-url` or
+  `A1_SITE_URL` override it). Until it is set the PDF is a draft with placeholder codes, and
+  `--publish` refuses to run, so a published book never has dead codes.
 - Fonts are the site's own files, set up in `books/common.py` and shared with every book: Thmanyah
   Serif Display Black (headlines), Thmanyah Sans 400/500/700/900 (all other text, Arabic and English)
   from `app/fonts/thmanyah/`, JetBrains Mono 500/700 for numbers, and DejaVu only for ♪ ✓ ✗ →.

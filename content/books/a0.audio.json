@@ -1,0 +1,4051 @@
+{
+ "book": {
+  "slug": "a0",
+  "level": "A0",
+  "title": "First words",
+  "titleAr": "أول كلماتك",
+  "n": null
+ },
+ "tracks": [
+  {
+   "id": "0.1",
+   "title": "The English alphabet",
+   "titleAr": "الحروف الإنجليزية",
+   "src": "/books/a0/0.1.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Say the letters",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "A.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "B.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "C.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "D.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "E.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "F.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "G.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "H.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "J.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "K.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "L.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "M.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "N.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "O.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "P.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Q.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "R.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "S.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "T.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "U.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "V.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "W.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "X.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Y.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Z.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LA",
+   "title": "Letters A, B and C",
+   "titleAr": "الحروف A، B، C",
+   "src": "/books/a0/LA.mp3",
+   "duration": 41.5,
+   "hash": "7605fe9cae41",
+   "sections": [
+    {
+     "heading": "A",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "A.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "apple",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ant",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cake",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "B",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "B.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "bus",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "banana",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ball",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "C",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "C.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "cat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "car",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "city",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LD",
+   "title": "Letters D, E and F",
+   "titleAr": "الحروف D، E، F",
+   "src": "/books/a0/LD.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "D",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "D.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "dog",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "door",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "duck",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "E",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "E.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "egg",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "elephant",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "envelope",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "F",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "F.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fish",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fire",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fork",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LG",
+   "title": "Letters G, H and I",
+   "titleAr": "الحروف G، H، I",
+   "src": "/books/a0/LG.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "G",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "G.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "girl",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "goat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "gift",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "H",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "H.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "house",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "horse",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hat",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "I",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "insect",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ill",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ice",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LJ",
+   "title": "Letters J, K and L",
+   "titleAr": "الحروف J، K، L",
+   "src": "/books/a0/LJ.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "J",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "J.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "juice",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "jacket",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "jeans",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "K",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "K.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "key",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "kite",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "king",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "L",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "L.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "lion",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "lemon",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "leg",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LM",
+   "title": "Letters M, N and O",
+   "titleAr": "الحروف M، N، O",
+   "src": "/books/a0/LM.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "M",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "M.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "moon",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "milk",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "man",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "N",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "N.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "nose",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "nut",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "notebook",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "O",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "O.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "octopus",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "orange",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "old",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP",
+   "title": "Letters P, Q and R",
+   "titleAr": "الحروف P، Q، R",
+   "src": "/books/a0/LP.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "P",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "P.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "pen",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pear",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pizza",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Q",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Q.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "queen",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "question",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "quiet",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "R",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "R.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "rain",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "rabbit",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ring",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LS",
+   "title": "Letters S, T and U",
+   "titleAr": "الحروف S، T، U",
+   "src": "/books/a0/LS.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "S",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "S.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "sun",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "star",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sock",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "T",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "T.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "tree",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tea",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tiger",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "U",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "U.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "umbrella",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "up",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "unicorn",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LV",
+   "title": "Letters V, W and X",
+   "titleAr": "الحروف V، W، X",
+   "src": "/books/a0/LV.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "V",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "V.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "van",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "violin",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "vest",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "W",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "W.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "water",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watch",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "window",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "X",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "X.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "box",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fox",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "taxi",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LY",
+   "title": "Letters Y and Z",
+   "titleAr": "الحروف Y، Z",
+   "src": "/books/a0/LY.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Y",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Y.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "yellow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "yo-yo",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "yawn",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Z",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Z.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "zebra",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "zero",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "zip",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "title": "Numbers",
+   "titleAr": "الأرقام",
+   "src": "/books/a0/N.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "0 to 20",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "zero",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "one",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "two",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "three",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "four",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "five",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "six",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "seven",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "eight",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "nine",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "ten",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "eleven",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "twelve",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "thirteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fourteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fifteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "sixteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "seventeen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "eighteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "nineteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "twenty",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "Tens",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "thirty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "forty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fifty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "sixty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "seventy",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "eighty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "ninety",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "one hundred",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "Say these numbers",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "seven",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "twelve",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fifteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "eighteen",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "twenty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "thirty-four",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "fifty",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "ninety-nine",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "title": "Colors",
+   "titleAr": "الألوان",
+   "src": "/books/a0/T1.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "red",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "blue",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "green",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "yellow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "orange",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "purple",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pink",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "brown",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "black",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "white",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "gray",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "gold",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a red car",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a white shirt",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "dark blue",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "light green",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "1.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "It's red.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "What color is it?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "My car is white.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I like blue.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "1.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What color is your car?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's white. And yours?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "My car is blue.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Nice!",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "title": "Family",
+   "titleAr": "العائلة",
+   "src": "/books/a0/T2.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "family",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mother",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "father",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "brother",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sister",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "baby",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "grandmother",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "grandfather",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "child",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "parents",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "husband / wife",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "friend",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "my big family",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "my little brother",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "my older sister",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "visit my parents",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "2.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "This is my mother.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I have two brothers.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Do you have a sister?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "He's my friend.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "2.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Do you have brothers?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, I have two brothers and one sister.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "What's your mother's name?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Her name is Fatima.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "title": "My body",
+   "titleAr": "جسمي",
+   "src": "/books/a0/T3.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "face",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "eye",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ear",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "nose",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mouth",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tooth / teeth",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hair",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hand",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "arm",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "leg",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "foot / feet",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "heart",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "brush your teeth",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "wash your face",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "long hair",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a broken arm",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "3.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "My head hurts.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I have black hair.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Wash your hands.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Touch your nose.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "3.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Are you OK?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "No, my head hurts.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Drink some water and sleep.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Thank you.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "title": "Clothes",
+   "titleAr": "الملابس",
+   "src": "/books/a0/T4.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "shirt",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "dress",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "jeans",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "jacket",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "shoes",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "socks",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cap",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "scarf",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "gloves",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "glasses",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bag",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watch",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "put on your shoes",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "take off your jacket",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a new dress",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a pair of socks",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "4.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I'm wearing a jacket.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I need new shoes.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "How much is this shirt?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Is it my size?",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "4.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "How much is this jacket?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's 150 riyals.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Do you have a small size?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, here you are.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T5",
+   "title": "Food and drinks",
+   "titleAr": "الطعام والمشروبات",
+   "src": "/books/a0/T5.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "bread",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "rice",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "egg",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cheese",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "chicken",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "meat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fish",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "salad",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "soup",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sandwich",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cake",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "water",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "coffee",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tea",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "milk",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "juice",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a cup of coffee",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a glass of water",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "chicken and rice",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "have breakfast",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "5.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I'm hungry.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Can I have a coffee, please?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I like chicken.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I don't like fish.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "5.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "I'm hungry.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Me too. Do you like chicken?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Yes, I love chicken and rice.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Let's go!",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T6",
+   "title": "Fruit and vegetables",
+   "titleAr": "الفواكه والخضروات",
+   "src": "/books/a0/T6.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "apple",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "banana",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "orange",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "grapes",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watermelon",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "strawberry",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mango",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "lemon",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tomato",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "potato",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "carrot",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "onion",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cucumber",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pepper",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a kilo of tomatoes",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fresh fruit",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "orange juice",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a bunch of grapes",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "6.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I want three apples.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Do you like grapes?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Bananas are yellow.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "How much are the tomatoes?",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "6.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Can I have three apples, please?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Here you are. Anything else?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Yes, one watermelon, please.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "That's 15 riyals.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T7",
+   "title": "My home",
+   "titleAr": "بيتي",
+   "src": "/books/a0/T7.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "house",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "door",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "window",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bed",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "chair",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sofa",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "light",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "TV",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "kitchen",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bathroom",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "key",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mirror",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "clock",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "basket",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "open the door",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "turn on the light",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watch TV",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "go to bed",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "7.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Where is the key?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "There is a sofa in the room.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Close the door, please.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "My bed is big.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "7.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Where is the key?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's in the kitchen.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Thanks!",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "No problem.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T8",
+   "title": "School and work",
+   "titleAr": "المدرسة والعمل",
+   "src": "/books/a0/T8.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "book",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "notebook",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pen",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pencil",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "backpack",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "laptop",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "phone",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "paper",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "scissors",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ruler",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "calendar",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "email",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "file",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "meeting",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "open your book",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "charge my phone",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "write an email",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "have a meeting",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "8.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Can I borrow a pen?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "My phone is in my bag.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Open your book.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Send me an email.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "8.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Can I borrow a pen?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Sure, here you are.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Thank you. And a notebook?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Sorry, I don't have one.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T9",
+   "title": "Animals",
+   "titleAr": "الحيوانات",
+   "src": "/books/a0/T9.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "cat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "dog",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bird",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fish",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "horse",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "camel",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sheep",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "chicken",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "lion",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "monkey",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "snake",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "eagle",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "butterfly",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a big camel",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a black cat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "feed the birds",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "walk the dog",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "9.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I like cats.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "A camel is big.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Do you have a pet?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Birds can fly.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "9.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Do you have a pet?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, I have a cat.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "What color is it?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's black and white.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T10",
+   "title": "Places in town",
+   "titleAr": "أماكن في المدينة",
+   "src": "/books/a0/T10.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "school",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hospital",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bank",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "shop",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mosque",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "restaurant",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hotel",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "park",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "office",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pharmacy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "supermarket",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "airport",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "station",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "museum",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "go to school",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "at the bank",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "near the park",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "in the hospital",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "10.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Where is the hospital?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "The bank is near the park.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I go to the mosque.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Is there a pharmacy here?",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "10.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Excuse me, where is the pharmacy?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's near the bank.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Thank you very much.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "You're welcome.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T11",
+   "title": "Getting around",
+   "titleAr": "المواصلات",
+   "src": "/books/a0/T11.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "car",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bus",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "taxi",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "train",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "metro",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "plane",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bike",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "motorbike",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "ship",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "truck",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "walk",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "road",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "by car",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "take a taxi",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "get on the bus",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "on foot",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "11.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I go to work by car.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I take the metro.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Where is the bus stop?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I walk to the shop.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "11.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "How do you go to work?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "I go by metro. And you?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "I go by car.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Is it far?",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T12",
+   "title": "Jobs",
+   "titleAr": "الوظائف",
+   "src": "/books/a0/T12.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "teacher",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "doctor",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "student",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "police officer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cook",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "pilot",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "engineer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "programmer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "mechanic",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "farmer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "firefighter",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "employee",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "work in an office",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a good teacher",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "see a doctor",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a new job",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "12.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I'm a teacher.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "What do you do?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "My brother is a doctor.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I work in an office.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "12.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What do you do?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "I'm an engineer. And you?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "I'm a student.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Nice to meet you.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T13",
+   "title": "Weather and seasons",
+   "titleAr": "الطقس والفصول",
+   "src": "/books/a0/T13.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "sunny",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cloudy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "rainy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "windy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "snow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "storm",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hot",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cold",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "spring",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "summer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "autumn",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "winter",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a hot day",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a cold night",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "in summer",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "heavy rain",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "13.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "It's hot today.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "It's raining.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "What's the weather like?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I like winter.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "13.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What's the weather like today?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's very hot.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Do you like summer?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "No, I like winter.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T14",
+   "title": "Days and time",
+   "titleAr": "الأيام والوقت",
+   "src": "/books/a0/T14.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Sunday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Monday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Tuesday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Wednesday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Thursday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Friday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Saturday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "morning",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "afternoon",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "evening",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "night",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "today",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tomorrow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "yesterday",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "in the morning",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "at night",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "on Friday",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "every day",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "14.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Today is Monday.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "What time is it?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "It's three o'clock.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "See you tomorrow.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "14.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What day is it today?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's Thursday.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "What time is it?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's four o'clock.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T15",
+   "title": "Action words",
+   "titleAr": "أفعال يومية",
+   "src": "/books/a0/T15.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "eat",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "drink",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sleep",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "run",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "read",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "write",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "listen",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "speak",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cook",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "swim",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "work",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "study",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "wash",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "buy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "call",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watch",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "eat breakfast",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "drink tea",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "read a book",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "call my mother",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "15.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I eat breakfast at seven.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I drink coffee every day.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I can swim.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Let's go!",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "15.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What do you do in the evening?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "I read and watch TV.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Can you cook?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, I can cook rice.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T16",
+   "title": "Describing things",
+   "titleAr": "الصفات والأضداد",
+   "src": "/books/a0/T16.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "big",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "small",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hot",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cold",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "fast",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "slow",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "new",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "old",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tall",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "easy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "difficult",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "good",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bad",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "expensive",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cheap",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "clean",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "a big house",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a fast car",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "very easy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "too expensive",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "16.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "The car is fast.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "My room is small.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "This is easy.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "It's too expensive.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "16.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "Is your new phone good?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, it's fast, but it's expensive.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "How much is it?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "It's 3,000 riyals.",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T17",
+   "title": "Feelings",
+   "titleAr": "المشاعر",
+   "src": "/books/a0/T17.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "happy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sad",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "angry",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tired",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "hungry",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "thirsty",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "sick",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "scared",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "bored",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "excited",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "surprised",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "calm",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "very happy",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "a bit tired",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "feel sick",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "so excited",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "17.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I'm tired.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Are you OK?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I'm happy today.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Don't worry.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "17.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "How are you today?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "I'm tired.",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "Are you hungry?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Yes, and thirsty!",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T18",
+   "title": "Free time",
+   "titleAr": "وقت الفراغ",
+   "src": "/books/a0/T18.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Words",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "football",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "basketball",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "tennis",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "swimming",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "cycling",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "reading",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "music",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "games",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "movies",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "camping",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "shopping",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "travel",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "photography",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "drawing",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "Word partners",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "play football",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "go shopping",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "listen to music",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "watch a movie",
+       "repeat": 2
+      }
+     ]
+    },
+    {
+     "heading": "18.1 Say these sentences",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "I like football.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I play games at night.",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "Do you like reading?",
+       "repeat": 1
+      },
+      {
+       "speaker": null,
+       "text": "I love travel.",
+       "repeat": 1
+      }
+     ]
+    },
+    {
+     "heading": "18.4 Conversation",
+     "lines": [
+      {
+       "speaker": "A",
+       "text": "What do you do in your free time?",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "I play football. And you?",
+       "repeat": 1
+      },
+      {
+       "speaker": "A",
+       "text": "I like reading and travel.",
+       "repeat": 1
+      },
+      {
+       "speaker": "B",
+       "text": "Cool!",
+       "repeat": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S",
+   "title": "Your first 20 sentences",
+   "titleAr": "أول 20 جملة",
+   "src": "/books/a0/S.mp3",
+   "duration": null,
+   "hash": null,
+   "sections": [
+    {
+     "heading": "Say each sentence",
+     "lines": [
+      {
+       "speaker": null,
+       "text": "Hello! My name is ___.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I'm from ___.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Nice to meet you.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "How are you? I'm fine, thanks.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I don't understand.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Can you repeat, please?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Speak slowly, please.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "What does ___ mean?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "How do you say ___ in English?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I'm learning English.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I like ___.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I don't like ___.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I have ___.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I want ___, please.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Where is ___?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "How much is it?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "I'm hungry / tired / happy.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Can I have ___?",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "Excuse me.",
+       "repeat": 2
+      },
+      {
+       "speaker": null,
+       "text": "See you tomorrow!",
+       "repeat": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

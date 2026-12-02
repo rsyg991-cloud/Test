@@ -38,7 +38,7 @@
     <div class="orow"><span class="pic">👨‍👩‍👧</span><span>Talk about your family, home and day</span><span lang="ar">تتكلم عن عائلتك وبيتك ويومك</span></div>
     <div class="orow"><span class="pic">🛒</span><span>Ask for things and prices in a shop</span><span lang="ar">تطلب أشياء وتسأل عن السعر</span></div>
   </div>
-  <div class="foot"><span>Balbal A0 · English from zero</span><span>Prototype edition · audio links are placeholders</span></div>
+  <div class="foot"><span>Balbal A0 · English from zero</span>{% if placeholder_links %}<span>Draft · audio links are placeholders</span>{% else %}<span class="mono">{{ book.audio_base|replace("https://", "") }}</span>{% endif %}</div>
 </div>
 
 {% if part != "cover" %}

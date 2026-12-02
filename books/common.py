@@ -55,6 +55,22 @@ def font_faces() -> str:
     return "\n".join(rules)
 
 
+PLACEHOLDER_SITE = "https://balbal.example"
+
+
+def site_url(explicit: str | None = None) -> tuple[str, bool]:
+    """The address the QR codes open: --site-url, else $BALBAL_SITE_URL, else content/site.json.
+
+    Returns (url, is_placeholder). Without a real address the books still build, as drafts whose
+    footer says the audio links are placeholders.
+    """
+    import json
+    url = explicit or os.environ.get("BALBAL_SITE_URL") or json.loads((REPO / "content" / "site.json").read_text())["url"]
+    if url and not re.match(r"^https?://[^/]+", url):
+        raise SystemExit(f"Not a site address: {url!r} (expected e.g. https://balbal.co)")
+    return ((url or PLACEHOLDER_SITE).rstrip("/"), not url)
+
+
 def logo_svg() -> str:
     return (REPO / "public" / "brand" / "balbal-logo.svg").read_text(encoding="utf-8")
 

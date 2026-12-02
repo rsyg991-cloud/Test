@@ -16,4 +16,8 @@ LEXICON = {
     "Nadia": "nˈɑdiə", "Dalal": "dəlˈɑl", "Majid": "mˈɑʤɪd", "Dina": "dˈinə", "Abha": "ˈæbhə",
     "riyal": "ɹijˈɑl", "riyals": "ɹijˈɑlz", "Riyadh": "ɹijˈæd", "Jeddah": "ʤˈɛdə",
     "Al-Harbi": "ˌælhˈɑɹbi", "Habib": "həbˈib", "Jaber": "ʤˈɑbɪɹ",
+    "Eid": "ˈid", "Taif": "tɑˈif", "Majed": "mˈɑʤɪd", "Ramadan": "ɹˌɑmədˈɑn", "Mubarak": "mubˈɑɹək",
+    "Fatima": "fˈɑtimə", "Faisal": "fˈIsəl", "Fahad": "fˈɑhəd", "Fahd": "fˈɑhd", "Makkah": "mˈækə",
+    "Kabsa": "kˈɑbsə", "Tabuk": "təbˈuk", "Jazan": "ʤɑzˈæn", "Farasan": "fˌɑɹəsˈɑn", "Turki": "tˈʊɹki",
+    "Saud": "sɑˈud", "Hessa": "hˈɛsə", "Al-Hilal": "ˌælhɪlˈæl", "Al-Ittihad": "ˌælɪtihˈæd",
 }

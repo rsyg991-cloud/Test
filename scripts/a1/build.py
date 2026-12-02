@@ -1,13 +1,13 @@
 """Build the Balbal A1 workbook PDF from content/a1/*.yaml, set in the site's own fonts.
 
-  python3 scripts/a1/build.py --site-url https://YOUR-DOMAIN [--out out/a1] [--publish]
+  python3 scripts/a1/build.py [--site-url https://YOUR-DOMAIN] [--out out/a1] [--publish]
 
 Renders scripts/a1/book.html with Jinja2, then prints an A4 PDF with headless Chrome.
 - Fonts: the site's own, set up in books/common.py (Thmanyah from app/fonts/thmanyah/, JetBrains Mono
   from @fontsource/jetbrains-mono: npm install first), the same as every other Balbal book.
-- Audio: every QR code opens <site-url>/a1/<slug>#<track>, the audio page (app/a1/[unit]).
-  --site-url falls back to $A1_SITE_URL; without either the build stops, so no book is printed
-  with dead QR codes.
+- Audio: every QR code opens <site>/a1/<slug>#<track>, the audio page (app/a1/[unit]). The site is
+  --site-url, else $A1_SITE_URL, else content/site.json (shared with every book). Without one the
+  PDF is a draft with placeholder codes, and --publish refuses to run.
 - --publish also copies the PDF to public/a1/, where the landing page (/a1) links to it.
 Needs Python 3 with PyYAML, Jinja2 and ReportLab (for the QR codes), and Chrome or Chromium.
 """
@@ -29,7 +29,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "books"))
 import a1lib  # noqa: E402
-from common import font_faces  # noqa: E402  the same fonts as every other book
+from common import font_faces, site_url  # noqa: E402  the same fonts and site address as every other book
 
 ROOT = a1lib.ROOT
 PDF_NAME = "balbal-a1-unit1.pdf"
@@ -109,9 +109,11 @@ def main():
     ap.add_argument("--chrome", default=None)
     ap.add_argument("--publish", action="store_true", help=f"also copy the PDF to public/a1/{PDF_NAME}")
     args = ap.parse_args()
-    if not args.site_url or not re.match(r"^https?://[^/]+", args.site_url):
-        sys.exit("Give the site address for the QR codes: --site-url https://YOUR-DOMAIN (or set A1_SITE_URL).")
-    site = args.site_url.rstrip("/")
+    site, placeholder = site_url(args.site_url)
+    if placeholder:
+        if args.publish:
+            sys.exit("Set the site address first (content/site.json or --site-url): a published book can't have dead QR codes.")
+        print("note: no site address in content/site.json, so the QR codes are placeholders (draft)")
 
     units = a1lib.load_units(pathlib.Path(args.content))
     for u in units:  # Fail before printing if a track can't be read out.
