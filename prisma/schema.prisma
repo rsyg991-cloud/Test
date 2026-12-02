@@ -129,3 +129,18 @@ model ActivityDay {
 
   @@unique([userId, day])
 }
+
+// Requests for the free A1 workbook unit from the /a1 landing page (app/actions/a1.ts).
+// One row per mobile number; asking again updates the name and email and keeps the first date.
+model A1Lead {
+  id        String    @id @default(cuid())
+  phone     String    @unique // E.164, normalised like User.phone
+  name      String
+  email     String?
+  consent   Boolean   // agreed to receive messages about the workbook
+  consentAt DateTime?
+  source    String?   // utm_source / src from the link, e.g. "tiktok"
+  locale    String?   // interface language when they asked: "en" | "ar"
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}

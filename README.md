@@ -146,6 +146,10 @@ npm run build
 BASE_URL=http://localhost:3000 npm run e2e   # browser smoke test: register → placement → plan → lesson → AI conversation → full mock test → dashboard
 ```
 
+## A1 workbook
+
+`/a1` is the landing page for the A1 workbook ("English from zero"): a free Unit 1 for a name, a mobile number, an optional email and consent to messages (saved in `A1Lead`, optionally sent to n8n). `/a1/u1` plays the unit's six recordings, which the book's QR codes open. The book's source is `content/a1/u*.yaml`; `scripts/a1/build.py` prints the PDF in the site's fonts and `scripts/a1/audio.py` records the audio with Kokoro. See **[docs/a1-workbook.md](docs/a1-workbook.md)**.
+
 **Deploying**: Vercel + Neon, every push deploys automatically — step-by-step in **[docs/deploy.md](docs/deploy.md)**.
 
 *IELTS is a registered trademark of its owners. Balbal is an independent preparation tool and is not affiliated with them.*

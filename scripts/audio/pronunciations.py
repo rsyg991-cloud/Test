@@ -15,4 +15,5 @@ LEXICON = {
     "Al-Noor": "ˌælnˈʊɹ", "Nawaf": "nəwˈɑf", "Yalla": "jˈɑlə", "Nassar": "nəsˈɑɹ", "Olaya": "Olˈɑjə",
     "Nadia": "nˈɑdiə", "Dalal": "dəlˈɑl", "Majid": "mˈɑʤɪd", "Dina": "dˈinə", "Abha": "ˈæbhə",
     "riyal": "ɹijˈɑl", "riyals": "ɹijˈɑlz", "Riyadh": "ɹijˈæd", "Jeddah": "ʤˈɛdə",
+    "Al-Harbi": "ˌælhˈɑɹbi", "Habib": "həbˈib", "Jaber": "ʤˈɑbɪɹ",
 }

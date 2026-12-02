@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Balbal A1 — English from zero · {{ edition }}</title>
+<style>
+/* The site's fonts (app/layout.tsx): Thmanyah Serif Display Black for headlines, Thmanyah Sans for
+   all other text in both scripts, JetBrains Mono for numbers. "Body" and "Arab" are one family. */
+@font-face { font-family: "Head"; src: url("{{ fonts.display }}"); font-weight: 900; }
+{% for w, f in fonts.sans.items() %}@font-face { font-family: "Body"; src: url("{{ f }}"); font-weight: {{ w }}; }
+@font-face { font-family: "Arab"; src: url("{{ f }}"); font-weight: {{ w }}; }
+{% endfor %}{% for w, f in fonts.mono.items() %}@font-face { font-family: "Mono"; src: url("{{ f }}"); font-weight: {{ w }}; }
+{% endfor %}
+/* Balbal "Sky" tokens, light theme (app/globals.css). */
+:root {
+  --paper: #FFFFFF; --sheet: #F2F9FE; --sunken: #E3F1FB; --line: #D2E7F5;
+  --ink: #0A2540; --muted: #48627A; --action: #0B5E8E; --tile: #4CC3F5;
+  --hl: #BFE8FB; --correct: #0F7A43; --red: #C8213A;
+  --read: #0B7166; --listen: #5A49D6; --write: #9A5A00; --speak: #C42D55;
+}
+@page {
+  size: A4; margin: 16mm 17mm 18mm 17mm;
+  @bottom-left { content: "Balbal A1 · English from zero · {{ edition }}"; font: 8.5pt "Body"; color: #48627A; }
+  @bottom-right { content: counter(page); font: 500 9pt "Mono"; color: #48627A; }
+}
+@page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Body", sans-serif; font-size: 12.5pt; line-height: 1.45; color: var(--ink); }
+.ar, [lang="ar"] { font-family: "Arab", sans-serif; direction: rtl; text-align: right; font-size: 11.5pt; line-height: 1.85; font-weight: 500; }
+/* Headlines use Thmanyah Serif Display Black only: never a faked weight. Smaller heads are Sans Bold. */
+h1, h2 { font-family: "Head", serif; font-weight: 900; font-synthesis: none; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+h3 { font-family: "Body", sans-serif; font-weight: 700; margin: 0; line-height: 1.2; }
+.hl { background: linear-gradient(transparent 52%, var(--hl) 52% 92%, transparent 92%); padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.mono, .num { font-family: "Mono", monospace; font-weight: 500; font-variant-numeric: tabular-nums; }
+.eyebrow { font: 700 8.5pt "Body"; letter-spacing: .12em; text-transform: uppercase; color: var(--action); }
+.muted { color: var(--muted); }
+.page-break { break-before: page; }
+.keep { break-inside: avoid; }
+
+/* Cover */
+.cover { page: cover; height: 297mm; width: 210mm; position: relative; background: var(--paper); overflow: hidden; }
+.cover .band { position: absolute; inset: 0 0 auto 0; height: 168mm; background: var(--sheet);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 11.3mm, var(--line) 11.3mm 11.5mm); }
+.cover .logo { position: absolute; top: 22mm; left: 20mm; width: 92mm; }
+.cover .titles { position: absolute; top: 74mm; left: 20mm; right: 20mm; }
+.cover h1 { font-size: 46pt; font-weight: 900; }
+.cover .level { font: 700 18pt "Mono"; color: var(--action); margin-bottom: 6mm; }
+.cover .ar-title { font: 900 30pt "Head"; direction: rtl; text-align: right; margin-top: 8mm; }
+.cover .bottom { position: absolute; top: 182mm; left: 20mm; right: 20mm; }
+.cover .promise { font-size: 14pt; max-width: 120mm; }
+.cover .promise-ar { margin-top: 3mm; font-size: 13pt; }
+.cover .chips { display: flex; gap: 3mm; margin-top: 10mm; flex-wrap: wrap; }
+.chip { border: 1px solid var(--line); background: var(--sheet); border-radius: 6px; padding: 1.5mm 3mm; font-size: 10pt; }
+.cover .sample { position: absolute; bottom: 16mm; left: 20mm; right: 20mm; font-size: 9pt; color: var(--muted);
+  border-top: 1px solid var(--line); padding-top: 3mm; display: flex; justify-content: space-between; }
+
+/* Intro page */
+.intro h2 { font-size: 24pt; margin-bottom: 5mm; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 4mm 0; }
+.step { border: 1px solid var(--line); background: var(--sheet); border-radius: 10px; padding: 3mm 4mm; }
+.step .ar { line-height: 1.6; }
+.step .k { font: 700 10pt "Mono"; color: var(--action); }
+.step .t { font-weight: 700; margin: 1mm 0; }
+.legend { display: grid; grid-template-columns: auto 1fr; gap: 2mm 4mm; align-items: center; margin-top: 4mm; }
+.icon { display: inline-flex; width: 7mm; height: 7mm; border-radius: 6px; align-items: center; justify-content: center; color: #fff; font: 700 9pt "Mono"; }
+.i-listen { background: var(--listen); } .i-read { background: var(--read); } .i-write { background: var(--write); } .i-speak { background: var(--speak); }
+
+/* Unit opener */
+.opener { border-radius: 16px; background: var(--sheet); border: 1px solid var(--line); padding: 8mm; margin-bottom: 6mm;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 8.3mm, var(--line) 8.3mm 8.5mm); }
+.opener .unitno { font: 700 12pt "Mono"; color: var(--action); }
+.opener h1 { font-size: 40pt; font-weight: 900; margin: 2mm 0; }
+.opener .ar-t { font: 900 22pt "Head"; direction: rtl; text-align: right; }
+.goals { margin: 4mm 0 0; padding: 0; list-style: none; }
+.goals li { display: grid; grid-template-columns: 7mm 1fr 1fr; gap: 3mm; align-items: baseline; padding: 2.2mm 0; border-bottom: 1px solid var(--line); }
+.goals li:last-child { border-bottom: 0; }
+.bubble { width: 5mm; height: 5mm; border: 1.4px solid var(--ink); border-radius: 50%; display: inline-block; transform: translateY(1mm); }
+table.plan { width: 100%; border-collapse: collapse; margin-top: 3mm; font-size: 11pt; }
+table.plan td { padding: 2mm 2mm; border-bottom: 1px solid var(--line); }
+table.plan td.num { width: 10mm; color: var(--action); font-weight: 700; }
+
+/* Session head */
+.session-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--ink); padding-bottom: 2.5mm; margin-bottom: 5mm; }
+.session-head h2 { font-size: 22pt; }
+.session-head .ar { font-size: 13pt; font-weight: 700; }
+
+section.block { margin: 0 0 6mm; }
+h3 { font-size: 14.5pt; margin-bottom: 2.5mm; }
+
+/* Tables */
+table.t { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 11pt; }
+table.t th { background: var(--sunken); text-align: left; font: 700 8.5pt "Body"; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 2mm 2.5mm; }
+table.t td { padding: 2mm 2.5mm; border-top: 1px solid var(--line); vertical-align: top; }
+table.t tr { break-inside: avoid; }
+table.t td.ar { font-size: 11pt; }
+.word { font-weight: 700; }
+.stress { font: 500 9.5pt "Mono"; color: var(--action); white-space: nowrap; }
+.pos { font-size: 9pt; color: var(--muted); }
+.ex { color: var(--muted); font-size: 10.5pt; }
+
+.countries { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; }
+.country { border: 1px solid var(--line); border-radius: 6px; padding: 2mm 3mm; background: var(--sheet); display: flex; justify-content: space-between; gap: 2mm; align-items: baseline; }
+.country .ar { font-size: 10.5pt; }
+
+.chunk-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+.chunk { display: flex; justify-content: space-between; gap: 3mm; border-bottom: 1px dashed var(--line); padding: 1.8mm 0; break-inside: avoid; }
+.chunk .en { font-weight: 600; }
+.chunk .note { font: 500 8.5pt "Mono"; color: var(--action); display: block; }
+
+/* Notes */
+.note-box, .explain { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 3.5mm 4mm; }
+.explain { border-right: 4px solid var(--action); }
+.recall { border: 1.5px dashed var(--action); border-radius: 10px; padding: 3mm 4mm; }
+.recall .en { font-weight: 600; }
+.notice { border-left: 4px solid var(--tile); padding: 1mm 0 1mm 4mm; }
+.notice .lines { display: flex; flex-wrap: wrap; gap: 2mm 6mm; font-size: 13pt; font-weight: 600; margin: 1mm 0; }
+
+.watch { border: 1.5px solid var(--red); border-radius: 10px; padding: 3mm 4mm; }
+.watch .title { font: 700 9pt "Body"; letter-spacing: .1em; text-transform: uppercase; color: var(--red); margin-bottom: 1mm; }
+.watch .row { display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 3mm; padding: 1.5mm 0; border-top: 1px solid #F3D0CC; align-items: baseline; }
+.watch .row:first-of-type { border-top: 0; }
+.wrong { color: var(--red); text-decoration: line-through; text-decoration-thickness: 1px; }
+.wrong::before { content: "✗ "; text-decoration: none; display: inline-block; }
+.right { color: var(--correct); font-weight: 700; }
+.right::before { content: "✓ "; }
+
+/* Exercises */
+.ex-block { border: 1px solid var(--line); border-radius: 10px; padding: 4mm; break-inside: avoid; margin-bottom: 5mm; }
+.ex-head { display: grid; grid-template-columns: auto 1fr auto; gap: 3mm; align-items: start; margin-bottom: 2.5mm; }
+.exno { font: 700 11pt "Mono"; background: var(--sunken); border-radius: 6px; padding: 1mm 2mm; color: var(--ink); }
+.instr { font-weight: 700; }
+.instr-ar { font-size: 10.5pt; color: var(--muted); }
+.audio { display: flex; gap: 2mm; align-items: center; border: 1px solid var(--line); border-radius: 8px; padding: 1.5mm; background: #fff; }
+.audio .lbl { font: 700 8pt "Mono"; color: var(--listen); text-align: center; line-height: 1.2; }
+.qr { display: block; }
+ol.items { margin: 0; padding-left: 7mm; }
+ol.items li { padding: 1.6mm 0; border-bottom: 1px dotted var(--line); }
+ol.items li:last-child { border-bottom: 0; }
+.blank { display: inline-block; min-width: 26mm; border-bottom: 1.2px solid var(--ink); height: 1em; margin: 0 1mm; }
+.answer-line { border-bottom: 1.2px solid var(--muted); height: 9mm; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.match ol, .match ul { margin: 0; padding-left: 6mm; }
+.match li { padding: 1.4mm 0; }
+.tf { display: flex; gap: 2mm; float: right; }
+.tf span { border: 1.2px solid var(--ink); border-radius: 5px; padding: 0 2mm; font: 700 8.5pt "Mono"; }
+.lines-write .answer-line { height: 10mm; }
+
+/* Dialogue */
+.dialogue { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 4mm 5mm; }
+.dialogue .setting { font-size: 10.5pt; color: var(--muted); margin-bottom: 2mm; }
+.dl { display: grid; grid-template-columns: 22mm 1fr; gap: 1mm 3mm; }
+.dl .who { font: 700 9.5pt "Mono"; color: var(--action); padding-top: .8mm; }
+.posts { display: grid; gap: 3mm; }
+.post { border: 1px solid var(--line); border-radius: 10px; padding: 3mm 4mm; display: grid; grid-template-columns: 10mm 1fr; gap: 3mm; }
+.avatar { width: 10mm; height: 10mm; border-radius: 50%; background: var(--hl); display: flex; align-items: center; justify-content: center; font: 700 11pt "Mono"; }
+.post .name { font-weight: 700; }
+.gloss { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 3mm; font-size: 10pt; }
+.gloss span { background: var(--sunken); border-radius: 6px; padding: .8mm 2.5mm; }
+
+/* Alphabet */
+.abc { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2mm; }
+.abc .g { border: 1px solid var(--line); border-radius: 8px; padding: 2mm; text-align: center; background: var(--sheet); }
+.abc .s { font: 500 9pt "Mono"; color: var(--action); }
+.abc .l { font: 700 13pt "Mono"; letter-spacing: .08em; }
+
+.cards2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.rp { border: 1px solid var(--line); border-radius: 10px; padding: 3mm 4mm; }
+.rp .who { font-weight: 700; color: var(--speak); margin-bottom: 1mm; }
+.rp ol { margin: 0; padding-left: 5mm; }
+.check li { list-style: none; margin: 1.2mm 0; }
+.check { padding-left: 0; margin: 2mm 0 0; }
+.box { display: inline-block; width: 4mm; height: 4mm; border: 1.3px solid var(--ink); border-radius: 2px; margin-right: 2mm; transform: translateY(.6mm); }
+.model { background: var(--sunken); border-radius: 8px; padding: 2.5mm 3.5mm; font-size: 11pt; margin-top: 2mm; }
+.model b { font: 700 8.5pt "Mono"; color: var(--action); display: block; }
+.msg { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px 12px 12px 2px; padding: 3mm 4mm; max-width: 120mm; margin-bottom: 3mm; }
+.form { display: grid; grid-template-columns: 38mm 1fr; gap: 2mm 3mm; align-items: end; }
+.form .answer-line { height: 8mm; }
+
+/* Can-do + cards */
+.cando { width: 100%; border-collapse: collapse; font-size: 11pt; }
+.cando td, .cando th { border-bottom: 1px solid var(--line); padding: 2mm; }
+.cando th { font: 700 8.5pt "Body"; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); text-align: center; }
+.cando td.c { text-align: center; }
+.cutgrid { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 1px dashed var(--muted); border-left: 1px dashed var(--muted); }
+.card { border-right: 1px dashed var(--muted); border-bottom: 1px dashed var(--muted); padding: 4mm; min-height: 32mm; break-inside: avoid; }
+.card .f { font-weight: 700; font-size: 12pt; }
+.card .b { margin-top: 2mm; }
+.card .e { font-size: 9.5pt; color: var(--muted); margin-top: 1mm; }
+
+.key h3 { font-size: 12pt; }
+.key-grid { columns: 2; column-gap: 8mm; font-size: 10.5pt; }
+.key-item { break-inside: avoid; margin-bottom: 3mm; }
+.key-item .id { font: 700 9.5pt "Mono"; color: var(--action); }
+.small { font-size: 9.5pt; }
+.lat { unicode-bidi: isolate; font-family: "Body"; }
+</style>
+</head>
+<body>
+
+{# ── Cover ── #}
+<div class="cover">
+  <div class="band"></div>
+  <div class="logo">{{ logo|safe }}</div>
+  <div class="titles">
+    <div class="level">A1 · Beginner</div>
+    <h1>English from <span class="hl">zero</span>.</h1>
+    <div class="ar-title" lang="ar">الإنجليزي من الصفر</div>
+  </div>
+  <div class="bottom">
+    <div class="promise">A complete beginner course in one book: a daily plan, Arabic explanations and audio for every dialogue.</div>
+    <div class="promise-ar ar" lang="ar">كتاب واحد يأخذك خطوة بخطوة: خطة يومية، وشرح بالعربية، وصوت لكل حوار.</div>
+    <div class="chips">
+      <span class="chip">13 units</span><span class="chip">4 reviews</span><span class="chip">Audio by QR code</span><span class="chip">Answer key</span><span class="chip">Printable review cards</span>
+    </div>
+  </div>
+  <div class="sample"><span>{{ edition }}</span><span class="mono">{{ audio_home }}</span></div>
+</div>
+
+{# ── How to use ── #}
+<div class="intro page-break">
+  <div class="eyebrow">Start here</div>
+  <h2>How to use this <span class="hl">book</span></h2>
+  <p class="ar" lang="ar">كل وحدة مقسّمة إلى خمس جلسات قصيرة، مدة كل جلسة نحو 25 دقيقة. ادرس جلسة واحدة في اليوم، وأنهِ وحدة كل أسبوع. لا تحتاج إلى معلّم: كل شرح مكتوب بالعربية، وكل حوار له تسجيل صوتي.</p>
+  <div class="steps">
+    <div class="step"><div class="k">01</div><div class="t">Learn the words and chunks</div><div class="ar" lang="ar">تعلّم الكلمات والعبارات الجاهزة واستمع إليها.</div></div>
+    <div class="step"><div class="k">02</div><div class="t">Understand the grammar</div><div class="ar" lang="ar">افهم القاعدة بالعربية، وانتبه إلى صندوق «Watch out».</div></div>
+    <div class="step"><div class="k">03</div><div class="t">Listen and read</div><div class="ar" lang="ar">استمع إلى الحوار واقرأ النصوص وأجب عن الأسئلة.</div></div>
+    <div class="step"><div class="k">04</div><div class="t">Speak and write</div><div class="ar" lang="ar">تحدّث وسجّل صوتك، واكتب رسائل قصيرة.</div></div>
+    <div class="step"><div class="k">05</div><div class="t">Review and check</div><div class="ar" lang="ar">راجع، وقيّم نفسك، واستعمل بطاقات المراجعة.</div></div>
+    <div class="step"><div class="k">✓</div><div class="t">Check your answers</div><div class="ar" lang="ar">مفتاح الإجابات في آخر الكتاب. اكتب إجاباتك في دفتر أولًا.</div></div>
+  </div>
+  <h3>Symbols</h3>
+  <div class="legend">
+    <span class="icon i-listen">♪</span><span>Audio. Scan the QR code, or open <span class="mono">{{ audio_home }}</span>. <span class="ar" lang="ar" style="display:inline">صوت: امسح الرمز، أو افتح صفحة الصوت.</span></span>
+    <span class="icon i-read">R</span><span>Reading. <span class="ar" lang="ar" style="display:inline">قراءة</span></span>
+    <span class="icon i-write">W</span><span>Writing: use a notebook. <span class="ar" lang="ar" style="display:inline">كتابة: استعمل دفترًا.</span></span>
+    <span class="icon i-speak">S</span><span>Speaking: say it out loud. <span class="ar" lang="ar" style="display:inline">تحدّث بصوت مسموع.</span></span>
+  </div>
+  <div class="note-box" style="margin-top:5mm">
+    <div class="ar" lang="ar"><b>على الجوال:</b> قرّب الصفحة حتى يملأ العمود الشاشة، أو اقلب الجوال أفقيًا. كل تمرين يقع في نصف صفحة أو أقل.</div>
+  </div>
+  <p class="small muted" style="margin-top:4mm">This book helps you reach the A1 level of the Common European Framework of Reference (CEFR). It does not give you a CEFR certificate.</p>
+</div>
+
+{% for u in units %}
+{# ── Unit opener ── #}
+<div class="page-break">
+  <div class="opener">
+    <div class="unitno">UNIT {{ "%02d"|format(u.number) }} · {{ u.theme|upper }}</div>
+    <h1><span class="hl">{{ u.title }}</span></h1>
+    <div class="ar-t" lang="ar">{{ u.title_ar }}</div>
+  </div>
+  <h3>In this unit</h3>
+  <ul class="goals">
+    {% for g in u.goals %}<li><span class="bubble"></span><span>{{ g.en }}</span><span class="ar" lang="ar">{{ g.ar }}</span></li>{% endfor %}
+  </ul>
+  <h3 style="margin-top:7mm">Your plan for this week</h3>
+  <table class="plan">
+    {% for s in u.sessions %}<tr><td class="num mono">{{ s.n }}</td><td><b>{{ s.title }}</b></td><td class="ar" lang="ar">{{ s.title_ar }}</td><td class="mono muted" style="text-align:right">≈ {{ s.minutes }} min</td><td style="width:8mm"><span class="box"></span></td></tr>{% endfor %}
+  </table>
+</div>
+
+{% macro audiobox(id, u) -%}
+<div class="audio">{{ qr(audio_url(u, id), 15)|safe }}<div class="lbl">♪<br>AUDIO<br>{{ id }}</div></div>
+{%- endmacro %}
+
+{% macro exhead(b, u, icon=None) -%}
+<div class="ex-head">
+  <span class="exno">{{ b.id }}</span>
+  <div><div class="instr">{{ b.instr }}</div>{% if b.instr_ar %}<div class="instr-ar ar" lang="ar">{{ b.instr_ar }}</div>{% endif %}</div>
+  {% if b.audio %}{{ audiobox(b.audio, u) }}{% elif icon %}<span class="icon {{ icon }}">{{ {'i-write':'W','i-speak':'S','i-read':'R'}[icon] }}</span>{% endif %}
+</div>
+{%- endmacro %}
+
+{% for s in u.sessions %}
+<div class="page-break">
+  <div class="session-head">
+    <div><div class="eyebrow">Unit {{ u.number }} · Session {{ s.n }} · <span class="mono">≈ {{ s.minutes }} min</span></div><h2>{{ s.title }}</h2></div>
+    <div class="ar" lang="ar">{{ s.title_ar }}</div>
+  </div>
+
+  {% for b in s.blocks %}
+  {% if b.type == "recall" %}
+    <section class="block recall keep"><div class="en">{{ b.en }}</div><div class="ar" lang="ar">{{ b.ar }}</div></section>
+
+  {% elif b.type == "vocab" %}
+    <section class="block">
+      <div class="ex-head" style="grid-template-columns:1fr auto"><h3>{{ b.heading }}</h3>{{ audiobox(b.audio, u) }}</div>
+      <table class="t">
+        <tr><th>Word</th><th>Say it</th><th>Example</th><th style="text-align:right">بالعربي</th></tr>
+        {% for v in b["items"] %}<tr><td><span class="word">{{ v.en }}</span><br><span class="pos">{{ v.pos }}</span></td><td class="stress">{{ v.stress }}</td><td class="ex">{{ v.ex }}</td><td class="ar" lang="ar">{{ v.ar }}</td></tr>{% endfor %}
+      </table>
+    </section>
+
+  {% elif b.type == "countries" %}
+    <section class="block keep"><h3>{{ b.heading }}</h3>
+      <div class="countries">{% for c in b["items"] %}<div class="country"><span><b>{{ c.en }}</b><br><span class="stress">{{ c.stress }}</span></span><span class="ar" lang="ar">{{ c.ar }}</span></div>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "note" %}
+    <section class="block note-box keep"><div class="ar" lang="ar">{{ b.ar }}</div></section>
+
+  {% elif b.type == "chunks" %}
+    <section class="block">
+      <div class="ex-head" style="grid-template-columns:1fr auto"><div><h3>{{ b.heading }}</h3><div class="instr-ar ar" lang="ar">{{ b.intro_ar }}</div></div>{{ audiobox(b.audio, u) }}</div>
+      <div class="chunk-list">{% for c in b["items"] %}<div class="chunk"><span class="en">{{ c.en }}{% if c.note %}<span class="note">{{ c.note }}</span>{% endif %}</span><span class="ar" lang="ar">{{ c.ar }}</span></div>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "notice" %}
+    <section class="block notice keep"><h3>{{ b.heading }}</h3><div class="lines">{% for l in b.lines %}<span>{{ l }}</span>{% endfor %}</div><div class="ar" lang="ar">{{ b.ar }}</div></section>
+
+  {% elif b.type == "explain" %}
+    <section class="block explain keep"><div class="ar" lang="ar">{{ b.ar }}</div></section>
+
+  {% elif b.type == "grammar_table" %}
+    <section class="block keep"><h3>{{ b.heading }}</h3>
+      <table class="t"><tr>{% for c in b.cols %}<th>{{ c }}</th>{% endfor %}</tr>
+      {% for r in b.rows %}<tr>{% for c in r %}<td>{% if loop.first %}<b>{{ c }}</b>{% else %}{{ c }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</table>
+      {% if b.after_ar %}<div class="ar" lang="ar" style="margin-top:2mm">{{ b.after_ar }}</div>{% endif %}
+    </section>
+
+  {% elif b.type == "watch_out" %}
+    <section class="block watch keep"><div class="title">Watch out · انتبه</div>
+      {% for w in b["items"] %}<div class="row"><span class="wrong">{{ w.wrong }}</span><span class="right">{{ w.right }}</span><span class="ar" lang="ar">{{ w.ar }}</span></div>{% endfor %}
+    </section>
+
+  {% elif b.type == "dialogue" %}
+    <section class="block keep">
+      <div class="ex-head" style="grid-template-columns:1fr auto"><div><h3>{{ b.heading }}</h3></div>{{ audiobox(b.audio, u) }}</div>
+      <div class="dialogue"><div class="setting">{{ b.setting }} <span class="ar" lang="ar" style="display:block">{{ b.setting_ar }}</span></div>
+        <div class="dl">{% for who, line in b.lines %}<span class="who">{{ who }}</span><span>{{ line }}</span>{% endfor %}</div></div>
+    </section>
+
+  {% elif b.type == "reading" %}
+    <section class="block keep">
+      <div class="ex-head" style="grid-template-columns:1fr auto"><div><h3>{{ b.heading }}</h3><div class="muted small">{{ b.setting }} <span class="ar" lang="ar" style="display:inline">{{ b.setting_ar }}</span></div></div><span class="icon i-read">R</span></div>
+      <div class="posts">{% for p in b.posts %}<div class="post"><span class="avatar">{{ p.name[0] }}</span><div><div class="name">{{ p.name }}</div>{{ p.text }}</div></div>{% endfor %}</div>
+      <div class="gloss">{% for g in b.glossary %}<span><b>{{ g.en }}</b> · <span lang="ar" style="font-family:Arab">{{ g.ar }}</span></span>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "alphabet" %}
+    <section class="block keep">
+      <div class="ex-head" style="grid-template-columns:1fr auto"><h3>{{ b.heading }}</h3>{{ audiobox(b.audio, u) }}</div>
+      <div class="abc">{% for g in b.groups %}<div class="g"><div class="s">{{ g.sound }}</div><div class="l">{{ g.letters }}</div></div>{% endfor %}</div>
+      <div class="ar" lang="ar" style="margin-top:2mm">{{ b.ar }}</div>
+    </section>
+
+  {% elif b.type == "roleplay" %}
+    <section class="ex-block">{{ exhead(b, u, 'i-speak') }}
+      <div class="cards2">{% for c in b.cards %}<div class="rp"><div class="who">{{ c.who }}</div><ol>{% for t in c.tasks %}<li>{{ t }}</li>{% endfor %}</ol></div>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "record" %}
+    <section class="ex-block">{{ exhead(b, u) }}
+      <ul class="check">{% for c in b.checklist %}<li><span class="box"></span>{{ c }}</li>{% endfor %}</ul>
+    </section>
+
+  {% elif b.type == "form" %}
+    <section class="ex-block">{{ exhead(b, u, 'i-write') }}
+      <div class="form">{% for f in b.fields %}<span>{{ f }}</span><div class="answer-line"></div>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "write" %}
+    <section class="ex-block">{{ exhead(b, u, 'i-write') }}
+      <div class="msg">{{ b.prompt }}</div>
+      <div class="lines-write">{% for i in range(b.lines) %}<div class="answer-line"></div>{% endfor %}</div>
+      <div class="small" style="margin-top:3mm"><b>Check your writing</b></div>
+      <ul class="check small">{% for c in b.checklist %}<li><span class="box"></span>{{ c }}</li>{% endfor %}</ul>
+    </section>
+
+  {% elif b.type == "can_check" %}
+    <section class="block keep"><h3>{{ b.heading }}</h3><div class="ar" lang="ar">{{ b.ar }}</div>
+      <table class="cando"><tr><th style="text-align:left">I can …</th><th>Yes</th><th>A little</th><th>Not yet</th></tr>
+      {% for g in u.goals %}<tr><td>{{ g.en }}<div class="ar small" lang="ar">{{ g.ar }}</div></td><td class="c"><span class="bubble"></span></td><td class="c"><span class="bubble"></span></td><td class="c"><span class="bubble"></span></td></tr>{% endfor %}</table>
+    </section>
+
+  {% elif b.type == "cards" %}
+    <section class="block page-break"><h3>{{ b.heading }}</h3><div class="ar" lang="ar" style="margin-bottom:3mm">{{ b.ar }}</div>
+      <div class="cutgrid">{% for c in b["items"] %}<div class="card"><div class="f">{{ c.en }}</div><div class="b ar" lang="ar">{{ c.ar }}</div><div class="e">{{ c.ex }}</div></div>{% endfor %}</div>
+    </section>
+
+  {% elif b.type == "exercise" %}
+    <section class="ex-block">
+      {{ exhead(b, u, {'gap':'i-write','rewrite':'i-write','choose':'i-write','open':'i-write','table':'i-write','speak':'i-speak','tf':'i-read','match':'i-read'}.get(b.kind)) }}
+      {% if b.kind == "match" %}
+        <div class="match"><ol>{% for l in b.left %}<li>{{ l }}</li>{% endfor %}</ol>
+        <ol type="a">{% for r in b.right %}<li>{{ r }}</li>{% endfor %}</ol></div>
+      {% elif b.kind == "tf" %}
+        <ol class="items">{% for it in b["items"] %}<li>{{ it.q }}<span class="tf"><span>T</span><span>F</span></span></li>{% endfor %}</ol>
+      {% elif b.kind == "table" %}
+        <table class="t"><tr>{% for c in b.cols %}<th>{{ c }}</th>{% endfor %}</tr>
+        {% for r in b.rows %}<tr>{% for c in r %}<td style="height:9mm">{% if loop.first %}<b>{{ c }}</b>{% endif %}</td>{% endfor %}</tr>{% endfor %}</table>
+      {% elif b.kind in ["gap", "choose"] %}
+        <ol class="items">{% for it in b["items"] %}<li>{{ blankify(it.q) }}</li>{% endfor %}</ol>
+      {% elif b.kind in ["rewrite", "open"] %}
+        <ol class="items">{% for it in b["items"] %}<li>{{ it.q }}<div class="answer-line" style="height:7mm"></div></li>{% endfor %}</ol>
+      {% endif %}
+    </section>
+  {% endif %}
+  {% endfor %}
+</div>
+{% endfor %}
+
+{# ── Answer key ── #}
+<div class="page-break key">
+  <div class="eyebrow">Unit {{ u.number }}</div>
+  <h2 style="font-size:22pt;margin-bottom:5mm">Answer <span class="hl">key</span></h2>
+  <div class="key-grid">
+    {% for id, lines in answers(u) %}<div class="key-item"><div class="id">{{ id }}</div>{% for l in lines %}<div>{{ l }}</div>{% endfor %}</div>{% endfor %}
+  </div>
+  <h2 style="font-size:16pt;margin:8mm 0 3mm">Audio scripts</h2>
+  <p class="small muted" style="margin:0 0 3mm">All the recordings: <span class="mono">{{ audio_page(u) }}</span></p>
+  <div class="key-grid">
+    {% for t in u.audio.tracks %}<div class="key-item"><div class="id">{{ t.id }}</div>{{ script_text(u, t) }}</div>{% endfor %}
+  </div>
+</div>
+{% endfor %}
+
+</body>
+</html>

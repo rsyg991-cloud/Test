@@ -1,0 +1,467 @@
+id: a1.u01
+number: 1
+title: Hello!
+title_ar: مرحبًا!
+theme: Meeting people
+# The unit's audio page is <site>/a1/<slug>; each QR code opens <site>/a1/<slug>#<track id>.
+slug: u1
+goals:
+  - {en: "I can say hello and goodbye.", ar: "أستطيع أن أُسلّم وأودّع."}
+  - {en: "I can say my name and ask for a name.", ar: "أستطيع أن أقول اسمي وأسأل عن الاسم."}
+  - {en: "I can say where I am from.", ar: "أستطيع أن أقول من أين أنا."}
+  - {en: "I can spell my name and say my phone number.", ar: "أستطيع أن أتهجّى اسمي وأقول رقم هاتفي."}
+
+sessions:
+
+# ───────────────────────── Session 1
+- n: 1
+  title: Words and chunks
+  title_ar: الكلمات والعبارات
+  minutes: 25
+  blocks:
+  - type: recall
+    en: "Before you start: say the alphabet from A to Z, then count from 0 to 20."
+    ar: "قبل أن تبدأ: قل الحروف من A إلى Z، ثم عُدّ من 0 إلى 20. هذه مراجعة لوحدة البداية."
+  - type: vocab
+    id: a1.u01.v
+    audio: "1.1"
+    heading: Key words
+    items:
+      - {en: hello, pos: greeting, ar: "مرحبًا", stress: "hel·LO", ex: "Hello, I'm Noura."}
+      - {en: hi, pos: greeting, ar: "أهلًا", stress: "HI", ex: "Hi, Faisal!"}
+      - {en: goodbye, pos: greeting, ar: "مع السلامة", stress: "good·BYE", ex: "Goodbye! See you tomorrow."}
+      - {en: name, pos: noun, ar: "اسم", stress: "NAME", ex: "My name's Omar."}
+      - {en: first name, pos: noun, ar: "الاسم الأول", stress: "FIRST name", ex: "My first name is Sara."}
+      - {en: last name, pos: noun, ar: "اسم العائلة", stress: "LAST name", ex: "My last name is Al-Harbi."}
+      - {en: country, pos: noun, ar: "دولة، بلد", stress: "COUN·try", ex: "What country are you from?"}
+      - {en: city, pos: noun, ar: "مدينة", stress: "CI·ty", ex: "Jeddah is a big city."}
+      - {en: from, pos: preposition, ar: "مِن", stress: "FROM", ex: "I'm from Riyadh."}
+      - {en: teacher, pos: noun, ar: "معلّم، معلّمة", stress: "TEA·cher", ex: "Mr Lee is my teacher."}
+      - {en: student, pos: noun, ar: "طالب، طالبة", stress: "STU·dent", ex: "I'm a student."}
+      - {en: friend, pos: noun, ar: "صديق، صديقة", stress: "FRIEND", ex: "Omar is my friend."}
+      - {en: phone number, pos: noun, ar: "رقم الهاتف", stress: "PHONE num·ber", ex: "What's your phone number?"}
+      - {en: spell, pos: verb, ar: "يتهجّى", stress: "SPELL", ex: "Can you spell your name, please?"}
+  - type: countries
+    heading: Countries
+    items:
+      - {en: Saudi Arabia, ar: "السعودية", stress: "SAU·di a·RA·bi·a"}
+      - {en: Egypt, ar: "مصر", stress: "E·gypt"}
+      - {en: Jordan, ar: "الأردن", stress: "JOR·dan"}
+      - {en: India, ar: "الهند", stress: "IN·di·a"}
+      - {en: Japan, ar: "اليابان", stress: "ja·PAN"}
+      - {en: Spain, ar: "إسبانيا", stress: "SPAIN"}
+      - {en: Australia, ar: "أستراليا", stress: "aus·TRA·li·a"}
+      - {en: the UK, ar: "المملكة المتحدة", stress: "the u·K"}
+      - {en: the USA, ar: "الولايات المتحدة", stress: "the u·s·A"}
+  - type: note
+    ar: "المقطع المكتوب بحروف كبيرة هو المقطع المنبور، أي الذي نقوله بصوت أقوى. استمع إلى التسجيل وكرّر بعده."
+  - type: chunks
+    audio: "1.1"
+    heading: Useful chunks
+    intro_ar: "العبارة الجاهزة (chunk) مجموعة كلمات نحفظها ونستعملها معًا كما هي."
+    items:
+      - {en: "Good morning.", ar: "صباح الخير."}
+      - {en: "Hello, I'm ___.", say: "Hello, I'm Noura.", ar: "مرحبًا، أنا ___."}
+      - {en: "My name's ___.", say: "My name's Faisal.", ar: "اسمي ___.", note: "name's = name is"}
+      - {en: "What's your name?", ar: "ما اسمك؟", note: "What's = What is"}
+      - {en: "Nice to meet you.", ar: "تشرّفت بمعرفتك."}
+      - {en: "Nice to meet you too.", ar: "وأنا كذلك."}
+      - {en: "Where are you from?", ar: "من أين أنت؟"}
+      - {en: "I'm from ___.", say: "I'm from Riyadh.", ar: "أنا من ___."}
+      - {en: "How are you?", ar: "كيف حالك؟"}
+      - {en: "I'm fine, thanks. And you?", ar: "بخير، شكرًا. وأنت؟"}
+      - {en: "Can you spell that, please?", ar: "هل يمكنك تهجئة ذلك من فضلك؟"}
+      - {en: "What's your phone number?", ar: "ما رقم هاتفك؟"}
+      - {en: "See you tomorrow.", ar: "أراك غدًا."}
+  - type: exercise
+    id: "1.1"
+    kind: listen
+    audio: "1.1"
+    instr: "Listen and repeat the words and chunks. Do it twice."
+    instr_ar: "استمع وكرّر الكلمات والعبارات. افعل ذلك مرتين."
+  - type: exercise
+    id: "1.2"
+    kind: match
+    instr: "Match the questions 1–5 to the answers a–e."
+    instr_ar: "صِل كل سؤال بجوابه."
+    left: ["What's your name?", "Where are you from?", "How are you?", "Nice to meet you.", "What's your phone number?"]
+    right: ["I'm fine, thanks. And you?", "It's 050 213 4876.", "My name's Faisal.", "Nice to meet you too.", "I'm from Egypt."]
+    answers: ["1 c", "2 e", "3 a", "4 d", "5 b"]
+  - type: exercise
+    id: "1.3"
+    kind: gap
+    instr: "Hello or goodbye? Write H or G."
+    instr_ar: "هل العبارة تحية أم وداع؟ اكتب H للتحية وG للوداع."
+    items:
+      - {q: "Hi!", a: "H"}
+      - {q: "See you tomorrow.", a: "G"}
+      - {q: "Good morning.", a: "H"}
+      - {q: "Bye!", a: "G"}
+      - {q: "Nice to meet you.", a: "H"}
+      - {q: "Goodbye.", a: "G"}
+
+# ───────────────────────── Session 2
+- n: 2
+  title: Grammar in context
+  title_ar: القواعد في سياقها
+  minutes: 25
+  blocks:
+  - type: notice
+    heading: "Notice: the verb be"
+    lines: ["I'm Daniel Lee.", "She's from Jeddah.", "Where are you from?", "You're fine."]
+    ar: "هذه جمل من حوار الوحدة. لاحظ الكلمات 'm و's وare."
+  - type: explain
+    ar: "في العربية نقول «أنا طالب» من غير فعل. أمّا في الإنجليزية فلا بدّ من الفعل be بين الاسم وما بعده: I am a student. ويتغيّر شكل be بحسب الضمير: am مع I، وis مع he وshe وit، وare مع you. وفي الكلام نختصره عادةً: I'm وyou're وhe's."
+  - type: grammar_table
+    heading: "be: I, you, he, she, it"
+    cols: ["Full form", "Short form", "Negative", "Example"]
+    rows:
+      - ["I am", "I'm", "I'm not", "I'm Noura."]
+      - ["you are", "you're", "you aren't", "You're my teacher."]
+      - ["he is", "he's", "he isn't", "He's from Egypt."]
+      - ["she is", "she's", "she isn't", "She's a student."]
+      - ["it is", "it's", "it isn't", "It's 050 213 4876."]
+  - type: grammar_table
+    heading: "Questions and short answers"
+    cols: ["Question", "Yes", "No"]
+    rows:
+      - ["Am I late?", "Yes, you are.", "No, you aren't."]
+      - ["Are you a student?", "Yes, I am.", "No, I'm not."]
+      - ["Is she from Spain?", "Yes, she is.", "No, she isn't."]
+    after_ar: "في الإجابة القصيرة بـ Yes لا نختصر: نقول Yes, I am. ولا نقول Yes, I'm."
+  - type: grammar_table
+    heading: "my, your, his, her"
+    cols: ["Pronoun", "Possessive", "Example"]
+    rows:
+      - ["I", "my", "My name's Faisal."]
+      - ["you", "your", "What's your name?"]
+      - ["he", "his", "His name is Omar."]
+      - ["she", "her", "Her name is Maria."]
+  - type: watch_out
+    items:
+      - {wrong: "He teacher.", right: "He is a teacher.", ar: "لا تحذف is."}
+      - {wrong: "I am student.", right: "I am a student.", ar: "نضع a قبل الوظيفة بالمفرد."}
+      - {wrong: "Where you from?", right: "Where are you from?", ar: "السؤال يحتاج are."}
+      - {wrong: "i am from riyadh.", right: "I am from Riyadh.", ar: "I وأسماء الأماكن تبدأ دائمًا بحرف كبير."}
+  - type: exercise
+    id: "2.1"
+    kind: gap
+    instr: "Complete with am, is or are."
+    instr_ar: "أكمل بـ am أو is أو are."
+    items:
+      - {q: "I ___ Faisal.", a: "am"}
+      - {q: "She ___ from Jordan.", a: "is"}
+      - {q: "You ___ my teacher.", a: "are"}
+      - {q: "He ___ a student.", a: "is"}
+      - {q: "Where ___ you from?", a: "are"}
+      - {q: "What ___ your name?", a: "is"}
+  - type: exercise
+    id: "2.2"
+    kind: rewrite
+    instr: "Make the sentences negative."
+    instr_ar: "حوّل الجمل إلى النفي."
+    items:
+      - {q: "I'm from Egypt.", a: "I'm not from Egypt."}
+      - {q: "She's a teacher.", a: "She isn't a teacher."}
+      - {q: "You're late.", a: "You aren't late."}
+      - {q: "He's from Japan.", a: "He isn't from Japan."}
+  - type: exercise
+    id: "2.3"
+    kind: rewrite
+    instr: "Put the words in order to make questions."
+    instr_ar: "رتّب الكلمات لتكوّن أسئلة."
+    items:
+      - {q: "name / your / What's / ?", a: "What's your name?"}
+      - {q: "from / you / Where / are / ?", a: "Where are you from?"}
+      - {q: "a / Are / student / you / ?", a: "Are you a student?"}
+      - {q: "from / she / Is / Spain / ?", a: "Is she from Spain?"}
+  - type: exercise
+    id: "2.4"
+    kind: choose
+    instr: "Choose the correct word."
+    instr_ar: "اختر الكلمة الصحيحة."
+    items:
+      - {q: "Hello, (my / your) name's Noura.", a: "my"}
+      - {q: "This is Omar. (His / Her) phone number is 055 610 2398.", a: "His"}
+      - {q: "This is Maria. (His / Her) city is Riyadh.", a: "Her"}
+      - {q: "Mr Lee, what's (my / your) phone number?", a: "your"}
+  - type: exercise
+    id: "2.5"
+    kind: open
+    instr: "Answer about you. Use short answers."
+    instr_ar: "أجب عن نفسك بإجابات قصيرة."
+    items:
+      - {q: "Are you a student?", a: "Yes, I am. / No, I'm not."}
+      - {q: "Are you from Saudi Arabia?", a: "Yes, I am. / No, I'm not."}
+      - {q: "Is your teacher from Australia?", a: "Yes, he is. / No, he isn't. (Or she is / she isn't.)"}
+
+# ───────────────────────── Session 3
+- n: 3
+  title: Listen and read
+  title_ar: استمع واقرأ
+  minutes: 25
+  blocks:
+  - type: dialogue
+    id: a1.u01.d1
+    audio: "1.2"
+    heading: "The first class"
+    setting: "An online English class. The teacher meets two new students."
+    setting_ar: "حصة إنجليزي عبر الإنترنت. المعلّم يقابل طالبين جديدين."
+    lines:
+      - [MR LEE, "Good morning, everyone. I'm Daniel Lee, your teacher."]
+      - [NOURA, "Good morning, Mr Lee. My name's Noura."]
+      - [MR LEE, "Nice to meet you, Noura. What's your last name?"]
+      - [NOURA, "Al-Harbi."]
+      - [MR LEE, "Can you spell that, please?"]
+      - [NOURA, "Sure. A-L, H-A-R-B-I."]
+      - [MR LEE, "Thank you. Where are you from?"]
+      - [NOURA, "I'm from Saudi Arabia. I'm in Jeddah. Where are you from, Mr Lee?"]
+      - [MR LEE, "I'm from Australia. Oh, hello! What's your name?"]
+      - [FAISAL, "Hi, sorry! I'm Faisal. Am I late?"]
+      - [MR LEE, "No, you're fine. Faisal, this is Noura. She's from Jeddah."]
+      - [FAISAL, "Nice to meet you, Noura."]
+      - [NOURA, "Nice to meet you too. Where are you from, Faisal?"]
+      - [FAISAL, "I'm from Riyadh."]
+  - type: exercise
+    id: "3.1"
+    kind: tf
+    audio: "1.2"
+    instr: "Listen and read. True or False?"
+    instr_ar: "استمع واقرأ. صحيح (True) أم خطأ (False)؟"
+    items:
+      - {q: "Mr Lee is a teacher.", a: "True"}
+      - {q: "Noura's last name is Al-Harbi.", a: "True"}
+      - {q: "Noura is in Riyadh.", a: "False. She's in Jeddah."}
+      - {q: "Mr Lee is from Australia.", a: "True"}
+      - {q: "Faisal is late.", a: "False. Mr Lee says, \"No, you're fine.\""}
+      - {q: "Faisal is from Riyadh.", a: "True"}
+  - type: reading
+    id: a1.u01.r1
+    heading: "Say hello!"
+    setting: "Posts in the class group."
+    setting_ar: "رسائل في مجموعة الصف."
+    posts:
+      - {name: Maria, text: "Hi everyone! I'm Maria. I'm from Spain, but I'm in Riyadh now. I'm a nurse. Nice to meet you all!"}
+      - {name: Omar, text: "Hello! My name's Omar. I'm from Egypt. I'm a student at a university in Dammam. I'm 22."}
+      - {name: Kenji, text: "Hi! I'm Kenji Sato. I'm from Japan. I'm an engineer in Jubail. My English isn't very good, but I'm happy to be here!"}
+    glossary:
+      - {en: nurse, ar: "ممرّض، ممرّضة"}
+      - {en: university, ar: "جامعة"}
+      - {en: engineer, ar: "مهندس، مهندسة"}
+      - {en: but, ar: "لكن"}
+      - {en: happy, ar: "سعيد"}
+  - type: exercise
+    id: "3.2"
+    kind: table
+    instr: "Read the posts and complete the table."
+    instr_ar: "اقرأ الرسائل وأكمل الجدول."
+    cols: ["Name", "Country", "City", "Job"]
+    rows:
+      - ["Maria", "Spain", "Riyadh", "nurse"]
+      - ["Omar", "Egypt", "Dammam", "student"]
+      - ["Kenji", "Japan", "Jubail", "engineer"]
+    given: [[0], [0], [0]]
+  - type: exercise
+    id: "3.3"
+    kind: gap
+    instr: "Who is it? Write Maria, Omar or Kenji."
+    instr_ar: "من هو؟ اكتب Maria أو Omar أو Kenji."
+    items:
+      - {q: "Who is 22? ___", a: "Omar"}
+      - {q: "Who is from Japan? ___", a: "Kenji"}
+      - {q: "Who is a nurse? ___", a: "Maria"}
+      - {q: "Who is in Dammam? ___", a: "Omar"}
+
+# ───────────────────────── Session 4
+- n: 4
+  title: Speak and write
+  title_ar: تحدّث واكتب
+  minutes: 25
+  blocks:
+  - type: alphabet
+    audio: "1.3"
+    heading: "Say the letters"
+    groups:
+      - {sound: "/eɪ/", letters: "A H J K"}
+      - {sound: "/iː/", letters: "B C D E G P T V Z"}
+      - {sound: "/ɛ/", letters: "F L M N S X"}
+      - {sound: "/aɪ/", letters: "I Y"}
+      - {sound: "/oʊ/", letters: "O"}
+      - {sound: "/uː/", letters: "Q U W"}
+      - {sound: "/ɑr/", letters: "R"}
+    ar: "الحروف في كل مجموعة تشترك في الصوت نفسه. انتبه إلى P وB، وإلى V وF، وإلى أسماء الحروف A وE وI؛ فهي أكثر ما يخلط بينه المتعلّم العربي. في هذا الكتاب نستعمل النطق الأمريكي، لذلك ننطق Z «زي»."
+  - type: exercise
+    id: "4.1"
+    kind: listen
+    audio: "1.3"
+    instr: "Listen and repeat the letters, group by group."
+    instr_ar: "استمع وكرّر الحروف مجموعةً مجموعة."
+  - type: exercise
+    id: "4.2"
+    kind: gap
+    audio: "1.4"
+    instr: "Listen. Write the names you hear."
+    instr_ar: "استمع واكتب الأسماء التي تسمع تهجئتها."
+    items:
+      - {q: "________", a: "PETER"}
+      - {q: "________", a: "HABIB"}
+      - {q: "________", a: "VIVIAN"}
+      - {q: "________", a: "FAISAL"}
+      - {q: "________", a: "JABER"}
+  - type: exercise
+    id: "4.3"
+    kind: gap
+    audio: "1.5"
+    instr: "Listen. Write the phone numbers. We say each number on its own: zero, five, zero …"
+    instr_ar: "استمع واكتب أرقام الهاتف. في أرقام الهاتف نقرأ كل رقم وحده."
+    items:
+      - {q: "________", a: "050 213 4876"}
+      - {q: "________", a: "055 610 2398"}
+      - {q: "________", a: "053 947 1005"}
+  - type: exercise
+    id: "4.4"
+    kind: speak
+    audio: "1.2"
+    instr: "Shadowing. Play the dialogue again. Pause after each line and say it with the same speed and music. Do it twice."
+    instr_ar: "التظليل: شغّل الحوار مرة أخرى، وأوقفه بعد كل سطر، وقُله بالسرعة واللحن نفسيهما. كرّر مرتين."
+  - type: roleplay
+    id: "4.5"
+    instr: "Role-play. Work with a friend, or say both parts yourself."
+    instr_ar: "تمثيل أدوار: تدرّب مع صديق، أو قل الدورين بنفسك."
+    cards:
+      - {who: "Student A — new student", tasks: ["Say hello.", "Say your first name.", "Spell your last name.", "Say where you are from.", "Say goodbye."]}
+      - {who: "Student B — teacher", tasks: ["Say good morning.", "Ask for the name.", "Ask: Can you spell that, please?", "Ask where they are from.", "Say: Nice to meet you."]}
+  - type: record
+    id: "4.6"
+    audio: "1.6"
+    instr: "Record yourself. Introduce yourself in about 30 seconds. Then listen to the model (audio 1.6) and tick what you did."
+    instr_ar: "سجّل صوتك وأنت تعرّف بنفسك في نحو 30 ثانية، ثم استمع إلى النموذج وضع علامة على ما فعلته. هذا الكتاب لا يصحّح نطقك؛ قارن تسجيلك بالنموذج."
+    checklist: ["I said hello.", "I said my first and last name.", "I spelled my last name.", "I said where I am from.", "I said goodbye."]
+    model: "Hello! My name's Faisal Al-Qahtani. That's F-A-I-S-A-L, Faisal. I'm from Riyadh, in Saudi Arabia. I'm a student. Nice to meet you. Goodbye!"
+  - type: form
+    id: "4.7"
+    instr: "Complete the form about you."
+    instr_ar: "املأ النموذج بمعلوماتك."
+    fields: ["First name", "Last name", "Country", "City", "Phone number"]
+  - type: write
+    id: "4.8"
+    instr: "Read Mr Lee's message. Write a reply of 3–4 sentences."
+    instr_ar: "اقرأ رسالة المعلّم واكتب ردًا من 3 إلى 4 جمل."
+    prompt: "Hi everyone! Please say hello. Tell us your name and where you're from. — Daniel Lee"
+    lines: 5
+    checklist: ["Each sentence starts with a capital letter.", "I is always a capital letter.", "Names, cities and countries start with a capital letter.", "Each sentence ends with . or !"]
+    model: "Hi Mr Lee! My name's Faisal Al-Qahtani. I'm from Riyadh, Saudi Arabia. I'm a student. Nice to meet you!"
+
+# ───────────────────────── Session 5
+- n: 5
+  title: Review and check
+  title_ar: المراجعة والتقييم
+  minutes: 20
+  blocks:
+  - type: exercise
+    id: "5.1"
+    kind: rewrite
+    instr: "Correct the mistakes."
+    instr_ar: "صحّح الأخطاء."
+    items:
+      - {q: "she is teacher.", a: "She is a teacher."}
+      - {q: "where you from?", a: "Where are you from?"}
+      - {q: "i am from egypt.", a: "I am from Egypt."}
+      - {q: "He from Japan.", a: "He is from Japan."}
+      - {q: "my name noura.", a: "My name is Noura."}
+  - type: exercise
+    id: "5.2"
+    kind: gap
+    instr: "Complete the conversation."
+    instr_ar: "أكمل المحادثة."
+    items:
+      - {q: "A: Hello! I'm Sami. What's ___ name?", a: "your"}
+      - {q: "B: My ___ Lina.", a: "name's"}
+      - {q: "A: Nice to ___ you.", a: "meet"}
+      - {q: "B: Nice to meet you ___.", a: "too"}
+      - {q: "A: Where are you ___?", a: "from"}
+      - {q: "B: I'm from Jordan. And you? A: I'm ___ Saudi Arabia.", a: "from"}
+  - type: exercise
+    id: "5.3"
+    kind: gap
+    instr: "Starter review. Write the numbers."
+    instr_ar: "مراجعة وحدة البداية: اكتب الأرقام."
+    items:
+      - {q: "seven ___", a: "7"}
+      - {q: "three ___", a: "3"}
+      - {q: "zero ___", a: "0"}
+      - {q: "nine ___", a: "9"}
+      - {q: "twelve ___", a: "12"}
+  - type: can_check
+    heading: "Can you do it?"
+    ar: "قيّم نفسك بصدق. إذا اخترت Not yet فارجع إلى الجلسة المذكورة."
+  - type: cards
+    heading: "Review cards"
+    ar: "اطبع هذه الصفحة وقصّ البطاقات. اقرأ الوجه الإنجليزي وحاول أن تتذكّر المعنى قبل أن تقلب البطاقة. راجعها بعد يوم، ثم بعد ثلاثة أيام، ثم بعد أسبوع."
+    items:
+      - {en: "Nice to meet you.", ar: "تشرّفت بمعرفتك.", ex: "A: I'm Omar. B: Nice to meet you."}
+      - {en: "Where are you from?", ar: "من أين أنت؟", ex: "I'm from Egypt."}
+      - {en: "Can you spell that, please?", ar: "هل يمكنك تهجئة ذلك؟", ex: "A-L, H-A-R-B-I."}
+      - {en: "What's your phone number?", ar: "ما رقم هاتفك؟", ex: "It's 050 213 4876."}
+      - {en: "I'm fine, thanks. And you?", ar: "بخير، شكرًا. وأنت؟", ex: "A: How are you?"}
+      - {en: "See you tomorrow.", ar: "أراك غدًا.", ex: "Bye, Noura! See you tomorrow."}
+      - {en: "last name", ar: "اسم العائلة", ex: "My last name is Al-Harbi."}
+      - {en: "country", ar: "دولة، بلد", ex: "What country are you from?"}
+      - {en: "He is a teacher.", ar: "هو معلّم.", ex: "She is a student."}
+      - {en: "my / your / his / her", ar: "ـي / ـك / ـه / ـها", ex: "Her name is Maria."}
+      - {en: "spell", ar: "يتهجّى", ex: "Spell your name, please."}
+      - {en: "I'm not / She isn't", ar: "لستُ / ليست", ex: "I'm not late."}
+
+# ───────────────────────── Audio
+# One recording per track. scripts/a1/audio.py records them with Kokoro (the site's voices) into
+# public/a1/audio/<slug>/<id>.mp3 and writes content/a1/<slug>.audio.json for the audio page;
+# scripts/a1/build.py prints the same scripts in the answer key. Edit the text here, nowhere else.
+audio:
+  voices: {NARRATOR: af_heart, MR LEE: am_michael, NOURA: af_bella, FAISAL: am_puck}
+  speed: 0.9
+  tracks:
+  - id: "1.1"
+    title: Key words, countries and useful chunks
+    title_ar: الكلمات والدول والعبارات المفيدة
+    script_note: "The key words, the countries and the useful chunks, as printed in Session 1, each said twice."
+    script_note_ar: "الكلمات والدول والعبارات كما في الجلسة الأولى، وكل واحدة تُقال مرتين."
+    read: [vocab, countries, chunks]
+    repeat: 2
+  - id: "1.2"
+    title: "Dialogue: The first class"
+    title_ar: "حوار: الحصة الأولى"
+    script_note: "The dialogue “The first class”, as printed in Session 3."
+    script_note_ar: "حوار «The first class» كما في الجلسة الثالثة."
+    read: [dialogue]
+  - id: "1.3"
+    title: Say the letters
+    title_ar: نطق الحروف
+    script_note: "The letters of the alphabet, group by group, as printed in Session 4. Each group is said twice."
+    script_note_ar: "حروف الأبجدية مجموعةً مجموعة كما في الجلسة الرابعة، وكل مجموعة تُقال مرتين."
+    read: [alphabet]
+    repeat: 2
+  - id: "1.4"
+    title: Spell the names
+    title_ar: تهجئة الأسماء
+    lines:
+      - [NARRATOR, "One. P-E-T-E-R. Peter."]
+      - [NARRATOR, "Two. H-A-B-I-B. Habib."]
+      - [NARRATOR, "Three. V-I-V-I-A-N. Vivian."]
+      - [NARRATOR, "Four. F-A-I-S-A-L. Faisal."]
+      - [NARRATOR, "Five. J-A-B-E-R. Jaber."]
+    pause: 3
+  - id: "1.5"
+    title: Phone numbers
+    title_ar: أرقام الهاتف
+    lines:
+      - [NARRATOR, "One. My number is zero five zero, two one three, four eight seven six."]
+      - [NARRATOR, "Two. It's zero five five, six one zero, two three nine eight."]
+      - [NARRATOR, "Three. Call me on zero five three, nine four seven, one zero zero five."]
+    pause: 4
+  - id: "1.6"
+    title: "Model: Introduce yourself"
+    title_ar: "نموذج: عرّف بنفسك"
+    script_note: "Faisal introduces himself: the model for exercise 4.6."
+    script_note_ar: "فيصل يعرّف بنفسه: النموذج للتمرين 4.6."
+    read: [record]
+    speaker: FAISAL
