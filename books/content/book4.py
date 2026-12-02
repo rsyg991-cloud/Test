@@ -31,6 +31,8 @@ BOOK = {
                    ("Pronunciation", "I stressed the important words.")],
         "part2_marks": ["1½ minutes", "2 minutes", "all four points", "I spoke from notes"],
     },
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["8+ new words", "3 word partners", "the grammar", "however, so, although"],
     "outcomes": [
         ("🗣️", "Explain problems, choices and changes in your life", "تشرح المشكلات والقرارات والتغييرات في حياتك"),
         ("🔁", "Report what people said and asked", "تنقل كلام الناس وأسئلتهم"),
@@ -129,7 +131,7 @@ rows=[("Duration before", "had been + -ing", "She had been studying for hours.")
 practice="""
 I ___ (work) there for five years when I quit. | had been working
 They were wet because they ___ (walk) in the rain. | had been walking
-How long ___ you been waiting? | had
+When she finally arrived, I ___ been waiting for an hour. | had
 By 2020, she ___ (save) enough money. | had saved
 We had been ___ (live) in Abha for years before we moved. | living
 """),
@@ -750,7 +752,7 @@ practice="""
 I ___ my car repaired yesterday. | had
 We're getting the kitchen ___ (paint) next week. | painted
 Where do you get your hair ___ (cut)? | cut
-She ___ her laptop fixed last week. | got
+She ___ her laptop fixed last week. | got / had
 I need to have my eyes ___ (test). | tested
 """),
 say="""
@@ -1000,7 +1002,7 @@ He's been running for hours. He ___ be tired. | must
 I'm not sure where he is. He ___ be at the gym. | might
 They lost 7–0? That ___ be true! | can't
 The stadium is full. Everyone ___ be watching the final. | must
-She isn't playing today. She ___ be injured. | could
+She isn't playing today. She ___ be injured. | could / might / may
 """),
 say="""
 Saudi Arabia will host the World Cup in 2034. | -

@@ -14,6 +14,8 @@ BOOK = {
     "cover_pics": ["👋", "⏰", "📅", "🏠", "🍽️", "🛍️", "🗺️", "✈️", "💼", "🩺", "⚽", "🎉"],
     "promise": "Twelve units of everyday English: about 480 new words, the grammar you need to speak, and a conversation in every unit.",
     "promise_ar": "اثنتا عشرة وحدة من الإنجليزية اليومية: نحو 480 كلمة جديدة، والقواعد التي تحتاجها لتتكلم، ومحادثة في كل وحدة.",
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["3+ new words", "a word partner", "the grammar", "no long stops"],
     "outcomes": [
         ("🗣️", "Talk about your day, home and work", "تتكلم عن يومك وبيتك وشغلك"),
         ("🧭", "Ask for directions, prices and help", "تسأل عن الطريق والسعر وتطلب مساعدة"),
@@ -176,7 +178,7 @@ practice="""
 I ___ up at six every day. | get
 We ___ work on Fridays. | don't
 ___ you have breakfast at home? | Do
-I ___ drink coffee at night. It's bad for sleep. | never
+I ___ drink coffee at night. It's bad for sleep. | never / don't
 What time ___ you go to bed? | do
 """),
 say="""
@@ -976,7 +978,7 @@ rows=[("Ability", "can + verb", "I can play chess."), ("No ability", "can't + ve
 practice="""
 I ___ swim, but I'm not very good. | can
 My son ___ ride a bike. He's only two. | can't
-I love ___ (watch) football. | watching
+I love ___ (watch) football. | watching / to watch
 ___ you play the guitar? | Can
 She enjoys ___ (paint). | painting
 """),

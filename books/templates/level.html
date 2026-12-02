@@ -208,7 +208,7 @@
     <div class="en">{{ u.challenge[0] }}</div>
     {% if AR %}<div class="ar" lang="ar" style="font-size:10.5pt">{{ u.challenge[1] }}</div>{% endif %}
     <div class="timer"><span><span class="cb"></span>I spoke for 30 s</span><span><span class="cb"></span>45 s</span><span><span class="cb"></span>60 s</span><span><span class="cb"></span>I recorded myself</span></div>
-    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Then I checked:</b><span><span class="cb"></span>5+ new words</span><span><span class="cb"></span>2 word partners</span><span><span class="cb"></span>the grammar</span><span><span class="cb"></span>no long stops</span></div>
+    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Then I checked:</b>{% for c in book.challenge_checks %}<span><span class="cb"></span>{{ c }}</span>{% endfor %}</div>
   </div>
 </div>
 

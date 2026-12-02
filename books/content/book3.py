@@ -33,6 +33,8 @@ BOOK = {
                    ("Pronunciation", "I spoke clearly and not too fast.")],
         "part2_marks": ["1 minute", "1½ minutes", "2 minutes", "all four points"],
     },
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["6+ new words", "2 word partners", "the grammar", "and, but, because"],
     "outcomes": [
         ("🗣️", "Talk about your experiences and tell a story", "تتكلم عن تجاربك وتحكي قصة"),
         ("💬", "Give your opinion with reasons and examples", "تعطي رأيك بأسباب وأمثلة"),

@@ -30,6 +30,8 @@ BOOK = {
                    ("Pronunciation", "My intonation showed what was important.")],
         "part2_marks": ["2 full minutes", "all four points", "a clear ending", "no long pauses"],
     },
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["8+ new words", "3 word partners", "complex sentences", "a clear ending"],
     "outcomes": [
         ("🗣️", "Discuss work, media, cities and society", "تناقش العمل والإعلام والمدن والمجتمع"),
         ("🔍", "Speculate about the past and the future", "تتوقّع ما حدث وتتخيّل ما سيحدث"),
@@ -163,6 +165,9 @@ By 2030, the company will ___ (open) fifty branches. | have opened
 By the time you get here, we ___ (finish) dinner. | will have finished
 At ten tomorrow, I ___ (give) my presentation. | will be giving
 Will you ___ (finish) the report by Thursday? | have finished
+I'll ___ (work) from home all day tomorrow, so call me any time. | be working
+By June, they ___ (build) the new office. | will have built
+Don't call at nine. I ___ (drive) to work then. | will be driving
 """),
 say="""
 This time next year, I'll be working for a tech start-up. | -
@@ -315,6 +320,9 @@ It is ___ that the castle is haunted. | said
 The singer is reported ___ be ill. | to
 Doctors urged people ___ stay at home. | to
 She admitted ___ (make) a mistake. | making
+Police ___ (warn) drivers to avoid the area. | warned
+The minister is thought ___ have resigned. | to
+He insisted ___ (pay) for dinner. | on paying
 """),
 say="""
 Always check whether a source is credible before you share it. | -
@@ -461,6 +469,9 @@ The old market has ___ a tourist attraction. (become) | become
 Housing is ___ expensive. (one word: more and more) | increasingly
 More and ___ people are moving to the suburbs. | more
 Rents have risen ___ since 2020. (a lot, fast) | sharply / dramatically
+Traffic is ___ worse every year. (get) | getting
+The population has ___ (double) since 2000. | doubled
+The streets are becoming more ___ more crowded. | and
 """),
 say="""
 The city is getting bigger and busier every year. | -
@@ -609,6 +620,9 @@ I remember ___ (visit) Abha as a child. | visiting
 He stopped ___ (smoke) last year. | smoking
 We stopped ___ (buy) petrol on the way. | to buy
 If you can't sleep, try ___ (read) a book. | reading
+I regret ___ (tell) you that the course is full. (formal news) | to tell
+I regret ___ (not study) harder at school. | not studying
+I tried ___ (lift) the box, but it was too heavy. | to lift
 """),
 say="""
 Spaced repetition helps you move words into long-term memory. | -
@@ -758,6 +772,9 @@ Add ___ little honey to make it sweeter. | a
 There's ___ evidence that the diet works. | little
 ___ of the dishes were spicy. I loved them all. | None
 ___ restaurant was open, so we cooked at home. | Neither
+There are ___ few dates left. Would you like some? | a
+Most ___ the students eat lunch at school. | of
+We have very ___ time, so let's order quickly. | little
 """),
 say="""
 Few people eat enough fibre, and most of us eat too much sugar. | -
@@ -896,6 +913,9 @@ I'm not sure why she's late. She ___ have missed the bus. | might
 He ___ have seen the castle. It was closed all week. | can't
 You walked for six hours? You must ___ been exhausted. | have
 They didn't reply. They might not ___ got our message. | have
+The guide ___ have known the answer. She's an expert. (I'm sure) | must
+We ___ have taken the wrong road. Let's check the map. (possibly) | might / may / could
+You ___ have finished the tour already! It takes three hours. (impossible) | can't / couldn't
 """),
 say="""
 AlUla is a World Heritage Site, and the scenery is breathtaking. | -
@@ -1043,6 +1063,9 @@ If I hadn't seen the ad, I ___ own this phone now. | wouldn't
 If she ___ so impulsive, she wouldn't have bought it. | weren't
 If they had read the small print, they ___ be in debt now. | wouldn't
 If I were taller, I would ___ (join) the basketball team last year. | have joined
+If I ___ (not buy) that car, I'd have more money now. | hadn't bought
+If he were more careful, he ___ (not lose) his wallet yesterday. | wouldn't have lost
+If we had booked earlier, we ___ be on the beach now. | would
 """),
 say="""
 Ads play on our fear of missing out. | -
@@ -1178,6 +1201,9 @@ It was ___ a long day that I went to bed at nine. | such
 I drank so ___ coffee that I couldn't sleep. | much
 There were so ___ mosquitoes that I didn't sleep a wink. | many
 She slept ___ soundly that she didn't hear the alarm. | so
+The film was ___ boring that I nodded off. | so
+It was ___ comfortable bed that I slept for ten hours. | such a
+I had so ___ sleep that I could hardly think. (a small amount) | little
 """),
 say="""
 Sleep deprivation affects your mood, memory and immune system. | -
@@ -1328,6 +1354,9 @@ You ___ have brought a gift. It was very kind, but not necessary. | needn't
 The museum was free, so we didn't ___ to pay. | need
 They ___ have told us about the new rule. We didn't know. | should
 We were ___ to arrive at eight, but we were late. | supposed
+We ___ to show our ID at the entrance. It was the rule. | had
+Students weren't ___ to use phones in class. | allowed
+You ___ have paid. The tickets were free. (unnecessary) | needn't
 """),
 say="""
 Everyone should have equal opportunities, whatever their background. | -
@@ -1479,6 +1508,9 @@ This is the lab in ___ the robot was built. | which
 We made five prototypes, most ___ which failed. | of
 The engineer to ___ I spoke was very helpful. | whom
 People ___ (use) the app say it's intuitive. | using
+The app, ___ was launched last year, has a million users. | which
+The designers, most of ___ are young, work remotely. | whom
+This is the reason ___ we changed the design. | why
 """),
 say="""
 They found a gap in the market and built a prototype in a week. | -
@@ -1628,6 +1660,9 @@ It ___ education that changes lives. | is
 It was the drought ___ caused the famine. | that
 The reason ___ people move is to find work. | why
 ___ we can do is raise awareness. | All
+What the world needs ___ cooperation. | is
+It was in 2015 ___ the goals were agreed. | that
+It is the poorest countries ___ suffer most. | that / which
 """),
 say="""
 What we need is a long-term solution, not a quick fix. | -
@@ -1770,11 +1805,14 @@ en="Organise long answers with linking words. Adding: furthermore, moreover, in 
 rows=[("Adding", "Furthermore, / Moreover, / In addition,", "Moreover, it's free."), ("Result", "Consequently, / As a result, / Therefore,", "As a result, he felt calmer."),
       ("Contrast", "In contrast, / However, / On the contrary,", "In contrast, extroverts love crowds."), ("Example", "For instance, / such as + noun", "Hobbies such as painting help.")],
 practice="""
-Exercise improves mood. ___, it helps you sleep. (adding) | Furthermore
-He didn't revise. ___, he failed the exam. (result) | Consequently
+Exercise improves mood. ___, it helps you sleep. (adding) | Furthermore / Moreover
+He didn't revise. ___, he failed the exam. (result) | Consequently / Therefore
 Introverts need quiet. In ___, extroverts need people. | contrast
 Activities ___ as yoga reduce stress. | such
 It isn't boring. On the ___, it's fascinating. | contrary
+___, I'd like to thank my teacher. (a last point) | Lastly / Finally
+As ___ as I'm concerned, it's a good idea. | far
+She was nervous. ___, she gave a great talk. (contrast) | However / Nevertheless / Still
 """),
 say="""
 As far as I'm concerned, mental health is as important as physical health. | -

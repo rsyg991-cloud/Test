@@ -118,9 +118,30 @@ def prepare(book, units, seen_before):
         u["word_pages"] = [u["words"][:18]] + split_word_pages(u["words"][18:])
         u["pages"] = len(u["word_pages"]) + 3 + (1 if u.get("speaking") else 0)
 
-        fillable = [w for w in u["words"] if find(w["en"], w["ex"])]
-        gap = rng.sample(fillable, min(8, len(fillable)))
-        u["gap"] = [dict(s=blank_html(w["ex"], find(w["en"], w["ex"])), a=find(w["en"], w["ex"]).group(0)) for w in gap]
+        # "Complete each sentence with a word from the box": sentences the learner hasn't just read
+        # as the word's own example (the unit's say-it sentences, conversation and grammar examples),
+        # so the exercise tests using the word, not remembering the example. Units with fewer such
+        # sentences fill up from the examples.
+        examples = {w["ex"] for w in u["words"]}
+        others = [x[0] for x in u["say"]] + [x[1] for x in u["dialog"]] + [r[2] for r in u["grammar"]["rows"]]
+        others = [x for x in dict.fromkeys(others) if x not in examples]
+        words = list(u["words"])
+        rng.shuffle(words)
+        picked, used_sents = [], set()
+        for w in words:
+            for sent in others:
+                if sent not in used_sents and find(w["en"], sent):
+                    picked.append((w, sent))
+                    used_sents.add(sent)
+                    break
+            if len(picked) == 8:
+                break
+        chosen = {id(w) for w, _ in picked}
+        fillable = [w for w in u["words"] if id(w) not in chosen and find(w["en"], w["ex"])]
+        picked += [(w, w["ex"]) for w in rng.sample(fillable, min(8 - len(picked), len(fillable)))]
+        rng.shuffle(picked)
+        gap = [w for w, _ in picked]
+        u["gap"] = [dict(s=blank_html(sent, find(w["en"], sent)), a=find(w["en"], sent).group(0)) for w, sent in picked]
         u["gap_box"] = sorted({g["a"] for g in u["gap"]}, key=str.lower)
         rest = [w for w in u["words"] if w not in gap]
         u["tr"] = [dict(ar=w["ar"], h=hint(w["en"]), a=w["en"]) for w in rng.sample(rest, min(8, len(rest)))]

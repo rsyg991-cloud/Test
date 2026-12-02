@@ -134,7 +134,8 @@ export function GrammarPractice({ title, items }: { title: string; items: { q: s
   const { t } = useT();
   const [answers, setAnswers] = useState<string[]>(() => items.map(() => ""));
   const [checked, setChecked] = useState(false);
-  const right = items.map((it, i) => norm(answers[i]) === norm(it.a));
+  // Some gaps take more than one right answer: the book writes them "got / had".
+  const right = items.map((it, i) => it.a.split("/").some((ok) => norm(answers[i]) === norm(ok)));
   return (
     <div className="card p-5">
       <div className="eyebrow">{t("practice.grammar")}</div>

@@ -30,6 +30,8 @@ BOOK = {
                    ("Pronunciation", "I was easy to understand throughout, with a natural rhythm.")],
         "part2_marks": ["2 full minutes", "an opening and a reflection", "all four points", "a natural rhythm"],
     },
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["precise words", "natural word partners", "a range of structures", "a clear argument"],
     "outcomes": [
         ("⚖️", "Argue, concede and persuade", "تحاجّ وتتنازل وتُقنع"),
         ("📖", "Discuss complex topics at length", "تناقش المواضيع المركّبة باستفاضة"),
@@ -145,6 +147,9 @@ We needn't ___ worried; the data was safe. | have
 Better testing could have ___ (prevent) the crash. | prevented
 It ___ have been an accident; it was planned. (impossible) | can't
 They ___ to have consulted the public first. | ought
+You ___ have warned me! I'd have been more careful. | should / could
+She ___ have seen the email; it went to spam. (impossible) | can't / couldn't
+They ___ have known about the problem, but we aren't sure. | may / might / could
 """),
 say="""
 Algorithmic bias can affect who gets a job, a loan or medical care. | -
@@ -282,6 +287,9 @@ The question is not ___ we change, but how. | whether
 ___ it time we listened to young people? | Isn't
 ___ a world where every child can read. | Imagine
 It's not only cheaper ___ also faster. | but
+Not only ___ it save money, but it also saves time. | does
+Ask yourself: ___ we really wait another year? | Can
+___ if every school had a library? (imagine) | What
 """),
 say="""
 Can we really afford to wait another ten years? | -
@@ -411,11 +419,14 @@ en="Choose an expression that shows exactly how sure you are. Certain: be bound 
 rows=[("Certain", "be bound to + verb", "It's bound to get worse."), ("Expected", "be set to + verb", "Demand is set to peak in 2030."),
       ("Probable", "in all likelihood / may well", "Robots may well replace drivers."), ("Improbable", "there's little chance that…", "There's little chance that it'll stop.")],
 practice="""
-Prices are ___ to rise; there's no doubt. | bound
+Prices are ___ to rise; there's no doubt. | bound / sure / certain
 The population is ___ to double by 2050. | set
 In all ___, the city will keep growing. | likelihood
 Robots may ___ replace taxi drivers. | well
 There's ___ chance that oil will last forever; it's very unlikely. | little
+The new airport is ___ to open in 2030. (planned) | due / set
+It ___ well rain tomorrow. (quite possible) | may / might / could
+The odds ___ that prices will fall. | are
 """),
 say="""
 In all likelihood, water will be the biggest challenge of this century. | -
@@ -548,10 +559,13 @@ rows=[("Long earlier action", "had been + -ing", "They had been walking for hour
       ("Earlier than a moment", "By the time + past, had + p.p.", "By the time I woke, she had left."), ("Suspense", "Little did + subject + know…", "Little did we know what was coming.")],
 practice="""
 She had ___ waiting for hours when he finally arrived. | been
-I was ___ to leave when the phone rang. | about
+I was ___ to leave when the phone rang. | about / going
 ___ the time we arrived, the film had started. | By
 He was on the ___ of giving up. | point
 Little ___ she know that he was watching. | did
+She ___ (live) in Paris for years before she moved home. | had lived / had been living
+By the time help arrived, the fire ___ (destroy) the house. | had destroyed
+All of a ___, the lights went out. | sudden
 """),
 say="""
 Stories are a way of making sense of the human condition. | -
@@ -689,6 +703,9 @@ The defendant ___ to appear in court on Monday. (an official arrangement) | is
 Every citizen is ___ to a fair trial. (it's their right) | entitled
 Visitors are prohibited ___ taking photos in court. | from
 The tenant ___ pay the rent on the first of each month. (contract language) | shall
+Drivers are ___ to carry a licence. (a duty) | required / obliged
+The suspect ___ to remain in the country until the trial. (an official instruction) | is
+Smoking is ___ in all public buildings. (banned) | prohibited / banned / forbidden
 """),
 say="""
 Everyone is entitled to a fair trial and the presumption of innocence. | -
@@ -822,6 +839,9 @@ ___ young usually learn a new language fastest. | The
 Many countries help ___ poor with housing. | the
 In formal writing: ___ migrant worker often lives far from family. | The
 ___ Japanese have a word for this feeling of longing. | The
+Society should care for ___ sick. | the
+___ Dutch are famous for cycling. | The
+The young and ___ old can learn from each other. | the
 """),
 say="""
 Migrants bring new skills, foods and ideas to a city. | -
@@ -956,6 +976,9 @@ It's ___ far the best decision I've made. | by
 Rest is every ___ as important as work. | bit
 The more you give, the ___ you receive. | more
 Richer people are only ___ happier. (a small difference) | marginally
+The older I get, ___ calmer I feel. | the
+She's ___ happier than before. (a lot) | much / far / considerably
+It's not ___ as hard as you think. | nearly
 """),
 say="""
 Beyond a certain point, money brings diminishing returns. | -
@@ -1086,6 +1109,9 @@ Good teachers let students ___ questions. (ask) | ask
 Scholarships enable poor students ___ attend university. | to
 We were made ___ wear a uniform at school. | to
 The new rules force schools ___ publish their results. | to
+My parents didn't let me ___ (go) out on school nights. | go
+The scheme allows students ___ study part-time. | to
+We were not allowed ___ use calculators. | to
 """),
 say="""
 Exams often make students memorise rather than think. | -
@@ -1219,7 +1245,10 @@ The film is ___ moving; I cried at the end. | deeply
 I was ___ disappointed by the ending. | bitterly
 It's ___ unlikely to sell for that price. | highly
 He's ___ regarded as the greatest painter of his time. | widely
-The idea is ___ ridiculous. (extreme) | utterly
+The idea is ___ ridiculous. (extreme) | utterly / completely / absolutely / totally
+I strongly ___ with the critics. | disagree / agree
+She will be sorely ___. | missed
+I'm fully ___ of the risks. | aware
 """),
 say="""
 The painting sold for an eye-watering sum at auction. | -
@@ -1351,9 +1380,12 @@ rows=[("Cause → effect", "give rise to / result in + noun", "Drought can resul
 practice="""
 Most of the damage stems ___ burning fossil fuels. | from
 Drought can result ___ famine. | in
-___ to the sandstorm, the flight was cancelled. | Owing
+___ to the sandstorm, the flight was cancelled. | Owing / Due
 Warming will give ___ to new diseases. | rise
 Heat will ___ water shortages. (make worse) | exacerbate
+The floods resulted ___ hundreds of homes being lost. | in
+The protest was triggered ___ a rise in fuel prices. | by
+On ___ of the heat, work stopped at noon. | account
 """),
 say="""
 Most climate problems stem from burning fossil fuels. | -
@@ -1490,6 +1522,9 @@ It remains unclear ___ the photo is genuine. | whether
 ___ the article claims is simply false. | What
 Always check ___ wrote the story. (which person) | who
 I wonder whether the quote ___ real. (be) | is
+Nobody knows ___ the rumour started. (which place) | where
+___ or not it is true, it went viral. | Whether
+The ___ that he resigned surprised everyone. | fact
 """),
 say="""
 The fact that a story goes viral doesn't make it true. | -
@@ -1623,8 +1658,11 @@ practice="""
 Prices rose sharply. → There was a ___ rise in prices. | sharp
 Many people believe that… → It is widely ___ that… | believed
 Sales fell slightly. → There was a ___ fall in sales. | slight
-The number of tourists doubled. → The number of tourists ___ by 100%. | increased
+The number of tourists doubled. → The number of tourists ___ by 100%. | increased / rose / grew
 Oil makes up half of exports. → Oil ___ for half of exports. | accounts
+The price fell dramatically. → There was a ___ fall in the price. | dramatic
+Most people prefer trains. → The ___ majority prefer trains. | vast
+It is believed that… → People ___ that… | believe
 """),
 say="""
 The line graph shows that sales rose sharply and then levelled out. | -

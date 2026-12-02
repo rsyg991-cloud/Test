@@ -31,6 +31,8 @@ BOOK = {
                    ("Pronunciation", "I used stress and intonation to make my meaning clear.")],
         "part2_marks": ["2 full minutes", "all four points", "a clear conclusion", "I corrected myself smoothly"],
     },
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["10+ words from the unit", "an idiom", "the grammar, accurately", "signposting"],
     "outcomes": [
         ("🧠", "Discuss abstract and academic topics with precision", "تناقش المواضيع المجرّدة والأكاديمية بدقة"),
         ("✍️", "Use academic vocabulary when you speak and discuss", "تستخدم المفردات الأكاديمية في الكلام والنقاش"),
@@ -143,11 +145,14 @@ en="In academic English, avoid claims that are too strong. Use verbs: appear / s
 rows=[("Verbs", "appear to · seem to · tend to", "Students tend to sleep less before exams."), ("Modals", "may · might · could", "This may explain the results."),
       ("Phrases", "It could be argued that… · There is evidence that…", "It could be argued that the sample was too small."), ("Adverbs", "arguably · largely · to some extent", "The policy was largely successful.")],
 practice="""
-The drug ___ to reduce pain, but more research is needed. | appears
+The drug ___ to reduce pain, but more research is needed. | appears / seems
 People ___ to believe what they already think. | tend
 It ___ be argued that the study is biased. | could
 There is some ___ that exercise improves memory. | evidence
 To some ___, the results support the theory. | extent
+These results ___ to suggest a link, but the sample was small. | seem / appear
+It ___ appear that the drug has side effects. | would / may / might
+The findings are, ___ some extent, encouraging. | to
 """),
 say="""
 Correlation is not causation, so we must be careful how we interpret the data. | -
@@ -289,6 +294,9 @@ Rarely ___ people read the terms and conditions. | do
 Not only ___ he save money, but he also invested it. | did
 No sooner had I been paid ___ I spent it. | than
 Under no circumstances ___ you share your password. | should
+Seldom ___ we see prices fall so fast. | do / have
+Only later ___ I realise the risk. | did
+Little ___ we know that the market would crash. | did
 """),
 say="""
 Not only does compound interest grow your savings, but it also rewards patience. | -
@@ -426,6 +434,9 @@ ___ (speak) by millions, English is a lingua franca. | Spoken
 ___ (not / know) the word, I used my hands. | Not knowing
 ___ (see) my confusion, the teacher explained again. | Seeing
 ___ (write) in classical Arabic, the poem is hard to read. | Written
+___ (finish) the course, he applied for a job. | Having finished
+___ (feel) nervous, I spoke slowly. | Feeling
+The poem, ___ (translate) into ten languages, is famous. | translated
 """),
 say="""
 Having grown up in two countries, I have a strong sense of belonging to both. | -
@@ -559,6 +570,9 @@ There are said to ___ thousands of cases. | be
 The ___ (introduce) of the tax reduced sugar use. | introduction
 There has been a big ___ (reduce) in smoking. | reduction
 Obesity is ___ to cost billions every year. | estimated
+The hospital is believed ___ have run out of beds. | to
+It ___ estimated that one in five adults smokes. | is
+The ___ (fail) to act cost lives. | failure
 """),
 say="""
 Prevention is better than cure, so screening and early detection are vital. | -
@@ -698,6 +712,9 @@ The garden faces south. It's a ___ garden. | south-facing
 The project costs millions. It's a ___-riyal project. | multi-million
 The tower has twenty floors. It's a twenty-___ tower. | storey
 It's a house ___ a central courtyard. | with
+The dome is 30 metres high. It's a 30-___-high dome. | metre
+Palm trees line the street. It's a ___-lined street. | palm
+It's a tower ___ in the 1970s, with a concrete façade. (made) | built
 """),
 say="""
 Najdi architecture uses mud brick and is naturally climate-responsive. | -
@@ -837,6 +854,9 @@ ___ you need any help, please call me. | Should
 ___ I to lose my job, I'd start a business. | Were
 You can borrow it, ___ that you return it tomorrow. | provided
 Take a map ___ case the phone dies. | in
+___ you require assistance, press the red button. | Should
+___ it not for the seat belt, he would have died. | Were
+Supposing you ___ (win) the lottery, what would you do? | won
 """),
 say="""
 Statistically, flying is far safer than driving, but the perceived risk is higher. | -
@@ -978,6 +998,9 @@ In the ___ of the flood, the village was rebuilt. | wake
 ___ the 20th century, the city grew rapidly. (all through) | Throughout
 By the ___ of the decade, most families had a car. | end
 Up ___ 1950, the town had no electricity. | until
+___ the course of the century, the population grew tenfold. | Over
+___ the war, the town was rebuilt in stone. (after) | Following / After
+The fortress was used ___ the Ottoman period. (all through) | throughout
 """),
 say="""
 Prior to the discovery of oil, pearl diving was the main industry on the coast. | -
@@ -1112,6 +1135,9 @@ I was ___ to study medicine, but I changed my mind. | going
 We were ___ to start the meeting when the power went off. | about
 The new factory was ___ to open in 2020, but it was delayed. | due
 They thought robots ___ replace all factory workers. | would
+She said she ___ call me the next day, but she forgot. | would
+The plan ___ to cut costs, but it failed. (was supposed) | was
+Nobody imagined that robots ___ one day write poetry. | would
 """),
 say="""
 Twenty years ago, few people imagined that AI would write essays. | -
@@ -1248,6 +1274,9 @@ It is essential that every country ___ (act) now. | act
 They insist that the company ___ (stop) logging. | stop
 It is vital that the reef not ___ damaged. | be
 The report proposes that hunting ___ banned. | be
+It is crucial that he ___ (be) told the truth. | be
+They demanded that the factory ___ (close). | close
+We suggest that every school ___ (plant) trees. | plant
 """),
 say="""
 The Arabian oryx was brought back from the brink by captive breeding. | -
@@ -1385,6 +1414,9 @@ I ___ believe that everyone can be creative. | do
 ___ I love about her paintings is the colour. | What
 She ___ seem talented, doesn't she? | does
 What surprised me ___ the size of the sculpture. | was
+It ___ look difficult, but it's actually easy. | does / may
+What she did ___ paint the whole wall blue. | was
+Beautiful it ___ be, but it's not practical. | may / might
 """),
 say="""
 I do believe that everyone is creative in some way. | -
@@ -1523,6 +1555,9 @@ Will taxes go up? I hope ___. | not
 She promised to resign, and she did ___. | so
 The old law was unfair; the new ___ is better. | one
 Is the meeting public? If ___, I'll attend. | so
+Are you coming to the vote? I'm afraid ___. | not
+I asked him to sign the petition, and he did ___. | so
+We need new leaders, not old ___. | ones
 """),
 say="""
 A free press and an independent judiciary hold leaders to account. | -
@@ -1657,9 +1692,12 @@ rows=[("Admit", "Admittedly, / Granted, + clause", "Granted, the data is limited
 practice="""
 ___, the policy is expensive. However, it saves lives. | Admittedly
 While it is ___ that exams cause stress, they motivate students. | true
-___ the cost, the project went ahead. | Notwithstanding
+___ the cost, the project went ahead. | Notwithstanding / Despite
 That ___, there are some benefits. | said
 On ___, I support the proposal. | balance
+Granted, it is costly. That ___, it is worth it. | said
+___ it is true that tests are stressful, they are useful. | While / Although
+The plan has flaws. On ___, however, it is the best option. | balance
 """),
 say="""
 Admittedly, online learning is flexible. However, it lacks human contact. | -

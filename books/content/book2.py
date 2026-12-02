@@ -21,6 +21,8 @@ BOOK = {
     "cover_pics": ["👨‍👩‍👧", "💼", "🌦️", "🏖️", "💌", "🍲", "🎓", "🌙", "🏃", "💊", "🔧", "🏘️"],
     "promise": "Twelve units of everyday English: about 780 new words, the grammar to talk about past, present and future, and a conversation in every unit.",
     "promise_ar": "اثنتا عشرة وحدة من الإنجليزية اليومية: نحو 780 كلمة جديدة، والقواعد التي تحتاجها لتتكلم عن الماضي والحاضر والمستقبل، ومحادثة في كل وحدة.",
+    # The 60-second challenge's self-check grows with the level (templates/level.html).
+    "challenge_checks": ["5+ new words", "2 word partners", "the grammar", "no long stops"],
     "outcomes": [
         ("🗣️", "Describe people, places and what's happening now", "توصف الناس والأماكن والشي اللي يصير الحين"),
         ("📞", "Make plans, accept invitations and sort out problems", "ترتّب مواعيدك وتقبل الدعوات وتحل المشاكل"),
