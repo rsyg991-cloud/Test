@@ -758,7 +758,7 @@ words="""
 🎯 | gut instinct | الحدس | I trusted my gut instinct.
 🤷 | indecisive | متردّد | I'm very indecisive.
 ✅ | resolute | حازم | A leader must be resolute.
-🔀 | sacrifice | تضحية | Every choice involves a sacrifice.
+🔀 | give and take | الأخذ والعطاء | Every decision involves some give and take.
 📋 | upside | الجانب الإيجابي | What's the upside?
 🧮 | downside | الجانب السلبي | The downside is the cost.
 🧭 | course of action | مسار العمل | What's the best course of action?
@@ -855,4 +855,827 @@ speaking=dict(
                points=["what the risk was", "why you decided to take it", "what happened", "and explain how you felt about the outcome"]),
     part3=["Why are young people more willing to take risks?", "Should governments ban dangerous activities?",
            "Is it better to be cautious or adventurous in life?"])),
+# ─────────────────────────────────────────────── 7
+dict(id="history", icon="📜", title="History and memory", ar="التاريخ والذاكرة",
+goals=[("I can discuss history, heritage and how societies remember the past.", "-"),
+       ("I can describe past habits with would and used to.", "-"),
+       ("I can evaluate historical sources and interpretations.", "-")],
+words="""
+📜 | historian | مؤرّخ | A historian studies the past.
+📚 | historical | تاريخي | It's a historical novel.
+🏛️ | historic | تاريخي (مهم) | It was a historic day.
+🗓️ | era | حقبة | It was the end of an era.
+⏳ | epoch | عصر | A new epoch began.
+🕰️ | century | قرن | The fort dates from the 18th century.
+🏺 | antiquity | العصور القديمة | These coins are from antiquity.
+🏛️ | civilisation | حضارة | The Nabataeans built a great civilisation.
+👑 | dynasty | سلالة حاكمة | The dynasty ruled for centuries.
+🏰 | empire | إمبراطورية | The empire stretched across Asia.
+👑 | reign | فترة حكم | During his reign, the city grew.
+⚔️ | conquest | فتح، غزو | The conquest changed the region.
+🛡️ | invasion | غزو | The invasion failed.
+🕊️ | independence | الاستقلال | The country gained independence in 1960.
+🇸🇦 | unification | التوحيد | The unification of the Kingdom was completed in 1932.
+🏳️ | founding | التأسيس | Founding Day celebrates 1727.
+🐪 | trade route | طريق تجاري | The incense trade route crossed Arabia.
+🏺 | frankincense | اللبان | Frankincense was more valuable than gold.
+⛵ | maritime | بحري | The Gulf had a rich maritime culture.
+🦪 | pearl diving | الغوص على اللؤلؤ | Pearl diving was the main job in the Gulf.
+🐫 | nomadic | بدوي، رحّال | Many tribes were nomadic.
+🏕️ | Bedouin | بدوي | Bedouin life was hard but free.
+🌴 | settlement | مستوطنة، استقرار | The oasis became a settlement.
+📜 | manuscript | مخطوطة | The library has old manuscripts. The manuscript is 600 years old.
+🪨 | inscription | نقش | The inscription is in Nabataean script.
+🗿 | rock art | الفن الصخري | There's ancient rock art in Hail.
+🏺 | archaeology | علم الآثار | Archaeology tells us about daily life.
+⛏️ | excavate | ينقّب | They excavated the site for years. They plan to excavate again.
+🏺 | relic | أثر، بقايا | This relic is 3,000 years old.
+🧾 | primary source | مصدر أوّلي | A diary is a primary source.
+📚 | secondary source | مصدر ثانوي | A textbook is a secondary source.
+🧾 | archive | أرشيف | The national archive keeps old documents.
+📜 | record keeping | حفظ السجلات | Record keeping was very careful.
+🗣️ | oral history | التاريخ الشفهي | We recorded my grandfather's oral history.
+🧓 | eyewitness | شاهد عيان | An eyewitness account is valuable.
+📖 | chronicle | يؤرّخ، سجل تاريخي | The book will chronicle the war.
+🗓️ | chronological | زمني، متسلسل | Put the events in chronological order.
+⏳ | time period | فترة زمنية | Which time period do you like?
+🔙 | retrospective | استعادي | It's a retrospective exhibition.
+🧠 | collective memory | الذاكرة الجماعية | The war is part of our collective memory.
+🕯️ | commemorate | يحيي ذكرى | We commemorate the founding every year.
+🗿 | memorial | نصب تذكاري | There's a memorial in the square.
+🏛️ | monument | أثر، نصب | The monument is 2,000 years old.
+🎖️ | centenary | الذكرى المئوية | It's the centenary of the school.
+🏳️ | legacy | إرث | His legacy lives on.
+🧬 | ancestry | النسب | Many people research their ancestry.
+🌳 | family tree | شجرة العائلة | My uncle made a family tree.
+🧓 | ancestor | سلف | Our ancestors were farmers. Each ancestor had a story.
+👶 | descendant | سليل | He's a descendant of the founder.
+👨‍👩‍👧 | intergenerational | بين الأجيال | It's an intergenerational project.
+🔁 | hand down | يورّث | Grandparents hand down stories.
+🧭 | turning point in history | نقطة تحوّل في التاريخ | 1938 was a turning point in history.
+🛢️ | discovery of oil | اكتشاف النفط | The discovery of oil changed everything.
+🏗️ | modernisation | التحديث | Modernisation happened very fast.
+🌍 | colonialism | الاستعمار | Colonialism shaped many borders.
+⚖️ | revisionism | التحريفية التاريخية | Historical revisionism is dangerous.
+🧠 | hindsight | الحكمة بعد فوات الأوان | Hindsight makes history look simple.
+🔍 | perspective | منظور | Every historian has a perspective.
+📜 | narrative | رواية، سردية | The official narrative ignored women.
+🧑‍🤝‍🧑 | marginalised | مهمّش | History often ignores marginalised people.
+🕵️ | myth-making | صناعة الأساطير | National myth-making is common.
+🏛️ | nostalgia | الحنين إلى الماضي | There's a lot of nostalgia for the old days.
+😌 | nostalgic | حنين، يحنّ للماضي | My grandmother feels nostalgic about the village.
+🗓️ | bygone | ماضٍ، غابر | It's a bygone era.
+🕰️ | in those days | في تلك الأيام | In those days, there were no cars.
+📻 | back then | آنذاك | Back then, life was slower.
+👴 | in my grandfather's time | في زمن جدي | In my grandfather's time, people walked.
+🔁 | in days gone by | في الأيام الخالية | In days gone by, people walked everywhere.
+⏳ | way back | منذ زمن بعيد | Way back in 1900, the town was tiny.
+🔁 | as a rule | كقاعدة عامة | As a rule, people slept early.
+🧓 | belong to the past | ينتمي إلى الماضي | Some traditions belong to the past.
+🏛️ | rewrite history | يعيد كتابة التاريخ | Winners rewrite history.
+📚 | learn from history | يتعلّم من التاريخ | We must learn from history.
+🔁 | history repeats itself | التاريخ يعيد نفسه | They say history repeats itself.
+🗺️ | territory | إقليم | The territory was disputed.
+👑 | monarch | عاهل | The monarch built a new palace.
+🏰 | fortress | حصن | The fortress protected the town.
+🧱 | city wall | سور المدينة | The old city wall still stands.
+⚱️ | antique | قطعة عتيقة | This vase is a valuable antique.
+🖼️ | exhibit | معروض | The best exhibit is a golden mask.
+🎟️ | curator | أمين متحف | The curator chose the objects.
+🏛️ | heritage authority | هيئة التراث | The heritage authority protects old sites.
+🔍 | genuine | حقيقي، أصلي | Is the letter genuine?
+🧾 | forgery | تزوير | The painting was a forgery.
+""",
+partners="""
+learn from history | يتعلّم من التاريخ
+pass down from generation to generation | يتوارثه جيل بعد جيل
+a turning point in history | نقطة تحوّل في التاريخ
+collective memory | الذاكرة الجماعية
+in chronological order | بالترتيب الزمني
+an eyewitness account | رواية شاهد عيان
+the end of an era | نهاية حقبة
+rewrite history | يعيد كتابة التاريخ
+"""
+,
+grammar=dict(title="Past habits: would and used to", ar="-",
+en="Use used to + verb for past habits and past states: People used to live in mud houses. Use would + verb only for repeated past actions, not states: In summer, we would sleep on the roof. (Not: We would live in a mud house.) Would is common in storytelling about the past. Add often, always or usually: My grandfather would always wake up before dawn.",
+rows=[("Habit", "used to / would + verb", "We would walk to the souq every morning."), ("State", "used to + verb (not would)", "The town used to be very small."),
+      ("Frequency", "would often / would always", "She would often tell us about the old days."), ("Negative", "didn't use to (not wouldn't)", "People didn't use to travel much.")],
+practice="""
+In summer, my grandfather ___ sleep on the roof. (habit) | would
+The city ___ to be much smaller. (state) | used
+People didn't ___ to travel far from home. | use
+Every Friday, the family ___ gather for lunch. | would
+There ___ to be a market here. | used
+"""),
+say="""
+In my grandfather's time, people used to travel across the desert by camel. | -
+Every evening, my grandmother would tell us stories about the old days. | -
+The discovery of oil was a turning point in the region's history. | -
+History is written by the winners, so we need many perspectives. | -
+These traditions have been passed down from generation to generation. | -
+Primary sources, such as diaries, give us an eyewitness view of the past. | -
+""",
+dialog="""
+A | What was life like when your grandfather was young? | -
+B | Very different. He used to live in a mud-brick house in a small village. | -
+A | No air conditioning, I suppose? | -
+B | None! In summer they would sleep on the roof, and they would wake up before dawn to work. | -
+A | Does he feel nostalgic? | -
+B | A little. He says life was harder back then, but people would always help each other. | -
+""",
+talk=[("What was life like in your country 100 years ago?", "-", "People used to ___. They would ___."),
+      ("Describe a family tradition that has been passed down.", "-", "Every ___, we would ___."),
+      ("Why is it important to learn history?", "-", "If we don't learn from history, ___."),
+      ("Can we trust history books?", "-", "Every historian has a perspective, so ___.")],
+challenge=("Tell a 60-second story about life in the past, using an older relative's memories. Use used to and would at least three times.", "-"),
+speaking=dict(
+    part1=["Did you like history at school?", "Do you enjoy visiting museums?",
+           "What period of history interests you most?", "Do older people in your family talk about the past?"],
+    part2=dict(topic="Describe a historical place or event that you find interesting.",
+               points=["what it is", "when it happened or was built", "how you learned about it", "and explain why it interests you"]),
+    part3=["Why should young people learn about history?", "Is it important to keep old traditions?",
+           "How will people in the future remember our time?"])),
+
+# ─────────────────────────────────────────────── 8
+dict(id="automation", icon="🤖", title="Work and automation", ar="العمل والأتمتة",
+goals=[("I can discuss how technology and AI are changing work.", "-"),
+       ("I can talk about the future from the past: was going to, was about to, would.", "-"),
+       ("I can argue about the benefits and dangers of automation.", "-")],
+words="""
+🤖 | AI-powered | مدعوم بالذكاء الاصطناعي | It's an AI-powered app.
+🧠 | generative AI | الذكاء الاصطناعي التوليدي | Generative AI can write essays.
+💬 | chatbot | روبوت محادثة | The bank uses a chatbot.
+🧠 | algorithmic | خوارزمي | Algorithmic decisions affect our lives.
+🧠 | neural network | شبكة عصبية | A neural network learns from data.
+📊 | big data | البيانات الضخمة | Big data helps companies predict demand.
+🤖 | industrial robot | روبوت صناعي | The industrial robot works 24 hours a day.
+🏭 | assembly line | خط التجميع | Robots work on the assembly line.
+⚙️ | mechanise | يُمكنن | Farming was mechanised in the 20th century. They plan to mechanise it further.
+🔁 | automate | يؤتمت | Many tasks will be automated. We can automate the reports.
+🤖 | automated system | نظام مؤتمت | The automated system sorts the parcels.
+🧑‍💻 | human oversight | الإشراف البشري | AI needs human oversight.
+🧑‍🤝‍🧑 | human-centred | محوره الإنسان | We need human-centred technology.
+📉 | job displacement | إحلال الوظائف | Automation causes job displacement.
+📉 | job losses | فقدان الوظائف | The factory announced job losses.
+🔁 | redundancy | التسريح من العمل | He took voluntary redundancy.
+🆕 | new roles | أدوار جديدة | Technology creates new roles.
+🎓 | retrain | يعيد التدريب | Workers need to retrain.
+🔁 | reskilling | إعادة التأهيل المهني | Reskilling is essential.
+🧑‍🏫 | continuous learning | التعلّم المستمر | Continuous learning is the new normal.
+🧠 | originality | الأصالة | Originality is hard to automate.
+🤝 | emotional labour | العمل العاطفي | Nursing involves emotional labour.
+🧩 | complex problem-solving | حل المشكلات المعقدة | Complex problem-solving is in demand.
+🧑‍⚕️ | care work | أعمال الرعاية | Care work is hard to automate.
+🧑‍💼 | knowledge worker | عامل معرفة | A knowledge worker uses AI tools every day.
+🖥️ | routine task | مهمة روتينية | A routine task is easy to automate.
+🔁 | monotonous | رتيب | Monotonous jobs will disappear.
+📈 | efficiency gains | مكاسب الكفاءة | AI brings efficiency gains.
+💰 | cost-cutting | خفض التكاليف | Automation is often about cost-cutting.
+📊 | output | الإنتاج، المخرجات | Output doubled after automation.
+⚖️ | labour market | سوق العمل | The labour market is changing fast.
+🧑‍🏭 | low-skilled | منخفض المهارة | Low-skilled jobs are at risk.
+🧑‍🔬 | high-skilled | عالي المهارة | High-skilled jobs are growing.
+📉 | wage stagnation | ركود الأجور | Wage stagnation is a problem.
+⚖️ | universal basic income | الدخل الأساسي الشامل | Some suggest a universal basic income.
+🧾 | safety net | شبكة أمان | We need a social safety net.
+🏢 | workforce planning | تخطيط القوى العاملة | Workforce planning prepares for change.
+🤝 | trade union | نقابة عمالية | The trade union opposed the changes.
+📜 | collective bargaining | المفاوضة الجماعية | Collective bargaining protects pay.
+⏰ | working week | أسبوع العمل | Will the working week get shorter?
+🏠 | hybrid working | العمل الهجين | Hybrid working is popular.
+🌍 | offshore | خارج البلاد | They moved jobs offshore.
+🧑‍💻 | platform work | العمل عبر المنصات | Platform work offers flexibility but little security.
+📱 | gig worker | عامل مستقل مؤقت | Gig workers have few rights. A gig worker has no pension.
+🔒 | job stability | الاستقرار الوظيفي | Job stability is falling.
+😟 | precarious | غير مستقر، هشّ | Many young people have precarious jobs.
+🧠 | technological unemployment | البطالة التقنية | Is technological unemployment real?
+🔮 | futurist | مستشرف للمستقبل | One futurist predicted flying cars.
+📉 | outdated | عفا عليه الزمن | Some skills will become outdated.
+🚀 | emerging technology | التقنية الناشئة | Emerging technology creates new jobs.
+🧩 | disrupt | يُحدث اضطرابًا | AI will disrupt many industries.
+🔄 | augment | يعزّز | AI can augment human work.
+🤝 | human-machine collaboration | التعاون بين الإنسان والآلة | Human-machine collaboration is the future.
+🧠 | machine learning model | نموذج تعلّم آلي | The machine learning model predicts sales.
+🗂️ | training data | بيانات التدريب | The training data was biased.
+⚖️ | algorithmic bias | التحيّز الخوارزمي | Algorithmic bias can be unfair.
+🔍 | answerable | محاسَب | Who is answerable for AI mistakes?
+🔐 | data privacy | خصوصية البيانات | Data privacy is a concern.
+📜 | regulation of AI | تنظيم الذكاء الاصطناعي | The regulation of AI is urgent.
+⚖️ | morally | أخلاقيًا | Is it morally right to replace workers?
+🧠 | superintelligence | الذكاء الفائق | Some fear superintelligence.
+🤖 | autonomous | ذاتي التشغيل | Autonomous trucks are being tested.
+🚚 | driverless | بلا سائق | Driverless taxis are already here.
+🏥 | diagnostic tool | أداة تشخيص | AI is a powerful diagnostic tool.
+🏦 | fintech | التقنية المالية | Fintech is booming in Riyadh.
+📈 | productivity boom | طفرة إنتاجية | AI may cause a productivity boom.
+🧑‍🏫 | upskilling programme | برنامج تطوير المهارات | The upskilling programme is free.
+🎓 | STEM | العلوم والتقنية والهندسة والرياضيات | We need more STEM graduates.
+🌐 | digital transformation | التحوّل الرقمي | Digital transformation is a national goal.
+💼 | future-proof | مقاوم للتقادم | Is your job future-proof?
+🔮 | was going to | كان سيـ | I was going to study law, but I chose AI.
+⏳ | was about to | كان على وشك | I was about to leave when the robot broke.
+🔁 | nobody imagined | لم يتخيّل أحد | Nobody imagined how fast it would happen.
+📅 | was to | كان مقرّرًا أن | The factory was to close in 2020.
+🗣️ | was supposed to | كان من المفترض أن | The software was supposed to save time.
+🔮 | was due to | كان من المقرّر | The new system was due to start in May.
+""",
+partners="""
+job displacement | إحلال الوظائف
+a routine task | مهمة روتينية
+human oversight | الإشراف البشري
+a social safety net | شبكة أمان اجتماعي
+algorithmic bias | التحيّز الخوارزمي
+future-proof your career | تحصّن مسارك المهني من التقادم
+digital transformation | التحوّل الرقمي
+augment, not replace | يعزّز ولا يستبدل
+"""
+,
+grammar=dict(title="The future in the past", ar="-",
+en="To talk about the future from a point in the past, change the future form into the past. will → would: In 1990, nobody knew that phones would change everything. going to → was going to (a plan that often didn't happen): I was going to study law. about to → was about to (very near): I was about to leave. Formal: was to / was due to (planned): The factory was to close in 2020.",
+rows=[("Prediction", "would + verb", "They thought robots would take every job."), ("Plan", "was / were going to + verb", "I was going to retrain, but I got promoted."),
+      ("Very near", "was / were about to + verb", "We were about to sign when the deal fell through."), ("Formal plan", "was to / was due to + verb", "The system was due to launch in May.")],
+practice="""
+In 1995, few people imagined that the internet ___ change everything. | would
+I was ___ to study medicine, but I changed my mind. | going
+We were ___ to start the meeting when the power went off. | about
+The new factory was ___ to open in 2020, but it was delayed. | due
+They thought robots ___ replace all factory workers. | would
+"""),
+say="""
+Twenty years ago, few people imagined that AI would write essays. | -
+Routine tasks are the easiest to automate, while care work is the hardest. | -
+I was going to study accounting, but I realised it might not be future-proof. | -
+AI should augment human work, not replace it, and it needs human oversight. | -
+Workers will need to retrain throughout their careers. | -
+Algorithmic bias shows that technology isn't neutral. | -
+""",
+dialog="""
+A | My company was going to replace the call centre with a chatbot. | -
+B | Was going to? What happened? | -
+A | They were about to launch it when customers complained in the trial. | -
+B | So the staff kept their jobs? | -
+A | Yes, but they're retraining. The chatbot handles routine questions, and people handle the complex ones. | -
+B | That's the best model: AI to augment people, not replace them. | -
+""",
+talk=[("Will AI take your job one day?", "-", "Parts of it might be automated, but ___."),
+      ("Describe a plan that didn't happen.", "-", "I was going to ___, but ___."),
+      ("What skills will be most valuable in the future?", "-", "Skills such as ___ will be in demand because ___."),
+      ("Should governments limit automation?", "-", "It could be argued that ___.")],
+challenge=("Talk for 60 seconds about AI and work: what people thought would happen, what is happening now, and how workers can prepare.", "-"),
+speaking=dict(
+    part1=["Do you use AI tools?", "What job did you want to do when you were a child?",
+           "Has technology changed how you work or study?", "Would you trust a robot doctor?"],
+    part2=dict(topic="Describe a job that you think will disappear in the future.",
+               points=["what the job is", "what people in the job do", "why it might disappear", "and explain how you feel about this change"]),
+    part3=["Which jobs are hardest to automate? Why?", "Should companies that use robots pay more tax?",
+           "How should schools prepare children for an automated world?"])),
+# ─────────────────────────────────────────────── 9
+dict(id="conservation", icon="🐆", title="Conservation", ar="الحفاظ على الطبيعة",
+goals=[("I can discuss biodiversity, conservation and environmental policy.", "-"),
+       ("I can make formal recommendations: It is essential that… We recommend that…", "-"),
+       ("I can propose and evaluate solutions to environmental problems.", "-")],
+words="""
+🐆 | biodiversity | التنوّع البيولوجي | Biodiversity is declining worldwide.
+🌿 | ecosystem | النظام البيئي | The coral reef is a fragile ecosystem.
+🌍 | ecological | بيئي | It's an ecological disaster.
+🐾 | fauna | الحياة الحيوانية | The region's fauna is unique.
+🌱 | flora | الحياة النباتية | The flora of Asir is rich.
+🐆 | Arabian leopard | النمر العربي | The Arabian leopard is critically endangered.
+🦌 | Arabian oryx | المها العربي | The Arabian oryx was saved from extinction.
+🦅 | bird of prey | طائر جارح | Falcons are birds of prey. A bird of prey hunts small animals.
+🐢 | sea turtle | سلحفاة بحرية | Sea turtles nest on Red Sea beaches. A sea turtle can live for 80 years.
+🐋 | marine mammal | ثدييات بحرية | Dolphins are marine mammals. A whale is a marine mammal.
+🪸 | coral bleaching | ابيضاض المرجان | Coral bleaching is caused by warm water.
+🌿 | mangrove | غابة القرم (المانغروف) | Mangroves protect the coast. Every mangrove absorbs carbon.
+⚠️ | critically endangered | مهدّد بالانقراض بشدة | The species is critically endangered.
+📉 | vulnerable species | نوع معرّض للخطر | It's a vulnerable species.
+☠️ | extinction | الانقراض | Many species face extinction.
+🔄 | reintroduce | يعيد إطلاق (نوع إلى بيئته) | They reintroduced the oryx to the wild. They want to reintroduce leopards too.
+🐾 | captive breeding | التكاثر في الأسر | Captive breeding saved the oryx.
+🌍 | in the wild | في البرية | There are only 200 left in the wild.
+🏞️ | nature reserve | محمية طبيعية | It's a nature reserve.
+🛡️ | protected area | منطقة محمية | Hunting is banned in protected areas. This protected area is huge.
+🧑‍🌾 | ranger | حارس محمية | Rangers protect the animals. A ranger patrols the reserve.
+🔫 | poaching | الصيد الجائر غير المشروع | Poaching is a major threat.
+🦏 | poacher | صيّاد غير شرعي | The poachers were arrested. A poacher was caught.
+🛒 | illegal wildlife trade | التجارة غير المشروعة بالحياة البرية | The illegal wildlife trade is huge.
+🏞️ | habitat loss | فقدان الموائل | Habitat loss is the biggest threat.
+🪓 | logging | قطع الأشجار | Illegal logging destroys forests.
+🌾 | land degradation | تدهور الأراضي | Overgrazing causes land degradation.
+🐐 | overgrazing | الرعي الجائر | Overgrazing turns grassland into desert.
+🏜️ | sand encroachment | زحف الرمال | Sand encroachment threatens the villages.
+🌳 | reforestation | إعادة التشجير | The Green Initiative aims at reforestation.
+🌱 | afforestation | التشجير | Afforestation can cool the land.
+🌍 | Saudi Green Initiative | مبادرة السعودية الخضراء | The Saudi Green Initiative plans to plant ten billion trees.
+🧬 | genetic diversity | التنوّع الجيني | Small populations lose genetic diversity.
+🔗 | food chain | السلسلة الغذائية | Insects are vital in the food chain.
+🐝 | pollinator | ملقّح | Bees are essential pollinators. Every pollinator matters.
+🦟 | invasive species | نوع غازٍ | Invasive species harm local wildlife. An invasive species spreads fast.
+🧪 | contamination | التلوّث، التلويث | Water contamination killed the fish.
+🛢️ | oil spill | تسرّب نفطي | The oil spill harmed seabirds.
+🧴 | microplastics | جزيئات البلاستيك الدقيقة | Microplastics are found in fish.
+🌊 | ocean acidification | تحمّض المحيطات | Ocean acidification threatens coral.
+🌊 | blue carbon | الكربون الأزرق | Mangroves and seagrass store blue carbon.
+🌳 | carbon sink | مصرف الكربون | Forests are a carbon sink.
+📊 | carbon offset | تعويض الكربون | Airlines sell carbon offsets. A carbon offset funds new trees.
+🏭 | decarbonise | يزيل الكربون | Heavy industry must decarbonise.
+🏭 | renewable sources | المصادر المتجدّدة | Half our power comes from renewable sources.
+🔋 | energy transition | التحوّل في الطاقة | The energy transition will take decades.
+🌍 | environmentalist | ناشط بيئي | Environmentalists oppose the dam. An environmentalist spoke at the meeting.
+🧑‍🔬 | conservationist | مختص في الحفاظ على الطبيعة | A conservationist runs the project.
+🏛️ | environmental policy | السياسة البيئية | Environmental policy is getting stricter.
+📜 | environmental impact assessment | تقييم الأثر البيئي | Every big project needs an environmental impact assessment.
+🐺 | keystone species | نوع محوري | The leopard is a keystone species.
+🌱 | stewardship | الرعاية والإشراف | We have a duty of stewardship for the land.
+🙏 | custodian | حارس، أمين على | Every citizen is a custodian of the land.
+🧑‍🤝‍🧑 | indigenous knowledge | المعرفة المحلية الأصيلة | Indigenous knowledge helps conservation.
+🐪 | traditional practices | الممارسات التقليدية | Traditional practices protected the land.
+💧 | water conservation | ترشيد المياه | Water conservation is vital in deserts.
+🚰 | groundwater | المياه الجوفية | Farms are using up groundwater.
+🌧️ | rainfall | هطول الأمطار | Rainfall is very low.
+🏜️ | arid | قاحل | It's an arid region.
+🌵 | drought-resistant | مقاوم للجفاف | Plant drought-resistant trees.
+🧑‍🌾 | regenerative farming | الزراعة التجديدية | Regenerative farming restores the soil.
+🌱 | rewilding | إعادة التوحيش (إعادة الطبيعة لحالتها) | Rewilding brings back natural habitats.
+🏞️ | wildlife corridor | ممرّ للحياة البرية | Wildlife corridors connect habitats. A wildlife corridor lets animals move.
+📡 | tracking collar | طوق تتبّع | The leopard wears a tracking collar.
+📸 | camera trap | كاميرا مراقبة الحياة البرية | A camera trap photographed the leopard.
+📊 | population count | إحصاء أعداد | The population count showed an increase.
+📈 | rebound | ينتعش، يرتدّ | The population began to rebound.
+🔙 | bring back from the brink | يعيد من حافة الانقراض | They brought the oryx back from the brink. Can we bring back from the brink other species?
+🧾 | ecotourism revenue | عائدات السياحة البيئية | Ecotourism revenue funds conservation.
+⚖️ | trade-off between | موازنة بين | There's a trade-off between growth and nature.
+🛑 | moratorium | وقف مؤقت | They declared a moratorium on hunting.
+🎯 | it is essential that | من الضروري أن | It is essential that hunting be banned.
+📋 | we recommend that | نوصي بأن | We recommend that the area be protected.
+🙏 | it is vital that | من الحيوي أن | It is vital that every country act now.
+🗣️ | insist that | يصرّ على أن | Scientists insist that action be taken.
+📜 | propose that | يقترح أن | They propose that a new reserve be created.
+⚠️ | it is imperative that | من المحتّم أن | It is imperative that we stop poaching.
+🧾 | demand that | يطالب بأن | Activists demand that the forest be protected.
+🔍 | it is crucial that | من الأهمية بمكان أن | It is crucial that we protect the coral.
+""",
+partners="""
+bring back from the brink | يعيد من حافة الانقراض
+habitat loss | فقدان الموائل
+critically endangered species | أنواع مهدّدة بشدة
+the illegal wildlife trade | التجارة غير المشروعة بالحياة البرية
+a carbon sink | مصرف كربون
+aim for net zero | يهدف إلى صفر انبعاثات
+the energy transition | التحوّل في الطاقة
+it is essential that | من الضروري أن
+"""
+,
+grammar=dict(title="The subjunctive in formal recommendations", ar="-",
+en="After verbs and phrases of necessity or suggestion (recommend, insist, propose, demand, suggest, It is essential / vital / crucial / imperative that…), formal English uses the base form of the verb for every person, with no -s and no past tense: We recommend that the area be protected. It is essential that every country act now. Negative: that it not be built. In less formal English, should + verb is also correct: We suggest that it should be protected.",
+rows=[("Recommend / suggest", "that + subject + base verb", "They recommend that he stay."), ("It is + adjective", "It is essential / vital that + base verb", "It is vital that she be informed."),
+      ("Passive", "that + subject + be + p.p.", "We propose that the forest be protected."), ("Negative", "that + subject + not + base verb", "It's crucial that it not be delayed.")],
+practice="""
+We recommend that the area ___ protected. | be
+It is essential that every country ___ (act) now. | act
+They insist that the company ___ (stop) logging. | stop
+It is vital that the reef not ___ damaged. | be
+The report proposes that hunting ___ banned. | be
+"""),
+say="""
+The Arabian oryx was brought back from the brink by captive breeding. | -
+Habitat loss is the biggest threat to biodiversity. | -
+It is essential that poaching be stopped and that rangers be given more support. | -
+Mangroves are a carbon sink and protect the coast from storms. | -
+We recommend that every major project have an environmental impact assessment. | -
+Conservation works best when it includes local and indigenous knowledge. | -
+""",
+dialog="""
+A | Did you know the Arabian leopard is critically endangered? | -
+B | Yes. There are fewer than 200 left in the wild. | -
+A | What's being done? | -
+B | There's a captive breeding programme, and camera traps are used to track them. | -
+A | Is it enough? | -
+B | Experts insist that their habitat be protected too. It's essential that the mountains stay wild. | -
+""",
+talk=[("What's the biggest environmental threat in your region?", "-", "It is probably ___, because ___."),
+      ("Make three recommendations to protect wildlife.", "-", "We recommend that ___. It is essential that ___."),
+      ("Is economic growth more important than nature?", "-", "There's a trade-off between ___."),
+      ("Describe a conservation success story.", "-", "The ___ was brought back from the brink by ___.")],
+challenge=("Give a 60-second formal proposal to protect an endangered species or place. Use the subjunctive at least twice.", "-"),
+speaking=dict(
+    part1=["Do you enjoy spending time in nature?", "Have you ever seen wild animals?",
+           "Is there a national park near where you live?", "Do you do anything to protect the environment?"],
+    part2=dict(topic="Describe a place of natural beauty that should be protected.",
+               points=["where it is", "what it looks like", "what threatens it", "and explain why it should be protected"]),
+    part3=["Why is biodiversity important for humans?", "Should zoos exist?",
+           "Who should pay to protect the environment?"])),
+
+# ─────────────────────────────────────────────── 10
+dict(id="creativity", icon="🎨", title="Creativity", ar="الإبداع",
+goals=[("I can discuss creativity, inspiration and the creative industries.", "-"),
+       ("I can add emphasis with do / did, fronting and what-clauses.", "-"),
+       ("I can talk about art, originality and AI-generated work.", "-")],
+words="""
+🎨 | creative process | العملية الإبداعية | Everyone's creative process is different.
+💡 | inspiration | إلهام | Where do you get your inspiration?
+🌟 | ideation | توليد الأفكار | Ideation is the first stage of design.
+🔭 | visionary | صاحب رؤية | She's a visionary architect.
+💡 | inventive | مبتكِر | It's an inventive solution.
+🎭 | artistic | فني | She comes from an artistic family.
+🖌️ | artistic expression | التعبير الفني | Art is a form of artistic expression.
+🎯 | pastiche | محاكاة أسلوبية | The song is a pastiche of old pop music.
+🧬 | derivative | مقلَّد، غير أصيل | The film felt derivative.
+🔁 | cliché | عبارة مبتذلة | The ending was a cliché.
+✨ | trend-setting | رائد في صنع الموضة | It was a trend-setting design.
+🧩 | unconventional | غير تقليدي | She has an unconventional style.
+🔀 | genre-bending | يمزج الأنواع | It's a genre-bending novel.
+🎼 | composition | تأليف (موسيقي)، تكوين | The composition is beautiful.
+🎹 | compose | يؤلّف (موسيقى) | He composed the music. She can compose music.
+🎬 | screenplay | سيناريو | She wrote the screenplay.
+🎥 | cinematography | التصوير السينمائي | The cinematography is stunning.
+🖼️ | watercolour | ألوان مائية | She paints in watercolour.
+🖌️ | canvas | لوحة قماشية | The canvas is huge.
+🗿 | sculptor | نحّات | The sculptor works in stone.
+🎨 | installation | عمل تركيبي | The installation fills the whole room.
+🖼️ | contemporary art | الفن المعاصر | Contemporary art can be confusing.
+🏛️ | art movement | حركة فنية | Cubism was an art movement.
+🎭 | performing arts | الفنون الأدائية | The performing arts are growing in Riyadh.
+🎶 | musician | موسيقي | He's a talented musician.
+🧑‍🎨 | creative industries | الصناعات الإبداعية | The creative industries employ millions.
+🎮 | game design | تصميم الألعاب | Game design combines art and code.
+🎬 | film industry | صناعة السينما | The Saudi film industry is booming.
+📚 | publishing | النشر | Publishing has gone digital.
+🎨 | graphic designer | مصمّم جرافيك | She's a freelance graphic designer.
+✍️ | copywriter | كاتب إعلانات | The copywriter wrote the slogan.
+🎙️ | podcaster | صانع بودكاست | He's a popular podcaster.
+🧠 | brainstorming | العصف الذهني | Start with brainstorming.
+🧩 | reframe | يعيد صياغة | Try to reframe the problem.
+💭 | divergent thinking | التفكير التباعدي | Divergent thinking produces many ideas.
+🌀 | creative block | انسداد إبداعي | I've got creative block.
+⏳ | incubation | الاختمار (للفكرة) | Ideas need a period of incubation.
+💡 | flash of inspiration | ومضة إلهام | It came in a flash of inspiration.
+🎯 | muse | مصدر إلهام | Her city is her muse.
+🧘 | flow state | حالة التدفّق | Artists talk about the flow state.
+🧑‍🎨 | self-expression | التعبير عن الذات | Art is self-expression.
+❤️ | passion project | مشروع شغف | The film was a passion project.
+🏡 | artist residency | إقامة فنية | She won an artist residency in AlUla.
+💰 | patron | راعٍ (للفنون) | A rich patron supported the young painter.
+🏛️ | arts funding | تمويل الفنون | Arts funding has increased.
+🖼️ | magnum opus | أعظم أعمال الفنان | The novel is his magnum opus.
+🏆 | critically acclaimed | مشهود له من النقاد | The film was critically acclaimed.
+👀 | provocative | استفزازي، مثير للجدل | The installation is deliberately provocative.
+😐 | pretentious | متكلّف، مدّعٍ | Some modern art is pretentious.
+🤔 | abstract | تجريدي | I don't understand abstract art.
+🎨 | figurative | تصويري | Figurative art shows real things.
+🔍 | ambiguity | الغموض، الالتباس | The ambiguity of the ending is deliberate.
+🧠 | in the eye of the beholder | الجمال في عين الناظر | Beauty is in the eye of the beholder.
+🎯 | intention | قصد، نيّة | What was the artist's intention?
+🖼️ | evoke | يستحضر، يثير | Colours can evoke strong feelings.
+💬 | convey emotion | ينقل المشاعر | Music can convey emotion.
+🎭 | symbolism | الرمزية | The film is full of symbolism.
+🔁 | reinterpret | يعيد تفسير | She likes to reinterpret traditional designs.
+🏺 | traditional motifs | زخارف تقليدية | The designer uses traditional motifs.
+🧵 | Sadu weaving | نسيج السدو | Sadu weaving is a Bedouin art.
+🎨 | Al-Qatt Al-Asiri | القط العسيري | Al-Qatt Al-Asiri is a colourful wall art.
+🤖 | AI-generated | مولَّد بالذكاء الاصطناعي | Is AI-generated art real art?
+⚖️ | authorship | الإسناد إلى المؤلف | Authorship of AI art is unclear.
+📜 | copyright infringement | انتهاك حقوق النشر | It was a copyright infringement.
+🧠 | human touch | اللمسة البشرية | Art needs a human touch.
+🔁 | mimic | يحاكي، يقلّد | AI can mimic any style.
+🎨 | craftsmanship | الحِرفية | The craftsmanship is excellent.
+🧑‍🏫 | nurture creativity | ينمّي الإبداع | Schools should nurture creativity.
+🧒 | stifle | يخنق، يكبت | Strict rules can stifle creativity.
+🎯 | constraint | قيد | A time constraint can boost creativity.
+🔓 | freedom of expression | حرية التعبير | Artists need freedom of expression.
+🧭 | trailblazer | رائد، شقّ الطريق | She was a trailblazer for Saudi women artists.
+🌍 | cultural exchange | التبادل الثقافي | Art festivals promote cultural exchange.
+🎟️ | biennale | بينالي (معرض كل سنتين) | The Diriyah Biennale attracts artists from everywhere.
+🙌 | do believe | يؤمن حقًا (توكيد) | I do believe that everyone is creative.
+✅ | did enjoy | استمتع فعلًا (توكيد) | I did enjoy the exhibition.
+🎯 | what I love about | ما أحبه في | What I love about her work is the colour.
+🔝 | little by little | شيئًا فشيئًا | Little by little, the idea took shape.
+⭐ | not once | ولا مرة واحدة | Not once did she give up.
+""",
+partners="""
+a flash of inspiration | ومضة إلهام
+creative block | انسداد إبداعي
+open to interpretation | قابل للتأويل
+critically acclaimed | مشهود له من النقاد
+nurture creativity | ينمّي الإبداع
+stifle creativity | يخنق الإبداع
+a passion project | مشروع شغف
+the human touch | اللمسة البشرية
+"""
+,
+grammar=dict(title="Emphasis: do / did, fronting and what-clauses", ar="-",
+en="Add do, does or did before the main verb to stress that something is true, especially in contrast: I didn't like the film, but I did enjoy the music. Front a phrase to focus on it: Beautiful it certainly is; original, it isn't. Use What-clauses to highlight: What I love about her work is the colour. These help you sound natural and persuasive in IELTS speaking.",
+rows=[("Emphatic do", "do / does / did + base verb", "I do think everyone is creative."), ("Contrast", "…, but I did + verb", "It was long, but it did make me think."),
+      ("What-clause", "What + clause + is / was…", "What surprised me was the size."), ("Fronting", "Adjective / phrase first", "Expensive it may be, but it's worth it.")],
+practice="""
+I didn't like the plot, but I ___ enjoy the music. | did
+I ___ believe that everyone can be creative. | do
+___ I love about her paintings is the colour. | What
+She ___ seem talented, doesn't she? | does
+What surprised me ___ the size of the sculpture. | was
+"""),
+say="""
+I do believe that everyone is creative in some way. | -
+What I love about Sadu weaving is its geometric patterns. | -
+Strict rules can stifle creativity, but constraints can also help it. | -
+I didn't understand the installation, but it did make me think. | -
+AI can mimic a style, but it can't replace the human touch. | -
+The Diriyah Biennale has made Riyadh a centre of cultural exchange. | -
+""",
+dialog="""
+A | What did you think of the AI art exhibition? | -
+B | I wasn't sure about it, but it did make me think. | -
+A | Do you think it's real art? | -
+B | What worries me is authorship. Who is the artist: the AI or the person who wrote the prompt? | -
+A | I do think the human choices matter. | -
+B | True. Clever it may be, but it still lacks the human touch for me. | -
+""",
+talk=[("Do you think you're a creative person?", "-", "I do think ___, although ___."),
+      ("Describe a piece of art that moved you.", "-", "What I loved about it was ___."),
+      ("Is AI-generated art real art?", "-", "What worries me is ___."),
+      ("Do schools kill creativity?", "-", "Strict rules can ___. However, ___.")],
+challenge=("Talk for 60 seconds about creativity: where ideas come from, how schools can nurture it and whether AI threatens it. Use emphatic do and a what-clause.", "-"),
+speaking=dict(
+    part1=["Do you have any creative hobbies?", "Did you enjoy art at school?",
+           "Do you like visiting galleries?", "What kind of music inspires you?"],
+    part2=dict(topic="Describe a creative person you admire.",
+               points=["who this person is", "what they create", "how you know about them", "and explain why you admire them"]),
+    part3=["Can creativity be taught?", "Should governments fund the arts?",
+           "Will AI make human artists less important?"])),
+# ─────────────────────────────────────────────── 11
+dict(id="power", icon="🏛️", title="Power and society", ar="السلطة والمجتمع",
+goals=[("I can discuss governance, institutions and civic life.", "-"),
+       ("I can avoid repetition with ellipsis and substitution: so, not, do so, one.", "-"),
+       ("I can argue about rights, responsibilities and public trust.", "-")],
+words="""
+🏛️ | good governance | الحوكمة الرشيدة | Good governance builds trust.
+⚖️ | checks and balances | الضوابط والتوازنات | Checks and balances limit power.
+🔍 | integrity | النزاهة | Public officials must show integrity.
+🧾 | public trust | الثقة العامة | Corruption destroys public trust.
+💸 | cronyism | محاباة المقرّبين | Cronyism weakens institutions.
+🕵️ | anti-corruption | مكافحة الفساد | Nazaha is the anti-corruption authority.
+🏢 | public institution | مؤسسة عامة | Every public institution must publish its budget.
+🏛️ | ministry | وزارة | The ministry issued new rules.
+🧑‍💼 | civil servant | موظف حكومي | He's a senior civil servant.
+📜 | red tape | الروتين الإداري | Digital services cut red tape.
+🧑‍⚖️ | judiciary | السلطة القضائية | The judiciary must be independent.
+🏛️ | legislature | السلطة التشريعية | The legislature passed the law.
+⚙️ | cabinet | مجلس الوزراء | The cabinet approved the budget.
+🗳️ | consultative council | مجلس الشورى | The Consultative Council reviews new laws.
+🏙️ | city council | المجلس البلدي | The city council maintains the parks.
+📍 | local authority | سلطة محلية | The local authority approved the plan.
+🗺️ | decentralisation | اللامركزية | Decentralisation gives regions more power.
+👑 | monarchy | نظام ملكي | Saudi Arabia is a monarchy.
+🗳️ | pluralism | التعدّدية | Pluralism allows different views.
+🧑‍🤝‍🧑 | civil society | المجتمع المدني | Civil society includes charities and clubs.
+🤲 | non-profit sector | القطاع غير الربحي | The non-profit sector is growing.
+🙋 | civic engagement | المشاركة المدنية | Volunteering is a form of civic engagement.
+🏅 | civic duty | واجب وطني | Voting is a civic duty.
+🧾 | citizenship | المواطنة | Good citizenship means taking part.
+📜 | constitution | دستور | The constitution limits power.
+🧑‍⚖️ | rule of law | سيادة القانون | Nobody is above the rule of law.
+⚖️ | separation of powers | الفصل بين السلطات | The separation of powers prevents abuse.
+🛡️ | civil liberties | الحريات المدنية | Civil liberties must be protected.
+🗣️ | media freedom | حرية الإعلام | Media freedom varies from country to country.
+📺 | state media | الإعلام الرسمي | State media covered the visit.
+📰 | free press | صحافة حرة | A free press holds leaders to account.
+📢 | interest group | جماعة مصالح | Every interest group wants influence.
+🧑‍🤝‍🧑 | public sentiment | المزاج العام | Public sentiment turned against the plan.
+📊 | straw poll | استطلاع سريع غير رسمي | We took a straw poll in class.
+🗳️ | plebiscite | استفتاء شعبي | A plebiscite decided the border.
+🧑‍💼 | lobbying | الضغط السياسي | Lobbying by big companies is controversial.
+💼 | vested interest | مصلحة خاصة | Some groups have a vested interest.
+🔄 | reform | إصلاح | Every reform takes time.
+🏗️ | reformist | إصلاحي | He was a reformist leader.
+📈 | overhaul | إصلاح شامل | The system needs a complete overhaul.
+🧭 | national vision | رؤية وطنية | Vision 2030 is a national vision for the future.
+📋 | public consultation | استشارة عامة | There was a public consultation on the plan.
+🧑‍⚖️ | statutory | قانوني، منصوص عليه نظامًا | It's a statutory requirement.
+🏛️ | regulator | جهة تنظيمية | The regulator fined the bank.
+🧾 | compliance | الامتثال | Compliance with the rules is checked.
+🚔 | policing | العمل الشُّرطي | Community policing builds trust.
+🛡️ | national security | الأمن الوطني | It's a matter of national security.
+🌐 | sovereignty | السيادة | Every state defends its sovereignty.
+🤝 | diplomacy | الدبلوماسية | The crisis was solved by diplomacy.
+🕊️ | mediation | الوساطة | Saudi mediation helped end the conflict.
+🌍 | geopolitics | الجغرافيا السياسية | Oil shapes geopolitics.
+🧑‍🤝‍🧑 | alliance | تحالف | The two countries formed an alliance.
+🚫 | embargo | حظر تجاري | They imposed an embargo on arms.
+🗺️ | soft power | القوة الناعمة | Sport and culture are forms of soft power.
+💪 | hard power | القوة الصلبة | Hard power means military and economic force.
+🏛️ | statesman | رجل دولة | He was a respected statesman.
+👥 | bottom-up | من القاعدة إلى القمة | It was a bottom-up campaign.
+📣 | activism | النشاط الحقوقي | Online activism can be powerful.
+✊ | social movement | حركة اجتماعية | The social movement grew quickly.
+🧑‍🤝‍🧑 | disenfranchised | محروم من حقوقه | Disenfranchised groups need a voice.
+⚖️ | social justice | العدالة الاجتماعية | Social justice is a key value.
+📉 | inequality gap | فجوة اللامساواة | The inequality gap is widening.
+🏠 | welfare state | دولة الرعاية | Some countries have a strong welfare state.
+🤲 | social safety net | شبكة الأمان الاجتماعي | The social safety net helps the poor.
+🧾 | taxation | الضرائب | Taxation funds public services.
+💰 | public spending | الإنفاق العام | Public spending rose this year.
+📊 | fiscal policy | السياسة المالية | Fiscal policy affects growth.
+🏛️ | elite | النخبة | Power was held by a small elite.
+🧑‍🤝‍🧑 | meritocracy | الجدارة، حكم الكفاءة | A meritocracy rewards ability.
+👔 | graft | الكسب غير المشروع | The official was jailed for graft.
+🎯 | abuse of power | إساءة استخدام السلطة | It was an abuse of power.
+🧭 | moral authority | السلطة الأخلاقية | He lost his moral authority.
+👁️ | oversight | الرقابة والإشراف | The council has oversight of the budget.
+📢 | ombudsman | أمين المظالم | Citizens can complain to the ombudsman.
+🔁 | I think so | أظن ذلك | Will the law change? I think so.
+🚫 | I hope not | آمل ألّا | Will taxes rise? I hope not.
+✅ | do so | يفعل ذلك | Many people wanted to vote but couldn't do so.
+🔁 | if so | إن كان كذلك | Is it legal? If so, why is it banned?
+❌ | if not | وإلا، إن لم يكن | Are you a member? If not, you can join.
+🔁 | the former | الأول (من اثنين) | Of the two options, I prefer the former.
+🔁 | the latter | الأخير (من اثنين) | Ministers and judges both have power, but the latter are independent.
+""",
+partners="""
+hold leaders to account | يحاسب القادة
+public trust | الثقة العامة
+the rule of law | سيادة القانون
+under public scrutiny | تحت رقابة الرأي العام
+an abuse of power | إساءة استخدام السلطة
+civic engagement | المشاركة المدنية
+a grassroots movement | حركة شعبية
+soft power | القوة الناعمة
+"""
+,
+grammar=dict(title="Ellipsis and substitution", ar="-",
+en="To avoid repeating words, English replaces or leaves them out. Use so / not after think, hope, expect, suppose, I'm afraid: I think so. I hope not. Use do so or do the same for a verb phrase: He promised to resign and did so. Use one / ones for a noun: the new law and the old one. Leave out words after auxiliaries: She can vote, but I can't. Use the former / the latter to refer back to two things.",
+rows=[("Clause", "I think so / I hope not", "Will it pass? I expect so."), ("Verb phrase", "do so / did too / can't", "He wanted to speak, but couldn't."),
+      ("Noun", "one / ones", "I prefer the old system to the new one."), ("If", "if so / if not", "Is it free? If not, how much is it?")],
+practice="""
+Will the reforms continue? I think ___. | so
+Will taxes go up? I hope ___. | not
+She promised to resign, and she did ___. | so
+The old law was unfair; the new ___ is better. | one
+Is the meeting public? If ___, I'll attend. | so
+"""),
+say="""
+A free press and an independent judiciary hold leaders to account. | -
+Corruption destroys public trust, and cronyism is a form of it. | -
+Will the reforms continue? I certainly think so. | -
+Sport and culture are forms of soft power. | -
+Leaders are always under public scrutiny, and rightly so. | -
+Civic engagement starts with small acts, like volunteering. | -
+""",
+dialog="""
+A | Do you think people trust institutions more than before? | -
+B | I think so. Digital services made things far more transparent. | -
+A | Is corruption still a problem? | -
+B | Less so. The anti-corruption authority has been very active. | -
+A | And will young people get more involved in civic life? | -
+B | I hope so. Many of them already volunteer, and others would like to do so. | -
+""",
+talk=[("What makes a good leader?", "-", "A good leader is accountable and ___."),
+      ("How can citizens take part in public life?", "-", "They can volunteer, ___. If not, ___."),
+      ("Is freedom of speech unlimited?", "-", "I don't think so, because ___."),
+      ("Which is more effective: soft power or hard power?", "-", "I'd say the former, because ___.")],
+challenge=("Talk for 60 seconds about what makes institutions trustworthy. Use at least three substitutions: so, not, do so, one, the former / the latter.", "-"),
+speaking=dict(
+    part1=["Are you interested in the news?", "Have you ever volunteered?",
+           "Do young people in your country follow politics?", "What would you change about your city?"],
+    part2=dict(topic="Describe a public figure who made a positive difference.",
+               points=["who this person is", "what they did", "how it affected people", "and explain why you respect them"]),
+    part3=["Should leaders be judged by their private lives?", "Is the media too powerful?",
+           "How can governments win the trust of young people?"])),
+
+# ─────────────────────────────────────────────── 12
+dict(id="academic", icon="🎓", title="Academic English", ar="الإنجليزية الأكاديمية",
+goals=[("I can understand and use academic vocabulary in essays and lectures.", "-"),
+       ("I can concede and counter-argue: admittedly, granted, while it is true that…", "-"),
+       ("I can write in a formal register and structure an IELTS Task 2 essay.", "-")],
+words="""
+🎓 | academic register | الأسلوب الأكاديمي | Use an academic register in essays.
+📝 | formal tone | نبرة رسمية | Keep a formal tone throughout.
+🗣️ | informal language | اللغة غير الرسمية | Avoid informal language like "stuff".
+🧾 | thesis statement | الأطروحة الرئيسية | State your thesis statement in the introduction.
+🧱 | topic sentence | الجملة المحورية | Each paragraph starts with a topic sentence.
+🔗 | cohesion | الترابط | Linking words improve cohesion.
+🧩 | coherence | التماسك | The essay lacks coherence.
+🔁 | rephrase | يعيد الصياغة | Rephrase the question in your introduction.
+📚 | referencing | توثيق المراجع | Careful referencing matters.
+📖 | footnote | حاشية | Add a footnote for each source.
+🚫 | plagiarise | ينتحل | Never plagiarise another writer's work.
+📑 | bibliography | قائمة المراجع | The bibliography lists every book.
+🔍 | systematic review | مراجعة منهجية | A systematic review compares many studies.
+❓ | research question | سؤال البحث | What is your research question?
+🧪 | research design | تصميم البحث | The research design was strong.
+📊 | case study | دراسة حالة | It's a case study of one school.
+📈 | mixed methods | المنهج المختلط | The study used mixed methods.
+🧑‍🤝‍🧑 | participants | المشاركون | The study had 400 participants.
+📋 | questionnaire | استبيان | Participants completed a questionnaire.
+🔬 | longitudinal study | دراسة طولية | A longitudinal study followed children for 20 years.
+📏 | inclusion criteria | معايير الاشتمال | The inclusion criteria were strict.
+🗂️ | data set | مجموعة بيانات | The data set is publicly available.
+🔗 | correlate with | يرتبط بـ | Income tends to correlate with health.
+⚖️ | causal link | علاقة سببية | There is no proven causal link.
+📊 | statistically significant | ذو دلالة إحصائية | The difference was statistically significant.
+🔢 | confidence interval | فترة الثقة | The confidence interval is narrow.
+🔍 | key findings | أبرز النتائج | The key findings were published last year.
+🧾 | implication | دلالة، انعكاس | The main implication is clear.
+⚠️ | shortcoming | قصور، عيب | One shortcoming is the small sample.
+🔭 | further research | مزيد من البحث | Further research is needed.
+📝 | research abstract | ملخّص البحث | Read the research abstract first.
+🎓 | doctoral thesis | أطروحة الدكتوراه | She's writing her doctoral thesis.
+🧑‍🏫 | supervisor | المشرف | My supervisor gave me feedback.
+🧑‍🎓 | graduate school | الدراسات العليا | He's applying to graduate school.
+🏆 | bursary | منحة مالية | She received a bursary.
+💳 | student loan | قرض دراسي | He took out a student loan.
+📅 | deadline extension | تمديد الموعد النهائي | I asked for a deadline extension.
+🗒️ | lecture notes | ملاحظات المحاضرة | Review your lecture notes weekly.
+🎤 | lecture theatre | قاعة المحاضرات | The lecture theatre was full.
+✍️ | evaluate | يقيّم | Evaluate the evidence carefully.
+🔍 | salient | بارز، جوهري | Summarise the salient points.
+🧠 | speculative | تخميني | The conclusion is speculative.
+🧾 | argue | يحاجّ، يرى | Some experts argue that schools should change.
+📌 | assert | يؤكّد | Many critics assert that the data is wrong.
+🗣️ | contend | يدّعي، يجادل | Critics contend that the plan is too expensive.
+🔍 | the extent to which | المدى الذي | Discuss the extent to which you agree.
+⚖️ | to a certain extent | إلى حدّ ما | I agree to a certain extent.
+🙂 | admittedly | من المسلَّم به | Admittedly, the plan is expensive.
+✅ | granted | صحيح أن | Granted, it has some problems.
+🔁 | while it is true that | مع أنه صحيح أن | While it is true that cars pollute, they are necessary.
+⚖️ | that said | ومع ذلك | That said, there are benefits.
+↩️ | be that as it may | مهما يكن من أمر | Be that as it may, we must act.
+🔄 | refute | يدحض | New studies refute earlier claims.
+📌 | notwithstanding | على الرغم من | Notwithstanding the cost, the project went ahead.
+🧾 | thereby | وبذلك | Taxes rose, thereby reducing demand.
+➕ | additionally | بالإضافة إلى ذلك | Additionally, the policy is unfair.
+➕ | corroborate | يؤيّد، يعزّز (دليلًا) | New data can corroborate the theory.
+🔁 | hence | ومن ثمّ | Prices rose; hence the protests.
+🧾 | thus | وهكذا | Thus, the theory was proven wrong.
+🎯 | with regard to | فيما يتعلّق بـ | With regard to cost, the plan is cheap.
+🔍 | in terms of | من حيث | In terms of safety, it's excellent.
+➡️ | it follows that | يترتّب على ذلك أن | It follows that the policy must change.
+📌 | to illustrate | للتوضيح | To illustrate, consider Japan.
+🧩 | a case in point | مثال واضح على ذلك | Singapore is a case in point.
+🔁 | by contrast | في المقابل | By contrast, rural areas grew slowly.
+🎯 | to conclude | خلاصة القول | To conclude, the benefits outweigh the costs.
+⚖️ | on balance | بالموازنة بين الأمرين | On balance, I support the idea.
+🧾 | it could be argued that | يمكن القول إن | It could be argued that exams are unfair.
+🔍 | a growing body of evidence | مجموعة متزايدة من الأدلة | A growing body of evidence supports this.
+🌍 | widely acknowledged | معترف به على نطاق واسع | It is widely acknowledged that sleep matters.
+📊 | constitute | يشكّل | Women constitute half the workforce.
+🧱 | comprise | يتألّف من | The panels comprise five experts each.
+🔁 | derive from | يُستمد من | Many English words derive from Arabic.
+🎯 | attributable to | يُعزى إلى | The rise is attributable to tourism.
+📉 | diminish | يتضاءل | Its importance will diminish.
+📈 | enhance | يعزّز | Technology can enhance learning.
+🧾 | underpin | يدعم، يشكّل أساس | Evidence must underpin every claim.
+🔎 | scrutinise | يدقّق في | Reviewers scrutinise every paper.
+🧪 | posit | يفترض، يطرح | Some authors posit that sleep helps memory.
+""",
+partners="""
+a thesis statement | الأطروحة الرئيسية
+cite your sources | استشهد بمصادرك
+statistically significant | ذو دلالة إحصائية
+further research is needed | هناك حاجة لمزيد من البحث
+to a certain extent | إلى حدّ ما
+a case in point | مثال واضح
+on balance | بالموازنة بين الأمرين
+a growing body of evidence | مجموعة متزايدة من الأدلة
+"""
+,
+grammar=dict(title="Concession and counter-argument", ar="-",
+en="In academic writing, admit the other side, then answer it. Admittedly, … / Granted, … + However, …: Admittedly, the plan is expensive. However, it will save money in the long term. While it is true that… / Although…, …: While it is true that exams cause stress, they motivate students. Notwithstanding + noun: Notwithstanding the cost, it went ahead. Close with That said, … or On balance, … This structure earns marks for coherence in IELTS Task 2.",
+rows=[("Admit", "Admittedly, / Granted, + clause", "Granted, the data is limited."), ("Answer", "However, / That said, + clause", "That said, the trend is clear."),
+      ("One sentence", "While it is true that…, …", "While it is true that it's costly, it works."), ("Preposition", "Notwithstanding / Despite + noun", "Notwithstanding the risks, they continued.")],
+practice="""
+___, the policy is expensive. However, it saves lives. | Admittedly
+While it is ___ that exams cause stress, they motivate students. | true
+___ the cost, the project went ahead. | Notwithstanding
+That ___, there are some benefits. | said
+On ___, I support the proposal. | balance
+"""),
+say="""
+Admittedly, online learning is flexible. However, it lacks human contact. | -
+While it is true that tuition fees are high, scholarships are widely available. | -
+Correlation is not causation, so we must be careful with the findings. | -
+A growing body of evidence suggests that sleep enhances memory. | -
+One limitation of the study is its small sample; further research is needed. | -
+On balance, the benefits clearly outweigh the drawbacks. | -
+""",
+dialog="""
+A | How's the dissertation going? | -
+B | Slowly. My supervisor says my literature review lacks coherence. | -
+A | Granted, it's a lot of reading. But have you organised it by theme? | -
+B | Not yet. I've been summarising one study after another. | -
+A | That said, your findings sound statistically significant. | -
+B | They are. To a certain extent, the hard part is done. | -
+""",
+talk=[("Write a thesis statement for: Should university be free?", "-", "This essay argues that ___."),
+      ("Concede and counter-argue: Social media harms teenagers.", "-", "Admittedly, ___. However, ___."),
+      ("Describe a study you know about.", "-", "The findings showed ___. One limitation was ___."),
+      ("What makes academic writing different from speaking?", "-", "In terms of register, ___.")],
+challenge=("Give a 60-second spoken version of an IELTS Task 2 essay: introduction with a thesis, one concession, a counter-argument with an example, and a conclusion beginning \"On balance\".", "-"),
+speaking=dict(
+    part1=["Are you studying at the moment?", "What subject would you like to study in more depth?",
+           "Do you prefer writing or speaking in English?", "How do you take notes?"],
+    part2=dict(topic="Describe a piece of research or a study that interested you.",
+               points=["what it was about", "where you learned about it", "what it found", "and explain why it interested you"]),
+    part3=["Should university education be free?", "Is academic research too far from everyday life?",
+           "How will AI change the way students write essays?"])),
 ]

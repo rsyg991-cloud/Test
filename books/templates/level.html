@@ -68,6 +68,7 @@
 .cando.all .u { margin-top: 1.6mm; }
 .cando.all div.g { padding: .35mm 0; }
 .cando.all [lang="ar"] { font-size: 9pt; line-height: 1.3; }
+.cando.en div.g { grid-template-columns: 6mm 1fr; }
 .selfc { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; font-size: 10.5pt; }
 .selfc [lang="ar"] { display: block; font-size: 9.5pt; line-height: 1.4; margin-left: 5.5mm; }
 .pr .ex { margin-bottom: 3mm; padding: 3mm 4mm; }
@@ -134,7 +135,7 @@
     {{ audiobox(u.n ~ ".1") }}
   </div>
   <div class="goals box">
-    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}
+    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% endif %}</div>{% endfor %}
   </div>
   <div class="wsub"><span class="eyebrow">Key words · 1</span>{% if AR %}<span class="instr-ar" lang="ar">استمع وكرّر كل كلمة ومثالها.</span>{% endif %}</div>
   <table class="wt">{% for w in u.words[:18] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
@@ -256,7 +257,7 @@
   </div>
   <div class="ex" style="margin-top:4mm">
     {{ ex("R" ~ r.n ~ ".6", "Can you do it? Tick the goals you can do now. Go back to any unit you are not sure about.", "هل تستطيع؟ ضع علامة على الأهداف التي تستطيعها الآن، وارجع إلى أي وحدة لست متأكدًا منها.") }}
-    <div class="cando">{% for x in r.units %}<div class="u">{{ x.icon }} UNIT {{ x.n }} · {{ x.title|upper }}</div>{% for en, ar in x.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}{% endfor %}</div>
+    <div class="cando{% if not ARS %} en{% endif %}">{% for x in r.units %}<div class="u">{{ x.icon }} UNIT {{ x.n }} · {{ x.title|upper }}</div>{% for en, ar in x.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% endif %}</div>{% endfor %}{% endfor %}</div>
   </div>
 </div>
 {% endif %}
@@ -288,9 +289,9 @@
 <!-- CAN DO -->
 <div class="pb">
   <div class="head"><div><h2>Can you <span class="hl">do it</span>?</h2></div>{% if ARS %}<div class="ar" lang="ar">هل تستطيع؟</div>{% endif %}</div>
-  <div class="cando all">
+  <div class="cando all{% if not ARS %} en{% endif %}">
   {% for u in units %}<div class="u">{{ u.icon }} UNIT {{ u.n }} · {{ u.title|upper }}</div>
-    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}
+    {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% endif %}</div>{% endfor %}
   {% endfor %}
   </div>
   <p class="small muted" style="margin-top:5mm">This book prepares you for {{ book.level }}; it does not give a CEFR certificate. Pictures: Noto Emoji by Google, SIL Open Font License 1.1.</p>
