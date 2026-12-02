@@ -1,6 +1,6 @@
 """Kokoro text-to-speech for the books, with the site's voices and pronunciation fixes.
 
-Setup as for the site's audio (scripts/audio/generate.py): Python 3.12 with misaki[en], kokoro-onnx,
+Setup: Python 3.12 with misaki[en], kokoro-onnx,
 soundfile and spaCy's en_core_web_sm, plus kokoro-v1.0.onnx and voices-v1.0.bin from
 https://huggingface.co/fastrtc/kokoro-onnx in one folder (--model DIR), and ffmpeg.
 """

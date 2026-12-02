@@ -3,7 +3,7 @@
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { prisma } from "@/lib/db";
-import { createSession, destroySession, hashPassword, verifyPassword } from "@/lib/auth";
+import { createSession, destroySession, hashPassword, safeNext, verifyPassword } from "@/lib/auth";
 import { isLocale } from "@/lib/i18n/config";
 import { isCountry } from "@/lib/countries";
 import { DEFAULT_COUNTRY, normalizePhone } from "@/lib/phone";
@@ -55,7 +55,8 @@ export async function register(_: AuthState, form: FormData): Promise<AuthState>
   if (email && (await prisma.user.findUnique({ where: { email } }))) return { error: t("errors.emailTaken") };
   const user = await prisma.user.create({ data: { name, phone, email, passwordHash: await hashPassword(password), locale } });
   await createSession(user.id);
-  redirect("/onboarding");
+  // A new account has no books yet: activating the code that came with the book comes next.
+  redirect(safeNext(form.get("next") ?? "/activate", form.get("hash")));
 }
 
 /** Log in with the mobile number; accounts made with an email before can still use it. */
@@ -76,7 +77,7 @@ export async function login(_: AuthState, form: FormData): Promise<AuthState> {
   await createSession(user.id);
   // Bring back the learner's saved interface language on any device.
   if (isLocale(user.locale)) await writeLocaleCookie(user.locale);
-  redirect(user.placementDone && user.planMonths ? "/dashboard" : "/onboarding");
+  redirect(safeNext(form.get("next"), form.get("hash")));
 }
 
 export async function logout() {

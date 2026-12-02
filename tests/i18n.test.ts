@@ -26,25 +26,9 @@ const texts = (v: string | Plural) => (typeof v === "string" ? [v] : Object.valu
 
 /** Values that are fine without Arabic letters: brand terms, IELTS labels, numbers-only patterns. */
 const LATIN_OK = new Set([
-  "common.band",
-  "common.xp",
   "lang.switchTo",
   "lang.switchLabel",
-  "landing.groupIelts",
-  "landing.bandRange",
-  "feedback.band",
-  "celebration.band",
-  "celebration.xp",
-  "practice.part",
-  "speaking.youShouldSay",
-  "mock.writingDetail",
-  "mock.correct40",
-  "chart.point",
-  "plans.1.gain",
-  "plans.3.gain",
-  "plans.6.gain",
-  "onboarding.skillBandLabel",
-  "plan.title",
+  "book.a0",
 ]);
 
 describe("interface messages", () => {
@@ -90,16 +74,8 @@ describe("translator", () => {
 
   it("interpolates placeholders", () => {
     expect(interpolate("Hi {name}", { name: "Sara" })).toBe("Hi Sara");
-    expect(tEn.t("dashboard.greeting", { greeting: "Good morning", name: "Sara" })).toBe("Good morning, Sara.");
-  });
-
-  it("picks Arabic plural forms", () => {
-    expect(tAr.plural("common.day", 1)).toBe("يوم واحد");
-    expect(tAr.plural("common.day", 2)).toBe("يومين");
-    expect(tAr.plural("common.day", 5)).toBe("5 أيام");
-    expect(tAr.plural("common.day", 15)).toBe("15 يوم");
-    expect(tEn.plural("common.day", 1)).toBe("1 day");
-    expect(tEn.plural("common.day", 3)).toBe("3 days");
+    expect(tEn.t("cards.left", { n: 3 })).toBe("3 left");
+    expect(tAr.t("cards.left", { n: 3 })).toBe("باقي 3");
   });
 
   it("formats Arabic dates on the Gregorian calendar with Latin digits", () => {
@@ -108,13 +84,6 @@ describe("translator", () => {
     expect(s).toMatch(/2027/);
     expect(s).toMatch(/12/);
     expect(s).toMatch(/مارس/);
-  });
-
-  it("reads stage and plan names", () => {
-    expect(tAr.stage(1, "name")).toBe("الكلمات الأولى");
-    expect(tEn.stage(7, "name")).toBe("Mastery");
-    expect(tEn.planText(12, "name")).toBe("Zero to IELTS");
-    expect(tAr.duration(90)).toBe("1.5 ساعة");
   });
 });
 

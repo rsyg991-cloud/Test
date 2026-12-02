@@ -1,89 +1,50 @@
 /**
- * Seeds a demo learner with a few weeks of realistic history so the dashboard,
- * band chart and streak can be explored immediately.
+ * Local development: a demo learner who owns three books (A0, Book 1 and Book 3), with a few
+ * flashcards, and one unused activation code for every book (printed at the end) to try /activate.
  *   mobile: 0500000000 (or email demo@balbal.app)   password: demo12345
+ * Never run this against the production database.
  */
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
-import { curriculumFrom } from "../content";
+import { randomInt } from "node:crypto";
+import { BOOK_CONTENT, BOOK_SLUGS } from "../content/books";
 
 const prisma = new PrismaClient();
-const DAY = 86_400_000;
-const dayKey = (d: Date) => d.toISOString().slice(0, 10);
-const utcMidnight = (d: Date) => new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
+const ALPHABET = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
+const code = (slug: string) => {
+  const r = Array.from({ length: 8 }, () => ALPHABET[randomInt(ALPHABET.length)]).join("");
+  return `${slug.toUpperCase()}-${r.slice(0, 4)}-${r.slice(4)}`;
+};
 
 async function main() {
   const email = "demo@balbal.app";
   const phone = "+966500000000";
   await prisma.user.deleteMany({ where: { OR: [{ email }, { phone }] } });
-
-  const today = utcMidnight(new Date());
-  const planStart = new Date(today.getTime() - 20 * DAY);
   const user = await prisma.user.create({
-    data: {
-      email,
-      phone,
-      name: "Sara",
-      passwordHash: await bcrypt.hash("demo12345", 10),
-      targetBand: 7,
-      examDate: new Date(today.getTime() + 75 * DAY),
-      planMonths: 3,
-      planStart,
-      // Placed at B1 (overall 5.0–5.5): the first IELTS stage.
-      startStage: 4,
-      unlockedStage: 4,
-      placementDone: true,
-      xp: 1240,
-      streak: 9,
-      longestStreak: 12,
-      lastActiveDay: dayKey(new Date(today.getTime() - DAY)),
-      streakFreezes: 1,
-    },
+    data: { email, phone, name: "Sara", passwordHash: await bcrypt.hash("demo12345", 10), locale: "ar" },
+  });
+  for (const book of ["a0", "b1", "b3"]) await prisma.bookAccess.create({ data: { userId: user.id, book } });
+
+  // Book 1, Unit 1 in the flashcards, half of them due today.
+  const unit = BOOK_CONTENT.b1.units[0];
+  const today = new Date();
+  await prisma.vocabCard.createMany({
+    data: unit.words.map((w, i) => ({
+      userId: user.id,
+      word: w.en,
+      definition: w.ar ?? "",
+      example: w.ex ?? "",
+      book: "b1",
+      unit: unit.id,
+      due: i % 2 ? new Date(today.getTime() + 3 * 86_400_000) : today,
+    })),
   });
 
-  // Placement snapshot 20 days ago.
-  const placement = { reading: 5.5, listening: 5.5, writing: 5, speaking: 5 };
-  for (const [skill, band] of Object.entries(placement)) {
-    await prisma.bandSnapshot.create({ data: { userId: user.id, skill, band, source: "placement", createdAt: planStart } });
-  }
-
-  // First 9 lessons completed with gradually improving bands.
-  const items = curriculumFrom(4).filter((i) => i.kind === "lesson").slice(0, 9);
-  const bandFor: Record<string, number[]> = {
-    reading: [5.5, 6, 6],
-    listening: [5.5, 6, 6],
-    writing: [5.5, 5.5, 6],
-    speaking: [5, 5.5, 5.5],
-  };
-  const seen: Record<string, number> = {};
-  for (let i = 0; i < items.length; i++) {
-    const it = items[i];
-    if (it.kind !== "lesson") continue;
-    const skill = it.lesson.skill;
-    const band = bandFor[skill][Math.min(2, seen[skill] ?? 0)];
-    seen[skill] = (seen[skill] ?? 0) + 1;
-    const at = new Date(planStart.getTime() + (i * 2 + 1) * DAY + 18 * 3600_000);
-    await prisma.lessonProgress.create({
-      data: { userId: user.id, lessonId: it.id, stage: it.stage, skill, bestScore: 0.6 + i * 0.03, band, completedAt: at },
-    });
-    await prisma.bandSnapshot.create({ data: { userId: user.id, skill, band, source: "lesson", createdAt: at } });
-    for (const w of it.lesson.vocab) {
-      await prisma.vocabCard.upsert({
-        where: { userId_word: { userId: user.id, word: w.word } },
-        create: { userId: user.id, word: w.word, definition: w.definition, example: w.example, due: new Date(today.getTime() - (i % 3) * DAY) },
-        update: {},
-      });
-    }
-  }
-
-  // Activity for the last 20 days (with a couple of gaps).
-  for (let k = 20; k >= 1; k--) {
-    if (k === 13 || k === 14) continue;
-    const d = new Date(today.getTime() - k * DAY);
-    await prisma.activityDay.create({ data: { userId: user.id, day: dayKey(d), xp: 40 + ((k * 13) % 50), minutes: 25 + ((k * 17) % 45), tasks: 2 } });
-  }
-
-  console.log(`Seeded demo learner: 0500000000 (or ${email}) / demo12345`);
+  const codes = BOOK_SLUGS.map((s) => ({ code: code(s), books: [s], batch: "seed" }));
+  await prisma.activationCode.createMany({ data: codes });
+  console.log("Demo learner: 0500000000 / demo12345 (owns A0, Book 1, Book 3)");
+  console.log("Unused codes for trying /activate:");
+  for (const c of codes) console.log(`  ${c.books[0]}  ${c.code}`);
 }
 
 main()

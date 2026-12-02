@@ -26,17 +26,26 @@ def ar(text):
     return None if text in ("", "-") else text
 
 
-def word(pic, en, meaning, example=""):
+def word(pic, en, meaning, example="", stress=None):
     # A0 colours use a hex colour as their picture
-    return dict(pic=pic if not pic.startswith("#") else None, color=pic if pic.startswith("#") else None,
-                en=en, ar=ar(meaning), ex=example or None)
+    out = dict(pic=pic if not pic.startswith("#") else None, color=pic if pic.startswith("#") else None,
+               en=en, ar=ar(meaning), ex=example or None)
+    if stress:
+        out["stress"] = stress
+    return out
+
+
+def a0_word(w):
+    """A0 words: (picture, English, Arabic, stress) — the 4th field marks the stressed syllable
+    ("YEL·low"), it is not an example sentence."""
+    return word(w[0], w[1], w[2], stress=w[3] or None)
 
 
 def a0_units(mod):
     units = [dict(id="abc", title="The alphabet", titleAr="الحروف", icon="🔤",
                   tracks=["0.1"] + [f"L{mod.LETTERS[i][0]}" for i in range(0, len(mod.LETTERS), 3)],
                   letters=[dict(letter=l[0], sounds=l[1], ar=ar(l[2])) for l in mod.LETTERS],
-                  words=[word(w[0], w[1], w[2]) for l in mod.LETTERS for w in l[3]])]
+                  words=[a0_word(w) for l in mod.LETTERS for w in l[3]])]
     units.append(dict(id="numbers", title="Numbers", titleAr="الأرقام", icon="🔢", tracks=["N"],
                       words=[dict(pic=None, color=None, en=n[1], ar=ar(n[2]), ex=None, num=n[0]) for n in mod.NUMBERS]
                       + [dict(pic=None, color=None, en=t[1], ar=None, ex=None, num=t[0]) for t in mod.TENS]))
@@ -44,7 +53,7 @@ def a0_units(mod):
         units.append(dict(
             id=f"t{i}", n=i, title=t["title"], titleAr=t["ar"], icon=next((w[0] for w in t["words"] if not w[0].startswith("#")), "🎨"),
             tracks=[f"T{i}"],
-            words=[word(*w) for w in t["words"]],
+            words=[a0_word(w) for w in t["words"]],
             partners=[dict(en=c[0], ar=ar(c[1])) for c in mod.CHUNKS[t["id"]]],
             say=[dict(en=s[0], ar=ar(s[1])) for s in t["say"]],
             dialog=[dict(speaker=d[0], en=d[1], ar=ar(d[2])) for d in mod.DIALOGS[t["id"]]],

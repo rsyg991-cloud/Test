@@ -16,6 +16,8 @@ describe("database migrations (AC-26)", () => {
     for (const dir of dirs) {
       const sql = readFileSync(`prisma/migrations/${dir}/migration.sql`, "utf8")
         .replace(/--.*$/gm, "")
+        // A foreign key's referential actions ("ON DELETE CASCADE") change no data when the migration runs.
+        .replace(/\bON (DELETE|UPDATE) (CASCADE|SET NULL|RESTRICT|NO ACTION)\b/g, "")
         .trim();
       for (const statement of sql.split(";").map((s) => s.trim()).filter(Boolean)) {
         expect(statement, dir).toMatch(/^(CREATE (TABLE|UNIQUE INDEX|INDEX)|ALTER TABLE "\w+" ADD COLUMN "\w+" \w+( NOT NULL DEFAULT .+)?$)/s);

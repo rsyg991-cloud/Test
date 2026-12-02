@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { countryOptions } from "@/lib/countries";
+import { getCurrentUser, safeNext } from "@/lib/auth";
 import { getT } from "@/lib/i18n/server";
+import { redirect } from "next/navigation";
 import { AuthForm } from "../AuthForm";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -8,15 +10,17 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: t("meta.login") };
 }
 
-export default async function LoginPage() {
+export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
   const { t, locale } = await getT();
+  const { next } = await searchParams;
+  if (await getCurrentUser()) redirect(safeNext(next));
   return (
     <>
       <h1 className="font-display text-4xl">{t("auth.loginTitle")}</h1>
       <p className="mb-8 mt-2" style={{ color: "var(--muted)" }}>
         {t("auth.loginSubtitle")}
       </p>
-      <AuthForm mode="login" countries={countryOptions(locale)} />
+      <AuthForm mode="login" countries={countryOptions(locale)} next={next} />
     </>
   );
 }

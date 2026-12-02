@@ -11,13 +11,10 @@
     "db:seed": "tsx prisma/seed.ts",
     "setup": "prisma migrate deploy && tsx prisma/seed.ts",
     "e2e": "node e2e/smoke.mjs",
-    "validate:tests": "tsx scripts/validate-tests.ts",
     "postinstall": "prisma generate",
-    "db:migrate": "prisma migrate deploy",
-    "e2e:stage0": "node e2e/stage0.mjs"
+    "db:migrate": "prisma migrate deploy"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.10.0",
     "@prisma/client": "6.19.3",
     "@vercel/analytics": "^2.0.1",
     "bcryptjs": "^3.0.3",
@@ -30,7 +27,6 @@
   },
   "devDependencies": {
     "@fontsource/jetbrains-mono": "5.2.8",
-    "@iconify-json/fluent-emoji-flat": "^1.2.6",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^22",
     "@types/react": "^19",

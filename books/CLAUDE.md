@@ -19,10 +19,12 @@ committed: rebuild the PDFs.
 **Site address (QR codes):** every book's QR codes open `<site>/books/<slug>#<track>` (A0 is `a0`,
 Book 1 is `b1`). The site is set once for all books in `content/site.json` at the repository root.
 While it is `null` the books build as drafts with placeholder codes; set the real domain and rebuild.
+The page opens for learners who activated the book's code (the code is sold with the book; see the
+repository's `README.md`); the site sends them on to the unit that holds the track.
 
 ## Audio
 
-One recording per QR code, made with Kokoro (the site's voices) and served on `/books/<slug>`:
+One recording per QR code, made with Kokoro, played on the book's companion pages (`/books/<slug>`):
 
 ```bash
 python audio.py --model DIR a0 b1          # records what changed; --force records everything
@@ -36,12 +38,24 @@ words, word partners, sentences, conversation) and `S` (first 20 sentences); lev
 four per unit: `<unit>.1` and `.2` (key words with examples), `.3` (word partners and grammar
 examples) and `.4` (say-it sentences and the conversation), plus `.5` from Book 3 on (IELTS speaking). A new book needs no code if it keeps
 `book1.py`'s format: run `audio.py` with its slug (`b2` …) and add its JSON to
-`content/books/index.ts`; `tests/books-audio.test.ts` checks every QR code has its recording.
+`content/books/index.ts` (`BOOK_SLUGS`); `tests/books-audio.test.ts` checks every QR code has its recording.
 Setup (Python 3.12, model files) is in `tts.py`. A gap (`___`) becomes a pause; names Kokoro gets
 wrong go in `scripts/audio/pronunciations.py`. Dialogue voices follow the names speakers give.
 
-The detailed A1 Unit 1 sample (the free unit behind the `/a1` landing page) has its own builder:
-`scripts/a1/build.py` from `content/a1/u01.yaml`, with recorded audio. See `docs/a1-workbook.md`.
+`audio.py` also stores where each line starts and ends, so the site can play one word or sentence on
+its own. Recordings made before it did that get their timings from `python timings.py <slugs>`, which
+matches the silences in each MP3 to the pauses `audio.py` puts between lines.
+
+## The website's copy of a book
+
+The site never reads these Python files. After changing a book, write its data for the site:
+
+```bash
+python export.py b3        # → content/books/b3.book.json: units, words, meanings, practice
+python audio.py --model DIR b3  # recordings and content/books/b3.audio.json (with line timings)
+```
+
+`tests/books-audio.test.ts` checks that every word in a unit can be played on its own.
 
 ## How it works
 
@@ -62,6 +76,8 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `templates/base.css` | Styles shared by every book |
 | `common.py` | Shared helpers: fonts (`font_faces`), site address (`site_url`), logo, `qr_svg`, `isolate_latin`, `find_chrome` |
 | `audio.py` + `tts.py` | The recordings behind the QR codes (see Audio) |
+| `timings.py` | Line timings for recordings made before `audio.py` stored them |
+| `export.py` | Each book's content as JSON for the website (`content/books/<slug>.book.json`) |
 | `assets/fonts/` | Noto Color Emoji (pictures) and DejaVu (only the symbols Thmanyah lacks), with licences |
 
 The logo comes from the site (`public/brand/`).
@@ -81,7 +97,8 @@ The logo comes from the site (`public/brand/`).
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Status:** all eight books are written. Next: record Books 6 and 7 (`audio.py --model DIR b6 b7`),
+**Status:** all eight books are written. Next: finish recording Books 6 and 7
+(`audio.py --model DIR b6 b7`, then `python timings.py b6 b7` for tracks recorded before December 3),
 then set the real site address in `content/site.json` and rebuild every book so the QR codes go live.
 Books 4–7 have `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk
 carry "-" in the Arabic field and each grammar box has an English note in `en`. The review groups
@@ -96,9 +113,8 @@ on their own. The cover's promise and outcomes flow in one column above the foot
 to about two lines and each outcome short, or the column runs out of room. Inside Arabic text, write English phrases without parentheses around them and list
 them with «و» rather than long " / " lists, or the reading order breaks.
 
-The platform's own curriculum for the same stages is in `content/` at the repository root
-(`content/stageList.ts`, General English units in `content/general/`): use it to keep a book's
-topics and grammar in step with its stage.
+The website's old curriculum (removed in December 2026; still in git history before then) is where
+each book's stage topics came from.
 
 ## Rules
 

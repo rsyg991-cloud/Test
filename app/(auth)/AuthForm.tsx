@@ -1,17 +1,24 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { login, register, type AuthState } from "@/app/actions/auth";
 import { PhoneField } from "@/components/PhoneField";
 import type { CountryOption } from "@/lib/countries";
 import { useT } from "@/lib/i18n/client";
 
-export function AuthForm({ mode, countries }: { mode: "login" | "register"; countries: CountryOption[] }) {
+export function AuthForm({ mode, countries, next }: { mode: "login" | "register"; countries: CountryOption[]; next?: string }) {
   const { t } = useT();
   const [state, action, pending] = useActionState<AuthState, FormData>(mode === "login" ? login : register, {});
+  // A QR code opens /books/<book>#<track>; the browser keeps the "#…" through the redirect to this
+  // page, but the server never sees it, so it is sent along with the form.
+  const [hash, setHash] = useState("");
+  useEffect(() => setHash(window.location.hash), []);
+  const keep = next ? `?next=${encodeURIComponent(next)}` : "";
   return (
     <form action={action} className="space-y-4">
+      {next && <input type="hidden" name="next" value={next} />}
+      <input type="hidden" name="hash" value={hash} />
       {mode === "register" && (
         <div>
           <label htmlFor="name" className="mb-1.5 block text-sm font-bold">
@@ -73,14 +80,14 @@ export function AuthForm({ mode, countries }: { mode: "login" | "register"; coun
         {mode === "login" ? (
           <>
             {t("auth.newHere")}{" "}
-            <Link href="/register" className="font-bold underline" style={{ color: "var(--brand)" }}>
+            <Link href={`/register${keep}${hash}`} className="font-bold underline" style={{ color: "var(--brand)" }}>
               {t("auth.createAccount")}
             </Link>
           </>
         ) : (
           <>
             {t("auth.haveAccount")}{" "}
-            <Link href="/login" className="font-bold underline" style={{ color: "var(--brand)" }}>
+            <Link href={`/login${keep}${hash}`} className="font-bold underline" style={{ color: "var(--brand)" }}>
               {t("auth.login")}
             </Link>
           </>

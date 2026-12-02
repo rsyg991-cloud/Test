@@ -50,10 +50,20 @@ export async function getCurrentUser() {
 
 export type CurrentUser = NonNullable<Awaited<ReturnType<typeof getCurrentUser>>>;
 
-/** For pages that need a signed-in learner who has finished onboarding. */
-export async function requireUser(opts: { onboarded?: boolean } = { onboarded: true }) {
+/** For pages that need a signed-in learner. Signed-out visitors go to the login page, then come back. */
+export async function requireUser(next?: string) {
   const user = await getCurrentUser();
-  if (!user) redirect("/login");
-  if (opts.onboarded !== false && (!user.placementDone || !user.planMonths)) redirect("/onboarding");
+  if (!user) redirect(next ? `/login?next=${encodeURIComponent(next)}` : "/login");
   return user;
+}
+
+/**
+ * Where to go after logging in: a path on this site only (never another site), else the library.
+ * A QR code's track ("#3.2") rides along in `hash` so the learner lands on that recording.
+ */
+export function safeNext(next: unknown, hash?: unknown): string {
+  const path = typeof next === "string" && /^\/(?![/\\])[\w\-./?=&%]*$/.test(next) ? next : "/library";
+  // The redirect after the form drops a "#…", so the track travels as ?qr= (components/books/QrJump.tsx).
+  const track = typeof hash === "string" && /^#[\w.-]{1,20}$/.test(hash) ? hash.slice(1) : "";
+  return track ? `${path}${path.includes("?") ? "&" : "?"}qr=${encodeURIComponent(track)}` : path;
 }
