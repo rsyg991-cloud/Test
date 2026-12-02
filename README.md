@@ -35,7 +35,7 @@ The site reads two JSON files per book from `content/books/`, both written from 
 
 Only the books in `LIVE_BOOKS` (`content/books/index.ts`) have open pages; the landing page shows the
 others as coming soon, and `scripts/codes.ts` makes codes only for live books. A book goes live once its
-British recordings are in (December 2026: A0 and Books 1–6; Book 7 is being recorded).
+British recordings are in (December 2026: all eight books).
 
 ## How a learner gets in
 

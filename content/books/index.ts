@@ -104,7 +104,7 @@ export type BookSlug = (typeof BOOK_SLUGS)[number];
  * Add a book here once `audio.py` has recorded it (tests/books-audio.test.ts checks these).
  * The others show as "coming soon": no pages, and no activation codes can be made for them.
  */
-export const LIVE_BOOKS: readonly BookSlug[] = ["a0", "b1", "b2", "b3", "b4", "b5", "b6"];
+export const LIVE_BOOKS: readonly BookSlug[] = ["a0", "b1", "b2", "b3", "b4", "b5", "b6", "b7"];
 
 export const BOOK_CONTENT: Record<BookSlug, BookContent> = {
   a0: a0Book as BookContent,
