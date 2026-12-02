@@ -58,6 +58,7 @@ python export.py b3        # → content/books/b3.book.json: units, words, meani
 python audio.py --model DIR b3  # recordings and content/books/b3.audio.json (with line timings)
 ```
 
+Then add the book's slug to `LIVE_BOOKS` in `content/books/index.ts` to open its pages on the site.
 `tests/books-audio.test.ts` checks that every word in a unit can be played on its own.
 
 ## How it works

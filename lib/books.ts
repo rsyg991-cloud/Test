@@ -1,6 +1,7 @@
-import { BOOK_AUDIO, BOOK_CONTENT, BOOK_SLUGS, type BookSlug, type BookTrack, type BookUnit } from "@/content/books";
+import { BOOK_AUDIO, BOOK_CONTENT, LIVE_BOOKS, type BookSlug, type BookTrack, type BookUnit } from "@/content/books";
 
-export const isBookSlug = (s: unknown): s is BookSlug => typeof s === "string" && (BOOK_SLUGS as readonly string[]).includes(s);
+/** A book whose companion pages are open (see LIVE_BOOKS). */
+export const isBookSlug = (s: unknown): s is BookSlug => typeof s === "string" && (LIVE_BOOKS as readonly string[]).includes(s);
 
 /** One line of a recording, playable on its own. */
 export interface Clip {

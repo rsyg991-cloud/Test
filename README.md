@@ -33,6 +33,10 @@ The site reads two JSON files per book from `content/books/`, both written from 
 - `<slug>.book.json` — units, words, Arabic meanings, examples, word partners, grammar practice (`books/export.py`)
 - `<slug>.audio.json` — the recordings and where each line starts and ends (`books/audio.py`, `books/timings.py`)
 
+Only the books in `LIVE_BOOKS` (`content/books/index.ts`) have open pages; the landing page shows the
+others as coming soon, and `scripts/codes.ts` makes codes only for live books. A book goes live once its
+British recordings are in (December 2026: A0 and Books 1–3; Books 4–7 are being recorded).
+
 ## How a learner gets in
 
 1. Buys a book (the shop is run outside this site) and receives its code, e.g. `B3-7KQ4-M9XP`.

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BookCard } from "@/components/books/BookCard";
 import { Icon } from "@/components/icons";
 import { PageHeader } from "@/components/ui";
-import { BOOK_CONTENT, BOOK_SLUGS } from "@/content/books";
+import { BOOK_CONTENT, LIVE_BOOKS, type BookSlug } from "@/content/books";
 import { ownedBooks } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -20,10 +20,10 @@ export default async function LibraryPage() {
   const owned = await ownedBooks(user.id);
   const cards = await prisma.vocabCard.groupBy({ by: ["book"], where: { userId: user.id, book: { not: null } }, _count: true });
   const inCards = new Map(cards.map((c) => [c.book, c._count]));
-  const mine = BOOK_SLUGS.filter((s) => owned.has(s));
-  const others = BOOK_SLUGS.filter((s) => !owned.has(s));
+  const mine = LIVE_BOOKS.filter((s) => owned.has(s));
+  const others = LIVE_BOOKS.filter((s) => !owned.has(s));
 
-  const card = (slug: (typeof BOOK_SLUGS)[number]) => {
+  const card = (slug: BookSlug) => {
     const c = BOOK_CONTENT[slug];
     const words = c.units.reduce((n, u) => n + u.words.length, 0);
     const n = inCards.get(slug) ?? 0;

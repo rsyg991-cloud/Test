@@ -1,6 +1,6 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { BOOK_AUDIO, BOOK_CONTENT, BOOK_SLUGS, type BookSlug } from "@/content/books";
+import { BOOK_AUDIO, BOOK_CONTENT, BOOK_SLUGS, LIVE_BOOKS, type BookSlug } from "@/content/books";
 import { lineKey, unitClips } from "@/lib/books";
 
 /**
@@ -26,8 +26,8 @@ describe("book audio", () => {
   });
 
   it("has every recording on disk, with a duration and a script", () => {
-    for (const { tracks } of Object.values(BOOK_AUDIO))
-      for (const t of tracks) {
+    for (const slug of LIVE_BOOKS)
+      for (const t of BOOK_AUDIO[slug].tracks) {
         expect(existsSync(`public${t.src}`), t.src).toBe(true);
         expect(t.duration, t.id).toBeGreaterThan(0);
         expect(t.sections.flatMap((s) => s.lines).length, t.id).toBeGreaterThan(0);
@@ -35,7 +35,7 @@ describe("book audio", () => {
   });
 
   it("knows where every line starts and ends, so the site can play one word on its own", () => {
-    for (const slug of BOOK_SLUGS)
+    for (const slug of LIVE_BOOKS)
       for (const t of BOOK_AUDIO[slug].tracks)
         for (const l of t.sections.flatMap((s) => s.lines)) {
           expect(l.start, `${slug} ${t.id} ${l.text}`).toBeTypeOf("number");
@@ -57,8 +57,7 @@ describe("book content on the site", () => {
   });
 
   it("has a recording of every word in the units (tap a word, hear it)", () => {
-    for (const slug of BOOK_SLUGS) {
-      if (!BOOK_AUDIO[slug].tracks.every((t) => t.sections.every((s) => s.lines.every((l) => l.start != null)))) continue; // not timed yet
+    for (const slug of LIVE_BOOKS) {
       for (const u of BOOK_CONTENT[slug].units) {
         const clips = unitClips(slug, u);
         const missing = u.words.filter((w) => !clips[lineKey(w.en)]).map((w) => w.en);

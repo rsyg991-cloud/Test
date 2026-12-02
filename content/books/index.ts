@@ -99,6 +99,13 @@ export interface BookAudio {
 export const BOOK_SLUGS = ["a0", "b1", "b2", "b3", "b4", "b5", "b6", "b7"] as const;
 export type BookSlug = (typeof BOOK_SLUGS)[number];
 
+/**
+ * Books whose companion pages are open: their British recordings and line timings are in.
+ * Add a book here once `audio.py` has recorded it (tests/books-audio.test.ts checks these).
+ * The others show as "coming soon": no pages, and no activation codes can be made for them.
+ */
+export const LIVE_BOOKS: readonly BookSlug[] = ["a0", "b1", "b2", "b3"];
+
 export const BOOK_CONTENT: Record<BookSlug, BookContent> = {
   a0: a0Book as BookContent,
   b1: b1Book as BookContent,

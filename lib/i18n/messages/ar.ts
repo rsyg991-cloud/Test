@@ -98,6 +98,7 @@ export const ar: Messages = {
     booksTitle: "ثمانية كتب، <hl>طريق واحد</hl>",
     booksBody: "من الحروف إلى C1. كل كتاب يكمّل من وين وقف اللي قبله.",
     bookMeta: "{words} كلمة · {units} وحدة",
+    siteSoon: "صفحاته في الموقع قريبًا",
     howTitle: "كيف <hl>تبدأ</hl>",
     steps: {
       buy: { title: "خذ كتابك", body: "كل كتاب من كتب بلبل يجي معه كود تفعيل خاص فيه." },

@@ -9,7 +9,7 @@
  */
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { PrismaClient } from "@prisma/client";
-import { BOOK_SLUGS, type BookSlug } from "../content/books";
+import { LIVE_BOOKS, type BookSlug } from "../content/books";
 
 // lib/access.ts is server-only (it imports "server-only"), so the generator is repeated here.
 import { randomInt } from "node:crypto";
@@ -24,8 +24,8 @@ async function main() {
   const batchAt = rest.indexOf("--batch");
   const batch = batchAt >= 0 ? rest[batchAt + 1] : new Date().toISOString().slice(0, 10);
   const count = Number(countArg);
-  if (!(BOOK_SLUGS as readonly string[]).includes(book) || !Number.isInteger(count) || count < 1 || count > 10000) {
-    console.error(`Usage: npx tsx scripts/codes.ts <${BOOK_SLUGS.join("|")}> <count 1–10000> [--batch name]`);
+  if (!(LIVE_BOOKS as readonly string[]).includes(book) || !Number.isInteger(count) || count < 1 || count > 10000) {
+    console.error(`Usage: npx tsx scripts/codes.ts <${LIVE_BOOKS.join("|")}> <count 1–10000> [--batch name]`);
     process.exit(1);
   }
   if (!batch || !/^[\w.-]+$/.test(batch)) {

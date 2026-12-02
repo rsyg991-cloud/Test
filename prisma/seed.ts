@@ -7,7 +7,7 @@
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
 import { randomInt } from "node:crypto";
-import { BOOK_CONTENT, BOOK_SLUGS } from "../content/books";
+import { BOOK_CONTENT, LIVE_BOOKS } from "../content/books";
 
 const prisma = new PrismaClient();
 const ALPHABET = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
@@ -40,7 +40,7 @@ async function main() {
     })),
   });
 
-  const codes = BOOK_SLUGS.map((s) => ({ code: code(s), books: [s], batch: "seed" }));
+  const codes = LIVE_BOOKS.map((s) => ({ code: code(s), books: [s], batch: "seed" }));
   await prisma.activationCode.createMany({ data: codes });
   console.log("Demo learner: 0500000000 / demo12345 (owns A0, Book 1, Book 3)");
   console.log("Unused codes for trying /activate:");

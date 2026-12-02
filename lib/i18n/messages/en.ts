@@ -98,6 +98,7 @@ export const en = {
     booksTitle: "Eight books, <hl>one path</hl>",
     booksBody: "From the alphabet to C1. Each book picks up where the last one stopped.",
     bookMeta: "{words} words · {units} units",
+    siteSoon: "Companion pages coming soon",
     howTitle: "How it <hl>works</hl>",
     steps: {
       buy: { title: "Get your book", body: "Every Balbal book comes with its own activation code." },

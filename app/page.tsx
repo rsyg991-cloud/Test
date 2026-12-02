@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { Logo } from "@/components/ui";
-import { BOOK_CONTENT, BOOK_SLUGS } from "@/content/books";
+import { BOOK_CONTENT, BOOK_SLUGS, LIVE_BOOKS } from "@/content/books";
 import { getCurrentUser } from "@/lib/auth";
 import { getT } from "@/lib/i18n/server";
 
@@ -186,6 +186,11 @@ export default async function Home() {
                     units: units.length,
                   })}
                 </div>
+                {!LIVE_BOOKS.includes(slug) && (
+                  <div className="mt-2 text-sm font-bold" style={{ color: "var(--brand)" }}>
+                    {t("landing.siteSoon")}
+                  </div>
+                )}
               </li>
             );
           })}
