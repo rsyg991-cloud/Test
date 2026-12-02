@@ -153,7 +153,7 @@
   <div class="gbox">
     <div class="eyebrow">Grammar for speaking</div>
     <h3>{{ u.grammar.title }}</h3>
-    {% if ARS %}<p class="ar" lang="ar" style="margin:0">{{ u.grammar.ar }}</p>{% endif %}
+    {% if ARS %}<p class="ar" lang="ar" style="margin:0">{{ u.grammar.ar }}</p>{% elif u.grammar.en %}<p style="margin:0;font-size:10.5pt">{{ u.grammar.en }}</p>{% endif %}
     <table class="gt">{% for k, f, e in u.grammar.rows %}<tr><td class="k">{{ k }}</td><td class="f">{{ f }}</td><td>{{ e }}</td></tr>{% endfor %}</table>
   </div>
   <div class="ex" style="margin-top:4mm">

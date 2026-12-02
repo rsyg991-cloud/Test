@@ -53,6 +53,7 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `content/book1.py` | Book 1 content: 12 units (words, word partners, grammar, say-it sentences, dialog, talk, 60-second challenge) |
 | `content/book2.py` | Book 2 content, same format: 12 units of about 66 words, following the platform's Stage 2 topics |
 | `content/book3.py` | Book 3 content: 12 units of about 74 words, Stage 3 topics, `arabic="summary"`, plus `speaking` (IELTS Parts 1–3) |
+| `content/book4.py` | Book 4 content: 12 units of about 66 words, Stage 4 topics, `arabic="none"`, English grammar notes (`grammar.en`) |
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
@@ -70,16 +71,17 @@ The logo comes from the site (`public/brand/`).
 | 1 · First steps | A0 → A1 | 812 (481 new) | Done (77 pages) |
 | 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (93 pages) |
 | 3 · Ready for IELTS | A2 → B1 | 2,483 (882 new) | Done (104 pages) |
-| 4 · Foundation | B1 → B1+ | ~3,300 | Not started |
+| 4 · Foundation | B1 → B1+ | 3,278 (795 new) | Done (104 pages) |
 | 5 · Development | B1+ → B2 | ~4,500 | Not started |
 | 6 · Advanced | B2 → C1 | ~5,500 + Academic Word List | Not started |
 | 7 · Exam Mastery | C1 | ~6,500 | Not started |
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Next task:** Book 4 (B1 → B1+, "Foundation") as `content/book4.py`, same format as
-`book3.py` (with `speaking` in every unit), about 800 new words, `arabic="none"`: only word
-meanings stay in Arabic, so say, dialog and talk lines carry "-" in the Arabic field. Books 3–7
+**Next task:** Book 5 (B1+ → B2, "Development") as `content/book5.py`, same format as
+`book4.py`, about 1,200 new words (12 units of about 100: units get a fourth word page on their
+own). `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk carry "-"
+in the Arabic field and each grammar box has an English note in `en`. Books 3–7
 print an IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the examiner
 asks, then pauses for the answer).
 

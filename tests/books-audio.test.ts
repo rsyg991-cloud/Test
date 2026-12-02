@@ -13,6 +13,7 @@ const EXPECTED: Record<string, string[]> = {
   b2: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4].map((k) => `${u + 1}.${k}`)).flat(),
   // From Book 3 on, each unit also has an IELTS speaking page (<unit>.5).
   b3: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
+  b4: Array.from({ length: 12 }, (_, u) => [1, 2, 3, 4, 5].map((k) => `${u + 1}.${k}`)).flat(),
 };
 
 describe("book audio", () => {
