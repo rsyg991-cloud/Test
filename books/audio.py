@@ -120,20 +120,41 @@ def script_hash(track):
 
 
 def record(voice, track):
+    """The track's audio, and where each line starts and ends (its first time, in seconds)."""
     import numpy as np
     from tts import silence
     chunks = [silence(0.4)]
+    pos = len(chunks[0])
+    marks = []
     for i, (_, segs) in enumerate(track["sections"]):
         if i:
             chunks.append(silence(1.2))
+            pos += len(chunks[-1])
         for s in segs:
             line = voice.say(s["text"], s["voice"])
             dur = len(line) / 24000
+            marks.append((round(pos / 24000, 2), round((pos + len(line)) / 24000, 2)))
             for r in range(s["repeat"]):
                 chunks.append(line)
                 last = r == s["repeat"] - 1
                 chunks.append(silence(0.8 if not last else (s["pause"] if s["pause"] is not None else max(1.4, 1.1 * dur))))
-    return np.concatenate(chunks)
+                pos += len(line) + len(chunks[-1])
+    return np.concatenate(chunks), marks
+
+
+def sections(track, marks):
+    """The page's script, with each line's start and end when they are known."""
+    out, k = [], 0
+    for hd, segs in track["sections"]:
+        lines = []
+        for s in segs:
+            line = dict(speaker=s["speaker"], text=s["text"], repeat=s["repeat"])
+            if k < len(marks) and marks[k][0] is not None:
+                line["start"], line["end"] = marks[k]
+            lines.append(line)
+            k += 1
+        out.append(dict(heading=hd, lines=lines))
+    return out
 
 
 def main():
@@ -161,11 +182,15 @@ def main():
             prev = old.get(t["id"], {})
             duration = prev.get("duration")
             todo = not args.json_only and (args.only in (None, t["id"])) and (args.force or prev.get("hash") != h or not dest.exists())
+            # Line timings (the site plays one line on its own): new ones when recorded, else the old ones
+            # while the script is unchanged (books/timings.py fills them for older recordings).
+            old_lines = [l for sec in prev.get("sections", []) for l in sec["lines"]]
+            marks = [(l.get("start"), l.get("end")) for l in old_lines] if prev.get("hash") == h else []
             if todo:
                 if voice is None:
                     from tts import Voice
                     voice = Voice(args.model, speed=0.9)
-                audio = record(voice, t)
+                audio, marks = record(voice, t)
                 from tts import write_mp3
                 write_mp3(audio, dest)
                 duration = round(len(audio) / 24000, 1)
@@ -173,8 +198,7 @@ def main():
             elif prev.get("hash") != h and not (args.json_only and args.accept and dest.exists()):
                 h = prev.get("hash")  # not recorded again: keep the old hash so the next run records it
             out.append(dict(id=t["id"], title=t["title"], titleAr=t["titleAr"], src=src, duration=duration, hash=h,
-                            sections=[dict(heading=hd, lines=[dict(speaker=s["speaker"], text=s["text"], repeat=s["repeat"]) for s in segs])
-                                      for hd, segs in t["sections"]]))
+                            sections=sections(t, marks)))
         book = mod.BOOK
         data = dict(book=dict(slug=slug, level=book["level"], title=book["title"], titleAr=book["title_ar"],
                               n=book.get("n")), tracks=out)

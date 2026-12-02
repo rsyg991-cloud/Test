@@ -21,132 +21,184 @@
       {
        "speaker": null,
        "text": "A.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.31,
+       "end": 0.84
       },
       {
        "speaker": null,
        "text": "B.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 1.67,
+       "end": 2.39
       },
       {
        "speaker": null,
        "text": "C.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 3.37,
+       "end": 4.11
       },
       {
        "speaker": null,
        "text": "D.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 5.06,
+       "end": 5.78
       },
       {
        "speaker": null,
        "text": "E.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 6.77,
+       "end": 7.44
       },
       {
        "speaker": null,
        "text": "F.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 8.38,
+       "end": 9.1
       },
       {
        "speaker": null,
        "text": "G.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 10.07,
+       "end": 10.82
       },
       {
        "speaker": null,
        "text": "H.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 11.79,
+       "end": 12.47
       },
       {
        "speaker": null,
        "text": "I.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 13.43,
+       "end": 13.98
       },
       {
        "speaker": null,
        "text": "J.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.8,
+       "end": 15.52
       },
       {
        "speaker": null,
        "text": "K.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 16.47,
+       "end": 17.14
       },
       {
        "speaker": null,
        "text": "L.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 18.02,
+       "end": 18.73
       },
       {
        "speaker": null,
        "text": "M.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 19.62,
+       "end": 20.35
       },
       {
        "speaker": null,
        "text": "N.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 21.32,
+       "end": 22.04
       },
       {
        "speaker": null,
        "text": "O.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 23.06,
+       "end": 23.63
       },
       {
        "speaker": null,
        "text": "P.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 24.47,
+       "end": 25.21
       },
       {
        "speaker": null,
        "text": "Q.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 26.19,
+       "end": 26.99
       },
       {
        "speaker": null,
        "text": "R.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 27.9,
+       "end": 28.59
       },
       {
        "speaker": null,
        "text": "S.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 29.56,
+       "end": 30.3
       },
       {
        "speaker": null,
        "text": "T.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 31.31,
+       "end": 32.07
       },
       {
        "speaker": null,
        "text": "U.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 33.03,
+       "end": 33.74
       },
       {
        "speaker": null,
        "text": "V.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 34.71,
+       "end": 35.43
       },
       {
        "speaker": null,
        "text": "W.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 36.43,
+       "end": 37.34
       },
       {
        "speaker": null,
        "text": "X.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 38.33,
+       "end": 39.07
       },
       {
        "speaker": null,
        "text": "Y.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 40.04,
+       "end": 40.77
       },
       {
        "speaker": null,
        "text": "Z.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 41.73,
+       "end": 42.45
       }
      ]
     }
@@ -166,22 +218,30 @@
       {
        "speaker": null,
        "text": "A.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.31,
+       "end": 0.84
       },
       {
        "speaker": null,
        "text": "apple",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.67,
+       "end": 2.49
       },
       {
        "speaker": null,
        "text": "ant",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.58,
+       "end": 6.34
       },
       {
        "speaker": null,
        "text": "cake",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.25,
+       "end": 10.03
       }
      ]
     },
@@ -191,22 +251,30 @@
       {
        "speaker": null,
        "text": "B.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.25,
+       "end": 14.97
       },
       {
        "speaker": null,
        "text": "bus",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.94,
+       "end": 16.71
       },
       {
        "speaker": null,
        "text": "banana",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.72,
+       "end": 20.65
       },
       {
        "speaker": null,
        "text": "ball",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.71,
+       "end": 24.46
       }
      ]
     },
@@ -216,22 +284,30 @@
       {
        "speaker": null,
        "text": "C.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.57,
+       "end": 29.3
       },
       {
        "speaker": null,
        "text": "cat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.26,
+       "end": 31.0
       },
       {
        "speaker": null,
        "text": "car",
-       "repeat": 2
+       "repeat": 2,
+       "start": 33.87,
+       "end": 34.59
       },
       {
        "speaker": null,
        "text": "city",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.44,
+       "end": 38.27
       }
      ]
     }
@@ -251,22 +327,30 @@
       {
        "speaker": null,
        "text": "D.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.27,
+       "end": 0.99
       },
       {
        "speaker": null,
        "text": "dog",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.96,
+       "end": 2.73
       },
       {
        "speaker": null,
        "text": "door",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.73,
+       "end": 6.49
       },
       {
        "speaker": null,
        "text": "duck",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.36,
+       "end": 10.11
       }
      ]
     },
@@ -276,22 +360,30 @@
       {
        "speaker": null,
        "text": "E.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.26,
+       "end": 14.93
       },
       {
        "speaker": null,
        "text": "egg",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.85,
+       "end": 16.57
       },
       {
        "speaker": null,
        "text": "elephant",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.48,
+       "end": 20.4
       },
       {
        "speaker": null,
        "text": "envelope",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.64,
+       "end": 24.55
       }
      ]
     },
@@ -301,22 +393,30 @@
       {
        "speaker": null,
        "text": "F.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.83,
+       "end": 29.54
       },
       {
        "speaker": null,
        "text": "fish",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.52,
+       "end": 31.3
       },
       {
        "speaker": null,
        "text": "fire",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.4,
+       "end": 35.19
       },
       {
        "speaker": null,
        "text": "fork",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.3,
+       "end": 39.1
       }
      ]
     }
@@ -336,22 +436,30 @@
       {
        "speaker": null,
        "text": "G.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.27,
+       "end": 1.02
       },
       {
        "speaker": null,
        "text": "girl",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.99,
+       "end": 2.62
       },
       {
        "speaker": null,
        "text": "goat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.11,
+       "end": 5.89
       },
       {
        "speaker": null,
        "text": "gift",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.87,
+       "end": 9.69
       }
      ]
     },
@@ -361,22 +469,30 @@
       {
        "speaker": null,
        "text": "H.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 13.89,
+       "end": 14.57
       },
       {
        "speaker": null,
        "text": "house",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.48,
+       "end": 16.28
       },
       {
        "speaker": null,
        "text": "horse",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.38,
+       "end": 20.2
       },
       {
        "speaker": null,
        "text": "hat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.3,
+       "end": 24.01
       }
      ]
     },
@@ -386,22 +502,30 @@
       {
        "speaker": null,
        "text": "I.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.11,
+       "end": 28.66
       },
       {
        "speaker": null,
        "text": "insect",
-       "repeat": 2
+       "repeat": 2,
+       "start": 29.48,
+       "end": 30.42
       },
       {
        "speaker": null,
        "text": "ill",
-       "repeat": 2
+       "repeat": 2,
+       "start": 33.52,
+       "end": 34.25
       },
       {
        "speaker": null,
        "text": "ice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.04,
+       "end": 37.8
       }
      ]
     }
@@ -421,22 +545,30 @@
       {
        "speaker": null,
        "text": "J.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.27,
+       "end": 0.99
       },
       {
        "speaker": null,
        "text": "juice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.94,
+       "end": 2.73
       },
       {
        "speaker": null,
        "text": "jacket",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.85,
+       "end": 6.72
       },
       {
        "speaker": null,
        "text": "jeans",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.66,
+       "end": 10.52
       }
      ]
     },
@@ -446,22 +578,30 @@
       {
        "speaker": null,
        "text": "K.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.82,
+       "end": 15.48
       },
       {
        "speaker": null,
        "text": "key",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.36,
+       "end": 17.09
       },
       {
        "speaker": null,
        "text": "kite",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.89,
+       "end": 20.65
       },
       {
        "speaker": null,
        "text": "king",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.64,
+       "end": 24.42
       }
      ]
     },
@@ -471,22 +611,30 @@
       {
        "speaker": null,
        "text": "L.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.61,
+       "end": 29.31
       },
       {
        "speaker": null,
        "text": "lion",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.2,
+       "end": 31.02
       },
       {
        "speaker": null,
        "text": "lemon",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.15,
+       "end": 34.98
       },
       {
        "speaker": null,
        "text": "leg",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.06,
+       "end": 38.81
       }
      ]
     }
@@ -506,22 +654,30 @@
       {
        "speaker": null,
        "text": "M.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.29,
+       "end": 1.01
       },
       {
        "speaker": null,
        "text": "moon",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.97,
+       "end": 2.74
       },
       {
        "speaker": null,
        "text": "milk",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.81,
+       "end": 6.61
       },
       {
        "speaker": null,
        "text": "man",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.62,
+       "end": 10.39
       }
      ]
     },
@@ -531,22 +687,30 @@
       {
        "speaker": null,
        "text": "N.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.52,
+       "end": 15.24
       },
       {
        "speaker": null,
        "text": "nose",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.23,
+       "end": 17.12
       },
       {
        "speaker": null,
        "text": "nut",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.26,
+       "end": 21.01
       },
       {
        "speaker": null,
        "text": "notebook",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.95,
+       "end": 24.89
       }
      ]
     },
@@ -556,22 +720,30 @@
       {
        "speaker": null,
        "text": "O.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 29.27,
+       "end": 29.82
       },
       {
        "speaker": null,
        "text": "octopus",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.67,
+       "end": 31.67
       },
       {
        "speaker": null,
        "text": "orange",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.78,
+       "end": 35.62
       },
       {
        "speaker": null,
        "text": "old",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.56,
+       "end": 39.35
       }
      ]
     }
@@ -591,22 +763,30 @@
       {
        "speaker": null,
        "text": "P.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.29,
+       "end": 1.04
       },
       {
        "speaker": null,
        "text": "pen",
-       "repeat": 2
+       "repeat": 2,
+       "start": 2.03,
+       "end": 2.77
       },
       {
        "speaker": null,
        "text": "pear",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.72,
+       "end": 6.46
       },
       {
        "speaker": null,
        "text": "pizza",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.43,
+       "end": 10.36
       }
      ]
     },
@@ -616,22 +796,30 @@
       {
        "speaker": null,
        "text": "Q.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.6,
+       "end": 15.38
       },
       {
        "speaker": null,
        "text": "queen",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.31,
+       "end": 17.11
       },
       {
        "speaker": null,
        "text": "question",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.22,
+       "end": 21.13
       },
       {
        "speaker": null,
        "text": "quiet",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.13,
+       "end": 24.95
       }
      ]
     },
@@ -641,22 +829,30 @@
       {
        "speaker": null,
        "text": "R.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 29.19,
+       "end": 29.87
       },
       {
        "speaker": null,
        "text": "rain",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.84,
+       "end": 31.62
       },
       {
        "speaker": null,
        "text": "rabbit",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.64,
+       "end": 35.49
       },
       {
        "speaker": null,
        "text": "ring",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.57,
+       "end": 39.33
       }
      ]
     }
@@ -676,22 +872,30 @@
       {
        "speaker": null,
        "text": "S.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.27,
+       "end": 1.02
       },
       {
        "speaker": null,
        "text": "sun",
-       "repeat": 2
+       "repeat": 2,
+       "start": 2.01,
+       "end": 2.81
       },
       {
        "speaker": null,
        "text": "star",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.81,
+       "end": 6.61
       },
       {
        "speaker": null,
        "text": "sock",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.63,
+       "end": 10.44
       }
      ]
     },
@@ -701,22 +905,30 @@
       {
        "speaker": null,
        "text": "T.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.69,
+       "end": 15.44
       },
       {
        "speaker": null,
        "text": "tree",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.38,
+       "end": 17.16
       },
       {
        "speaker": null,
        "text": "tea",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.13,
+       "end": 20.88
       },
       {
        "speaker": null,
        "text": "tiger",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.74,
+       "end": 24.59
       }
      ]
     },
@@ -726,22 +938,30 @@
       {
        "speaker": null,
        "text": "U.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.94,
+       "end": 29.66
       },
       {
        "speaker": null,
        "text": "umbrella",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.61,
+       "end": 31.55
       },
       {
        "speaker": null,
        "text": "up",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.61,
+       "end": 35.29
       },
       {
        "speaker": null,
        "text": "unicorn",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.03,
+       "end": 39.03
       }
      ]
     }
@@ -761,22 +981,30 @@
       {
        "speaker": null,
        "text": "V.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.29,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "van",
-       "repeat": 2
+       "repeat": 2,
+       "start": 2.0,
+       "end": 2.76
       },
       {
        "speaker": null,
        "text": "violin",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.69,
+       "end": 6.59
       },
       {
        "speaker": null,
        "text": "vest",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.78,
+       "end": 10.6
       }
      ]
     },
@@ -786,22 +1014,30 @@
       {
        "speaker": null,
        "text": "W.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.51,
+       "end": 15.41
       },
       {
        "speaker": null,
        "text": "water",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.39,
+       "end": 17.21
       },
       {
        "speaker": null,
        "text": "watch",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.26,
+       "end": 21.08
       },
       {
        "speaker": null,
        "text": "window",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.21,
+       "end": 25.14
       }
      ]
     },
@@ -811,22 +1047,30 @@
       {
        "speaker": null,
        "text": "X.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 29.41,
+       "end": 30.14
       },
       {
        "speaker": null,
        "text": "box",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.13,
+       "end": 31.94
       },
       {
        "speaker": null,
        "text": "fox",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.96,
+       "end": 35.78
       },
       {
        "speaker": null,
        "text": "taxi",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.86,
+       "end": 39.79
       }
      ]
     }
@@ -846,22 +1090,30 @@
       {
        "speaker": null,
        "text": "Y.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.27,
+       "end": 1.0
       },
       {
        "speaker": null,
        "text": "yellow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 1.96,
+       "end": 2.84
       },
       {
        "speaker": null,
        "text": "yo-yo",
-       "repeat": 2
+       "repeat": 2,
+       "start": 5.79,
+       "end": 6.61
       },
       {
        "speaker": null,
        "text": "yawn",
-       "repeat": 2
+       "repeat": 2,
+       "start": 9.6,
+       "end": 10.39
       }
      ]
     },
@@ -871,22 +1123,30 @@
       {
        "speaker": null,
        "text": "Z.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.59,
+       "end": 15.31
       },
       {
        "speaker": null,
        "text": "zebra",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.26,
+       "end": 17.16
       },
       {
        "speaker": null,
        "text": "zero",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.31,
+       "end": 21.18
       },
       {
        "speaker": null,
        "text": "zip",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.47,
+       "end": 25.21
       }
      ]
     }
@@ -906,107 +1166,149 @@
       {
        "speaker": null,
        "text": "zero",
-       "repeat": 1
+       "repeat": 1,
+       "start": 0.29,
+       "end": 1.16
       },
       {
        "speaker": null,
        "text": "one",
-       "repeat": 1
+       "repeat": 1,
+       "start": 2.47,
+       "end": 3.24
       },
       {
        "speaker": null,
        "text": "two",
-       "repeat": 1
+       "repeat": 1,
+       "start": 4.41,
+       "end": 5.15
       },
       {
        "speaker": null,
        "text": "three",
-       "repeat": 1
+       "repeat": 1,
+       "start": 6.3,
+       "end": 7.07
       },
       {
        "speaker": null,
        "text": "four",
-       "repeat": 1
+       "repeat": 1,
+       "start": 8.31,
+       "end": 9.06
       },
       {
        "speaker": null,
        "text": "five",
-       "repeat": 1
+       "repeat": 1,
+       "start": 10.26,
+       "end": 11.09
       },
       {
        "speaker": null,
        "text": "six",
-       "repeat": 1
+       "repeat": 1,
+       "start": 12.31,
+       "end": 13.09
       },
       {
        "speaker": null,
        "text": "seven",
-       "repeat": 1
+       "repeat": 1,
+       "start": 14.32,
+       "end": 15.15
       },
       {
        "speaker": null,
        "text": "eight",
-       "repeat": 1
+       "repeat": 1,
+       "start": 16.36,
+       "end": 17.1
       },
       {
        "speaker": null,
        "text": "nine",
-       "repeat": 1
+       "repeat": 1,
+       "start": 18.27,
+       "end": 19.16
       },
       {
        "speaker": null,
        "text": "ten",
-       "repeat": 1
+       "repeat": 1,
+       "start": 20.31,
+       "end": 21.06
       },
       {
        "speaker": null,
        "text": "eleven",
-       "repeat": 1
+       "repeat": 1,
+       "start": 22.26,
+       "end": 23.13
       },
       {
        "speaker": null,
        "text": "twelve",
-       "repeat": 1
+       "repeat": 1,
+       "start": 24.4,
+       "end": 25.25
       },
       {
        "speaker": null,
        "text": "thirteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 26.49,
+       "end": 27.5
       },
       {
        "speaker": null,
        "text": "fourteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 28.61,
+       "end": 29.6
       },
       {
        "speaker": null,
        "text": "fifteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 30.69,
+       "end": 31.67
       },
       {
        "speaker": null,
        "text": "sixteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 32.91,
+       "end": 33.94
       },
       {
        "speaker": null,
        "text": "seventeen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 35.18,
+       "end": 36.27
       },
       {
        "speaker": null,
        "text": "eighteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 37.4,
+       "end": 38.34
       },
       {
        "speaker": null,
        "text": "nineteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 39.57,
+       "end": 40.57
       },
       {
        "speaker": null,
        "text": "twenty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 41.71,
+       "end": 42.66
       }
      ]
     },
@@ -1016,42 +1318,58 @@
       {
        "speaker": null,
        "text": "thirty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 45.02,
+       "end": 45.87
       },
       {
        "speaker": null,
        "text": "forty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 46.98,
+       "end": 47.86
       },
       {
        "speaker": null,
        "text": "fifty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 48.96,
+       "end": 49.87
       },
       {
        "speaker": null,
        "text": "sixty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 50.94,
+       "end": 51.9
       },
       {
        "speaker": null,
        "text": "seventy",
-       "repeat": 1
+       "repeat": 1,
+       "start": 53.08,
+       "end": 54.05
       },
       {
        "speaker": null,
        "text": "eighty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 55.3,
+       "end": 56.11
       },
       {
        "speaker": null,
        "text": "ninety",
-       "repeat": 1
+       "repeat": 1,
+       "start": 57.31,
+       "end": 58.18
       },
       {
        "speaker": null,
        "text": "one hundred",
-       "repeat": 1
+       "repeat": 1,
+       "start": 59.38,
+       "end": 60.46
       }
      ]
     },
@@ -1061,42 +1379,58 @@
       {
        "speaker": null,
        "text": "seven",
-       "repeat": 1
+       "repeat": 1,
+       "start": 62.77,
+       "end": 63.6
       },
       {
        "speaker": null,
        "text": "twelve",
-       "repeat": 1
+       "repeat": 1,
+       "start": 65.22,
+       "end": 66.07
       },
       {
        "speaker": null,
        "text": "fifteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 67.7,
+       "end": 68.69
       },
       {
        "speaker": null,
        "text": "eighteen",
-       "repeat": 1
+       "repeat": 1,
+       "start": 70.31,
+       "end": 71.24
       },
       {
        "speaker": null,
        "text": "twenty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 72.87,
+       "end": 73.82
       },
       {
        "speaker": null,
        "text": "thirty-four",
-       "repeat": 1
+       "repeat": 1,
+       "start": 75.39,
+       "end": 76.38
       },
       {
        "speaker": null,
        "text": "fifty",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.96,
+       "end": 78.88
       },
       {
        "speaker": null,
        "text": "ninety-nine",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.33,
+       "end": 81.35
       }
      ]
     }
@@ -1116,62 +1450,86 @@
       {
        "speaker": null,
        "text": "red",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.29,
+       "end": 0.97
       },
       {
        "speaker": null,
        "text": "blue",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.75,
+       "end": 4.51
       },
       {
        "speaker": null,
        "text": "green",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.4,
+       "end": 8.24
       },
       {
        "speaker": null,
        "text": "yellow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.36,
+       "end": 12.23
       },
       {
        "speaker": null,
        "text": "orange",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.19,
+       "end": 16.02
       },
       {
        "speaker": null,
        "text": "purple",
-       "repeat": 2
+       "repeat": 2,
+       "start": 18.96,
+       "end": 19.81
       },
       {
        "speaker": null,
        "text": "pink",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.78,
+       "end": 23.54
       },
       {
        "speaker": null,
        "text": "brown",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.55,
+       "end": 27.38
       },
       {
        "speaker": null,
        "text": "black",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.46,
+       "end": 31.25
       },
       {
        "speaker": null,
        "text": "white",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.26,
+       "end": 35.03
       },
       {
        "speaker": null,
        "text": "gray",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.03,
+       "end": 38.81
       },
       {
        "speaker": null,
        "text": "gold",
-       "repeat": 2
+       "repeat": 2,
+       "start": 41.8,
+       "end": 42.62
       }
      ]
     },
@@ -1181,22 +1539,30 @@
       {
        "speaker": null,
        "text": "a red car",
-       "repeat": 2
+       "repeat": 2,
+       "start": 46.88,
+       "end": 47.92
       },
       {
        "speaker": null,
        "text": "a white shirt",
-       "repeat": 2
+       "repeat": 2,
+       "start": 51.21,
+       "end": 52.31
       },
       {
        "speaker": null,
        "text": "dark blue",
-       "repeat": 2
+       "repeat": 2,
+       "start": 55.49,
+       "end": 56.5
       },
       {
        "speaker": null,
        "text": "light green",
-       "repeat": 2
+       "repeat": 2,
+       "start": 59.66,
+       "end": 60.71
       }
      ]
     },
@@ -1206,22 +1572,30 @@
       {
        "speaker": null,
        "text": "It's red.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 65.02,
+       "end": 65.97
       },
       {
        "speaker": null,
        "text": "What color is it?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 67.32,
+       "end": 68.63
       },
       {
        "speaker": null,
        "text": "My car is white.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 69.91,
+       "end": 71.24
       },
       {
        "speaker": null,
        "text": "I like blue.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 72.5,
+       "end": 73.58
       }
      ]
     },
@@ -1231,22 +1605,30 @@
       {
        "speaker": "A",
        "text": "What color is your car?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 76.12,
+       "end": 77.53
       },
       {
        "speaker": "B",
        "text": "It's white. And yours?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.94,
+       "end": 79.57
       },
       {
        "speaker": "A",
        "text": "My car is blue.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.0,
+       "end": 81.22
       },
       {
        "speaker": "B",
        "text": "Nice!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.56,
+       "end": 82.45
       }
      ]
     }
@@ -1266,62 +1648,86 @@
       {
        "speaker": null,
        "text": "family",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.14
       },
       {
        "speaker": null,
        "text": "mother",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.32,
+       "end": 5.08
       },
       {
        "speaker": null,
        "text": "father",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.97,
+       "end": 8.78
       },
       {
        "speaker": null,
        "text": "brother",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.84,
+       "end": 12.6
       },
       {
        "speaker": null,
        "text": "sister",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.26,
+       "end": 16.15
       },
       {
        "speaker": null,
        "text": "baby",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.21,
+       "end": 20.03
       },
       {
        "speaker": null,
        "text": "grandmother",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.04,
+       "end": 24.05
       },
       {
        "speaker": null,
        "text": "grandfather",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.24,
+       "end": 28.28
       },
       {
        "speaker": null,
        "text": "child",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.44,
+       "end": 32.27
       },
       {
        "speaker": null,
        "text": "parents",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.39,
+       "end": 36.28
       },
       {
        "speaker": null,
        "text": "husband / wife",
-       "repeat": 2
+       "repeat": 2,
+       "start": 39.53,
+       "end": 41.08
       },
       {
        "speaker": null,
        "text": "friend",
-       "repeat": 2
+       "repeat": 2,
+       "start": 44.67,
+       "end": 45.52
       }
      ]
     },
@@ -1331,22 +1737,30 @@
       {
        "speaker": null,
        "text": "my big family",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.83,
+       "end": 51.03
       },
       {
        "speaker": null,
        "text": "my little brother",
-       "repeat": 2
+       "repeat": 2,
+       "start": 54.27,
+       "end": 55.45
       },
       {
        "speaker": null,
        "text": "my older sister",
-       "repeat": 2
+       "repeat": 2,
+       "start": 58.72,
+       "end": 60.02
       },
       {
        "speaker": null,
        "text": "visit my parents",
-       "repeat": 2
+       "repeat": 2,
+       "start": 63.35,
+       "end": 64.68
       }
      ]
     },
@@ -1356,22 +1770,30 @@
       {
        "speaker": null,
        "text": "This is my mother.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 69.04,
+       "end": 70.43
       },
       {
        "speaker": null,
        "text": "I have two brothers.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.73,
+       "end": 73.18
       },
       {
        "speaker": null,
        "text": "Do you have a sister?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 74.63,
+       "end": 76.0
       },
       {
        "speaker": null,
        "text": "He's my friend.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.34,
+       "end": 78.55
       }
      ]
     },
@@ -1381,22 +1803,30 @@
       {
        "speaker": "A",
        "text": "Do you have brothers?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.08,
+       "end": 82.38
       },
       {
        "speaker": "B",
        "text": "Yes, I have two brothers and one sister.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.85,
+       "end": 85.6
       },
       {
        "speaker": "A",
        "text": "What's your mother's name?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 85.94,
+       "end": 87.3
       },
       {
        "speaker": "B",
        "text": "Her name is Fatima.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 87.79,
+       "end": 89.41
       }
      ]
     }
@@ -1416,62 +1846,86 @@
       {
        "speaker": null,
        "text": "face",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.09
       },
       {
        "speaker": null,
        "text": "eye",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.29,
+       "end": 4.83
       },
       {
        "speaker": null,
        "text": "ear",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.29,
+       "end": 8.0
       },
       {
        "speaker": null,
        "text": "nose",
-       "repeat": 2
+       "repeat": 2,
+       "start": 10.9,
+       "end": 11.78
       },
       {
        "speaker": null,
        "text": "mouth",
-       "repeat": 2
+       "repeat": 2,
+       "start": 14.93,
+       "end": 15.71
       },
       {
        "speaker": null,
        "text": "tooth / teeth",
-       "repeat": 2
+       "repeat": 2,
+       "start": 18.66,
+       "end": 19.98
       },
       {
        "speaker": null,
        "text": "hair",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.16,
+       "end": 23.88
       },
       {
        "speaker": null,
        "text": "hand",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.82,
+       "end": 27.6
       },
       {
        "speaker": null,
        "text": "arm",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.65,
+       "end": 31.38
       },
       {
        "speaker": null,
        "text": "leg",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.41,
+       "end": 35.16
       },
       {
        "speaker": null,
        "text": "foot / feet",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.2,
+       "end": 39.5
       },
       {
        "speaker": null,
        "text": "heart",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.75,
+       "end": 43.51
       }
      ]
     },
@@ -1481,22 +1935,30 @@
       {
        "speaker": null,
        "text": "brush your teeth",
-       "repeat": 2
+       "repeat": 2,
+       "start": 47.65,
+       "end": 48.87
       },
       {
        "speaker": null,
        "text": "wash your face",
-       "repeat": 2
+       "repeat": 2,
+       "start": 51.97,
+       "end": 53.17
       },
       {
        "speaker": null,
        "text": "long hair",
-       "repeat": 2
+       "repeat": 2,
+       "start": 56.21,
+       "end": 57.2
       },
       {
        "speaker": null,
        "text": "a broken arm",
-       "repeat": 2
+       "repeat": 2,
+       "start": 60.43,
+       "end": 61.62
       }
      ]
     },
@@ -1506,22 +1968,30 @@
       {
        "speaker": null,
        "text": "My head hurts.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 66.23,
+       "end": 67.42
       },
       {
        "speaker": null,
        "text": "I have black hair.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 68.74,
+       "end": 70.11
       },
       {
        "speaker": null,
        "text": "Wash your hands.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.42,
+       "end": 72.62
       },
       {
        "speaker": null,
        "text": "Touch your nose.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 73.94,
+       "end": 75.05
       }
      ]
     },
@@ -1531,22 +2001,30 @@
       {
        "speaker": "A",
        "text": "Are you OK?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.6,
+       "end": 78.66
       },
       {
        "speaker": "B",
        "text": "No, my head hurts.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.06,
+       "end": 80.49
       },
       {
        "speaker": "A",
        "text": "Drink some water and sleep.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.97,
+       "end": 82.55
       },
       {
        "speaker": "B",
        "text": "Thank you.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 83.04,
+       "end": 84.12
       }
      ]
     }
@@ -1566,62 +2044,86 @@
       {
        "speaker": null,
        "text": "shirt",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.06
       },
       {
        "speaker": null,
        "text": "dress",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.06,
+       "end": 4.86
       },
       {
        "speaker": null,
        "text": "jeans",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.91,
+       "end": 8.77
       },
       {
        "speaker": null,
        "text": "jacket",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.87,
+       "end": 12.74
       },
       {
        "speaker": null,
        "text": "shoes",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.68,
+       "end": 16.56
       },
       {
        "speaker": null,
        "text": "socks",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.72,
+       "end": 20.54
       },
       {
        "speaker": null,
        "text": "cap",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.64,
+       "end": 24.38
       },
       {
        "speaker": null,
        "text": "scarf",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.29,
+       "end": 28.14
       },
       {
        "speaker": null,
        "text": "gloves",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.23,
+       "end": 32.1
       },
       {
        "speaker": null,
        "text": "glasses",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.28,
+       "end": 36.28
       },
       {
        "speaker": null,
        "text": "bag",
-       "repeat": 2
+       "repeat": 2,
+       "start": 39.38,
+       "end": 40.16
       },
       {
        "speaker": null,
        "text": "watch",
-       "repeat": 2
+       "repeat": 2,
+       "start": 43.21,
+       "end": 44.03
       }
      ]
     },
@@ -1631,22 +2133,30 @@
       {
        "speaker": null,
        "text": "put on your shoes",
-       "repeat": 2
+       "repeat": 2,
+       "start": 48.37,
+       "end": 49.65
       },
       {
        "speaker": null,
        "text": "take off your jacket",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.96,
+       "end": 54.35
       },
       {
        "speaker": null,
        "text": "a new dress",
-       "repeat": 2
+       "repeat": 2,
+       "start": 57.72,
+       "end": 58.78
       },
       {
        "speaker": null,
        "text": "a pair of socks",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.15,
+       "end": 63.39
       }
      ]
     },
@@ -1656,22 +2166,30 @@
       {
        "speaker": null,
        "text": "I'm wearing a jacket.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 67.95,
+       "end": 69.4
       },
       {
        "speaker": null,
        "text": "I need new shoes.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 70.8,
+       "end": 72.14
       },
       {
        "speaker": null,
        "text": "How much is this shirt?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 73.47,
+       "end": 74.96
       },
       {
        "speaker": null,
        "text": "Is it my size?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 76.37,
+       "end": 77.6
       }
      ]
     },
@@ -1681,22 +2199,30 @@
       {
        "speaker": "A",
        "text": "How much is this jacket?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.12,
+       "end": 81.67
       },
       {
        "speaker": "B",
        "text": "It's 150 riyals.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.19,
+       "end": 84.41
       },
       {
        "speaker": "A",
        "text": "Do you have a small size?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.88,
+       "end": 86.36
       },
       {
        "speaker": "B",
        "text": "Yes, here you are.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 86.88,
+       "end": 88.22
       }
      ]
     }
@@ -1716,82 +2242,114 @@
       {
        "speaker": null,
        "text": "bread",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.29,
+       "end": 0.97
       },
       {
        "speaker": null,
        "text": "rice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.59,
+       "end": 4.4
       },
       {
        "speaker": null,
        "text": "egg",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.53,
+       "end": 8.25
       },
       {
        "speaker": null,
        "text": "cheese",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.14,
+       "end": 11.99
       },
       {
        "speaker": null,
        "text": "chicken",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.13,
+       "end": 16.01
       },
       {
        "speaker": null,
        "text": "meat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.18,
+       "end": 19.93
       },
       {
        "speaker": null,
        "text": "fish",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.94,
+       "end": 23.73
       },
       {
        "speaker": null,
        "text": "salad",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.8,
+       "end": 27.61
       },
       {
        "speaker": null,
        "text": "soup",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.64,
+       "end": 31.43
       },
       {
        "speaker": null,
        "text": "sandwich",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.38,
+       "end": 35.31
       },
       {
        "speaker": null,
        "text": "cake",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.57,
+       "end": 39.34
       },
       {
        "speaker": null,
        "text": "water",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.35,
+       "end": 43.17
       },
       {
        "speaker": null,
        "text": "coffee",
-       "repeat": 2
+       "repeat": 2,
+       "start": 46.23,
+       "end": 47.12
       },
       {
        "speaker": null,
        "text": "tea",
-       "repeat": 2
+       "repeat": 2,
+       "start": 50.17,
+       "end": 50.92
       },
       {
        "speaker": null,
        "text": "milk",
-       "repeat": 2
+       "repeat": 2,
+       "start": 53.79,
+       "end": 54.58
       },
       {
        "speaker": null,
        "text": "juice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 57.6,
+       "end": 58.39
       }
      ]
     },
@@ -1801,22 +2359,30 @@
       {
        "speaker": null,
        "text": "a cup of coffee",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.72,
+       "end": 63.97
       },
       {
        "speaker": null,
        "text": "a glass of water",
-       "repeat": 2
+       "repeat": 2,
+       "start": 67.26,
+       "end": 68.56
       },
       {
        "speaker": null,
        "text": "chicken and rice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 71.89,
+       "end": 73.13
       },
       {
        "speaker": null,
        "text": "have breakfast",
-       "repeat": 2
+       "repeat": 2,
+       "start": 76.47,
+       "end": 77.63
       }
      ]
     },
@@ -1826,22 +2392,30 @@
       {
        "speaker": null,
        "text": "I'm hungry.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.09,
+       "end": 83.13
       },
       {
        "speaker": null,
        "text": "Can I have a coffee, please?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.51,
+       "end": 86.27
       },
       {
        "speaker": null,
        "text": "I like chicken.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 87.92,
+       "end": 89.11
       },
       {
        "speaker": null,
        "text": "I don't like fish.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.5,
+       "end": 91.76
       }
      ]
     },
@@ -1851,22 +2425,30 @@
       {
        "speaker": "A",
        "text": "I'm hungry.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 94.26,
+       "end": 95.24
       },
       {
        "speaker": "B",
        "text": "Me too. Do you like chicken?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 95.72,
+       "end": 97.69
       },
       {
        "speaker": "A",
        "text": "Yes, I love chicken and rice.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 98.17,
+       "end": 100.22
       },
       {
        "speaker": "B",
        "text": "Let's go!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 100.71,
+       "end": 101.76
       }
      ]
     }
@@ -1886,72 +2468,100 @@
       {
        "speaker": null,
        "text": "apple",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.29,
+       "end": 1.1
       },
       {
        "speaker": null,
        "text": "banana",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.18,
+       "end": 5.11
       },
       {
        "speaker": null,
        "text": "orange",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.18,
+       "end": 9.02
       },
       {
        "speaker": null,
        "text": "grapes",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.95,
+       "end": 12.82
       },
       {
        "speaker": null,
        "text": "watermelon",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.94,
+       "end": 17.0
       },
       {
        "speaker": null,
        "text": "strawberry",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.32,
+       "end": 21.32
       },
       {
        "speaker": null,
        "text": "mango",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.61,
+       "end": 25.51
       },
       {
        "speaker": null,
        "text": "lemon",
-       "repeat": 2
+       "repeat": 2,
+       "start": 28.64,
+       "end": 29.47
       },
       {
        "speaker": null,
        "text": "tomato",
-       "repeat": 2
+       "repeat": 2,
+       "start": 32.55,
+       "end": 33.48
       },
       {
        "speaker": null,
        "text": "potato",
-       "repeat": 2
+       "repeat": 2,
+       "start": 36.4,
+       "end": 37.36
       },
       {
        "speaker": null,
        "text": "carrot",
-       "repeat": 2
+       "repeat": 2,
+       "start": 40.36,
+       "end": 41.18
       },
       {
        "speaker": null,
        "text": "onion",
-       "repeat": 2
+       "repeat": 2,
+       "start": 44.2,
+       "end": 45.02
       },
       {
        "speaker": null,
        "text": "cucumber",
-       "repeat": 2
+       "repeat": 2,
+       "start": 48.15,
+       "end": 49.11
       },
       {
        "speaker": null,
        "text": "pepper",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.22,
+       "end": 53.04
       }
      ]
     },
@@ -1961,22 +2571,30 @@
       {
        "speaker": null,
        "text": "a kilo of tomatoes",
-       "repeat": 2
+       "repeat": 2,
+       "start": 57.17,
+       "end": 58.73
       },
       {
        "speaker": null,
        "text": "fresh fruit",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.39,
+       "end": 63.46
       },
       {
        "speaker": null,
        "text": "orange juice",
-       "repeat": 2
+       "repeat": 2,
+       "start": 66.55,
+       "end": 67.66
       },
       {
        "speaker": null,
        "text": "a bunch of grapes",
-       "repeat": 2
+       "repeat": 2,
+       "start": 70.84,
+       "end": 72.18
       }
      ]
     },
@@ -1986,22 +2604,30 @@
       {
        "speaker": null,
        "text": "I want three apples.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 76.65,
+       "end": 78.12
       },
       {
        "speaker": null,
        "text": "Do you like grapes?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.53,
+       "end": 80.79
       },
       {
        "speaker": null,
        "text": "Bananas are yellow.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.07,
+       "end": 83.41
       },
       {
        "speaker": null,
        "text": "How much are the tomatoes?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.72,
+       "end": 86.42
       }
      ]
     },
@@ -2011,22 +2637,30 @@
       {
        "speaker": "A",
        "text": "Can I have three apples, please?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 89.13,
+       "end": 90.98
       },
       {
        "speaker": "B",
        "text": "Here you are. Anything else?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 91.5,
+       "end": 93.43
       },
       {
        "speaker": "A",
        "text": "Yes, one watermelon, please.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 93.96,
+       "end": 96.18
       },
       {
        "speaker": "B",
        "text": "That's 15 riyals.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 96.62,
+       "end": 98.44
       }
      ]
     }
@@ -2046,72 +2680,100 @@
       {
        "speaker": null,
        "text": "house",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.08
       },
       {
        "speaker": null,
        "text": "door",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.18,
+       "end": 4.93
       },
       {
        "speaker": null,
        "text": "window",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.8,
+       "end": 8.73
       },
       {
        "speaker": null,
        "text": "bed",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.8,
+       "end": 12.4
       },
       {
        "speaker": null,
        "text": "chair",
-       "repeat": 2
+       "repeat": 2,
+       "start": 14.87,
+       "end": 15.58
       },
       {
        "speaker": null,
        "text": "sofa",
-       "repeat": 2
+       "repeat": 2,
+       "start": 18.45,
+       "end": 19.35
       },
       {
        "speaker": null,
        "text": "light",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.43,
+       "end": 23.21
       },
       {
        "speaker": null,
        "text": "TV",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.18,
+       "end": 27.07
       },
       {
        "speaker": null,
        "text": "kitchen",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.17,
+       "end": 31.04
       },
       {
        "speaker": null,
        "text": "bathroom",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.28,
+       "end": 35.24
       },
       {
        "speaker": null,
        "text": "key",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.53,
+       "end": 39.25
       },
       {
        "speaker": null,
        "text": "mirror",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.05,
+       "end": 42.84
       },
       {
        "speaker": null,
        "text": "clock",
-       "repeat": 2
+       "repeat": 2,
+       "start": 45.87,
+       "end": 46.68
       },
       {
        "speaker": null,
        "text": "basket",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.71,
+       "end": 50.66
       }
      ]
     },
@@ -2121,22 +2783,30 @@
       {
        "speaker": null,
        "text": "open the door",
-       "repeat": 2
+       "repeat": 2,
+       "start": 55.11,
+       "end": 56.15
       },
       {
        "speaker": null,
        "text": "turn on the light",
-       "repeat": 2
+       "repeat": 2,
+       "start": 59.11,
+       "end": 60.28
       },
       {
        "speaker": null,
        "text": "watch TV",
-       "repeat": 2
+       "repeat": 2,
+       "start": 63.52,
+       "end": 64.57
       },
       {
        "speaker": null,
        "text": "go to bed",
-       "repeat": 2
+       "repeat": 2,
+       "start": 67.52,
+       "end": 68.55
       }
      ]
     },
@@ -2146,22 +2816,30 @@
       {
        "speaker": null,
        "text": "Where is the key?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 72.74,
+       "end": 73.95
       },
       {
        "speaker": null,
        "text": "There is a sofa in the room.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 75.29,
+       "end": 76.9
       },
       {
        "speaker": null,
        "text": "Close the door, please.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 78.54,
+       "end": 80.05
       },
       {
        "speaker": null,
        "text": "My bed is big.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.45,
+       "end": 82.71
       }
      ]
     },
@@ -2171,22 +2849,30 @@
       {
        "speaker": "A",
        "text": "Where is the key?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 85.2,
+       "end": 86.38
       },
       {
        "speaker": "B",
        "text": "It's in the kitchen.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 86.79,
+       "end": 88.24
       },
       {
        "speaker": "A",
        "text": "Thanks!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 88.73,
+       "end": 89.58
       },
       {
        "speaker": "B",
        "text": "No problem.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 89.93,
+       "end": 91.2
       }
      ]
     }
@@ -2206,72 +2892,100 @@
       {
        "speaker": null,
        "text": "book",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.29,
+       "end": 1.02
       },
       {
        "speaker": null,
        "text": "notebook",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.89,
+       "end": 4.82
       },
       {
        "speaker": null,
        "text": "pen",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.97,
+       "end": 8.71
       },
       {
        "speaker": null,
        "text": "pencil",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.66,
+       "end": 12.5
       },
       {
        "speaker": null,
        "text": "backpack",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.62,
+       "end": 16.61
       },
       {
        "speaker": null,
        "text": "laptop",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.77,
+       "end": 20.75
       },
       {
        "speaker": null,
        "text": "phone",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.9,
+       "end": 24.69
       },
       {
        "speaker": null,
        "text": "paper",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.72,
+       "end": 28.57
       },
       {
        "speaker": null,
        "text": "scissors",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.66,
+       "end": 32.58
       },
       {
        "speaker": null,
        "text": "ruler",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.86,
+       "end": 36.66
       },
       {
        "speaker": null,
        "text": "calendar",
-       "repeat": 2
+       "repeat": 2,
+       "start": 39.76,
+       "end": 40.66
       },
       {
        "speaker": null,
        "text": "email",
-       "repeat": 2
+       "repeat": 2,
+       "start": 43.73,
+       "end": 44.59
       },
       {
        "speaker": null,
        "text": "file",
-       "repeat": 2
+       "repeat": 2,
+       "start": 47.77,
+       "end": 48.54
       },
       {
        "speaker": null,
        "text": "meeting",
-       "repeat": 2
+       "repeat": 2,
+       "start": 51.63,
+       "end": 52.45
       }
      ]
     },
@@ -2281,22 +2995,30 @@
       {
        "speaker": null,
        "text": "open your book",
-       "repeat": 2
+       "repeat": 2,
+       "start": 56.82,
+       "end": 58.0
       },
       {
        "speaker": null,
        "text": "charge my phone",
-       "repeat": 2
+       "repeat": 2,
+       "start": 61.27,
+       "end": 62.36
       },
       {
        "speaker": null,
        "text": "write an email",
-       "repeat": 2
+       "repeat": 2,
+       "start": 65.64,
+       "end": 66.74
       },
       {
        "speaker": null,
        "text": "have a meeting",
-       "repeat": 2
+       "repeat": 2,
+       "start": 69.86,
+       "end": 70.86
       }
      ]
     },
@@ -2306,22 +3028,30 @@
       {
        "speaker": null,
        "text": "Can I borrow a pen?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 75.17,
+       "end": 76.61
       },
       {
        "speaker": null,
        "text": "My phone is in my bag.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 78.07,
+       "end": 79.66
       },
       {
        "speaker": null,
        "text": "Open your book.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.15,
+       "end": 82.28
       },
       {
        "speaker": null,
        "text": "Send me an email.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 83.61,
+       "end": 84.91
       }
      ]
     },
@@ -2331,22 +3061,30 @@
       {
        "speaker": "A",
        "text": "Can I borrow a pen?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 87.41,
+       "end": 88.72
       },
       {
        "speaker": "B",
        "text": "Sure, here you are.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 89.17,
+       "end": 90.47
       },
       {
        "speaker": "A",
        "text": "Thank you. And a notebook?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.97,
+       "end": 92.81
       },
       {
        "speaker": "B",
        "text": "Sorry, I don't have one.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 93.25,
+       "end": 94.97
       }
      ]
     }
@@ -2366,72 +3104,100 @@
       {
        "speaker": null,
        "text": "cat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.27,
+       "end": 1.01
       },
       {
        "speaker": null,
        "text": "dog",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.88,
+       "end": 4.65
       },
       {
        "speaker": null,
        "text": "bird",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.66,
+       "end": 8.46
       },
       {
        "speaker": null,
        "text": "fish",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.39,
+       "end": 12.18
       },
       {
        "speaker": null,
        "text": "horse",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.26,
+       "end": 16.08
       },
       {
        "speaker": null,
        "text": "camel",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.17,
+       "end": 19.94
       },
       {
        "speaker": null,
        "text": "cow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.96,
+       "end": 23.61
       },
       {
        "speaker": null,
        "text": "sheep",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.25,
+       "end": 27.03
       },
       {
        "speaker": null,
        "text": "chicken",
-       "repeat": 2
+       "repeat": 2,
+       "start": 29.99,
+       "end": 30.86
       },
       {
        "speaker": null,
        "text": "lion",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.03,
+       "end": 34.85
       },
       {
        "speaker": null,
        "text": "monkey",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.99,
+       "end": 38.95
       },
       {
        "speaker": null,
        "text": "snake",
-       "repeat": 2
+       "repeat": 2,
+       "start": 41.98,
+       "end": 42.8
       },
       {
        "speaker": null,
        "text": "eagle",
-       "repeat": 2
+       "repeat": 2,
+       "start": 45.87,
+       "end": 46.68
       },
       {
        "speaker": null,
        "text": "butterfly",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.79,
+       "end": 50.8
       }
      ]
     },
@@ -2441,22 +3207,30 @@
       {
        "speaker": null,
        "text": "a big camel",
-       "repeat": 2
+       "repeat": 2,
+       "start": 55.29,
+       "end": 56.36
       },
       {
        "speaker": null,
        "text": "a black cat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 59.57,
+       "end": 60.73
       },
       {
        "speaker": null,
        "text": "feed the birds",
-       "repeat": 2
+       "repeat": 2,
+       "start": 63.9,
+       "end": 65.1
       },
       {
        "speaker": null,
        "text": "walk the dog",
-       "repeat": 2
+       "repeat": 2,
+       "start": 68.37,
+       "end": 69.33
       }
      ]
     },
@@ -2466,22 +3240,30 @@
       {
        "speaker": null,
        "text": "I like cats.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 73.45,
+       "end": 74.65
       },
       {
        "speaker": null,
        "text": "A camel is big.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 75.96,
+       "end": 77.3
       },
       {
        "speaker": null,
        "text": "Do you have a pet?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 78.6,
+       "end": 79.92
       },
       {
        "speaker": null,
        "text": "Birds can fly.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.24,
+       "end": 82.54
       }
      ]
     },
@@ -2491,22 +3273,30 @@
       {
        "speaker": "A",
        "text": "Do you have a pet?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 85.05,
+       "end": 86.23
       },
       {
        "speaker": "B",
        "text": "Yes, I have a cat.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 86.68,
+       "end": 88.16
       },
       {
        "speaker": "A",
        "text": "What color is it?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 88.61,
+       "end": 89.82
       },
       {
        "speaker": "B",
        "text": "It's black and white.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.24,
+       "end": 91.69
       }
      ]
     }
@@ -2526,72 +3316,100 @@
       {
        "speaker": null,
        "text": "school",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.09
       },
       {
        "speaker": null,
        "text": "hospital",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.03,
+       "end": 5.02
       },
       {
        "speaker": null,
        "text": "bank",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.36,
+       "end": 9.13
       },
       {
        "speaker": null,
        "text": "shop",
-       "repeat": 2
+       "repeat": 2,
+       "start": 12.09,
+       "end": 12.88
       },
       {
        "speaker": null,
        "text": "mosque",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.87,
+       "end": 16.72
       },
       {
        "speaker": null,
        "text": "restaurant",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.72,
+       "end": 20.72
       },
       {
        "speaker": null,
        "text": "hotel",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.76,
+       "end": 24.52
       },
       {
        "speaker": null,
        "text": "park",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.47,
+       "end": 28.24
       },
       {
        "speaker": null,
        "text": "office",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.19,
+       "end": 32.06
       },
       {
        "speaker": null,
        "text": "pharmacy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.24,
+       "end": 36.22
       },
       {
        "speaker": null,
        "text": "supermarket",
-       "repeat": 2
+       "repeat": 2,
+       "start": 39.13,
+       "end": 40.31
       },
       {
        "speaker": null,
        "text": "airport",
-       "repeat": 2
+       "repeat": 2,
+       "start": 43.56,
+       "end": 44.29
       },
       {
        "speaker": null,
        "text": "station",
-       "repeat": 2
+       "repeat": 2,
+       "start": 46.98,
+       "end": 47.93
       },
       {
        "speaker": null,
        "text": "museum",
-       "repeat": 2
+       "repeat": 2,
+       "start": 51.21,
+       "end": 52.21
       }
      ]
     },
@@ -2601,22 +3419,30 @@
       {
        "speaker": null,
        "text": "go to school",
-       "repeat": 2
+       "repeat": 2,
+       "start": 56.82,
+       "end": 57.93
       },
       {
        "speaker": null,
        "text": "at the bank",
-       "repeat": 2
+       "repeat": 2,
+       "start": 60.98,
+       "end": 61.99
       },
       {
        "speaker": null,
        "text": "near the park",
-       "repeat": 2
+       "repeat": 2,
+       "start": 65.2,
+       "end": 66.33
       },
       {
        "speaker": null,
        "text": "in the hospital",
-       "repeat": 2
+       "repeat": 2,
+       "start": 69.47,
+       "end": 70.67
       }
      ]
     },
@@ -2626,22 +3452,30 @@
       {
        "speaker": null,
        "text": "Where is the hospital?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 75.11,
+       "end": 76.54
       },
       {
        "speaker": null,
        "text": "The bank is near the park.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.94,
+       "end": 79.57
       },
       {
        "speaker": null,
        "text": "I go to the mosque.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.13,
+       "end": 82.47
       },
       {
        "speaker": null,
        "text": "Is there a pharmacy here?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 83.8,
+       "end": 85.38
       }
      ]
     },
@@ -2651,22 +3485,30 @@
       {
        "speaker": "A",
        "text": "Excuse me, where is the pharmacy?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 88.12,
+       "end": 90.48
       },
       {
        "speaker": "B",
        "text": "It's near the bank.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.9,
+       "end": 92.33
       },
       {
        "speaker": "A",
        "text": "Thank you very much.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 92.82,
+       "end": 94.12
       },
       {
        "speaker": "B",
        "text": "You're welcome.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 94.5,
+       "end": 95.68
       }
      ]
     }
@@ -2686,62 +3528,86 @@
       {
        "speaker": null,
        "text": "car",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.27,
+       "end": 0.99
       },
       {
        "speaker": null,
        "text": "bus",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.84,
+       "end": 4.61
       },
       {
        "speaker": null,
        "text": "taxi",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.63,
+       "end": 8.57
       },
       {
        "speaker": null,
        "text": "train",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.66,
+       "end": 12.5
       },
       {
        "speaker": null,
        "text": "metro",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.64,
+       "end": 16.53
       },
       {
        "speaker": null,
        "text": "plane",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.6,
+       "end": 20.43
       },
       {
        "speaker": null,
        "text": "bike",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.56,
+       "end": 24.32
       },
       {
        "speaker": null,
        "text": "motorbike",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.29,
+       "end": 28.3
       },
       {
        "speaker": null,
        "text": "ship",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.48,
+       "end": 32.22
       },
       {
        "speaker": null,
        "text": "truck",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.05,
+       "end": 35.84
       },
       {
        "speaker": null,
        "text": "walk",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.85,
+       "end": 39.6
       },
       {
        "speaker": null,
        "text": "road",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.48,
+       "end": 43.26
       }
      ]
     },
@@ -2751,22 +3617,30 @@
       {
        "speaker": null,
        "text": "by car",
-       "repeat": 2
+       "repeat": 2,
+       "start": 47.43,
+       "end": 48.28
       },
       {
        "speaker": null,
        "text": "take a taxi",
-       "repeat": 2
+       "repeat": 2,
+       "start": 51.33,
+       "end": 52.51
       },
       {
        "speaker": null,
        "text": "get on the bus",
-       "repeat": 2
+       "repeat": 2,
+       "start": 55.88,
+       "end": 57.01
       },
       {
        "speaker": null,
        "text": "on foot",
-       "repeat": 2
+       "repeat": 2,
+       "start": 60.3,
+       "end": 61.24
       }
      ]
     },
@@ -2776,22 +3650,30 @@
       {
        "speaker": null,
        "text": "I go to work by car.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 65.51,
+       "end": 67.01
       },
       {
        "speaker": null,
        "text": "I take the metro.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 68.51,
+       "end": 69.85
       },
       {
        "speaker": null,
        "text": "Where is the bus stop?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.19,
+       "end": 72.62
       },
       {
        "speaker": null,
        "text": "I walk to the shop.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 73.99,
+       "end": 75.36
       }
      ]
     },
@@ -2801,22 +3683,30 @@
       {
        "speaker": "A",
        "text": "How do you go to work?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.9,
+       "end": 79.14
       },
       {
        "speaker": "B",
        "text": "I go by metro. And you?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.7,
+       "end": 81.71
       },
       {
        "speaker": "A",
        "text": "I go by car.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.1,
+       "end": 83.22
       },
       {
        "speaker": "B",
        "text": "Is it far?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 83.73,
+       "end": 84.9
       }
      ]
     }
@@ -2836,62 +3726,86 @@
       {
        "speaker": null,
        "text": "teacher",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.13
       },
       {
        "speaker": null,
        "text": "doctor",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.28,
+       "end": 5.18
       },
       {
        "speaker": null,
        "text": "student",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.22,
+       "end": 9.13
       },
       {
        "speaker": null,
        "text": "police officer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 12.39,
+       "end": 13.55
       },
       {
        "speaker": null,
        "text": "cook",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.94,
+       "end": 17.67
       },
       {
        "speaker": null,
        "text": "pilot",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.57,
+       "end": 21.39
       },
       {
        "speaker": null,
        "text": "engineer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.49,
+       "end": 25.42
       },
       {
        "speaker": null,
        "text": "programmer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 28.61,
+       "end": 29.53
       },
       {
        "speaker": null,
        "text": "mechanic",
-       "repeat": 2
+       "repeat": 2,
+       "start": 32.65,
+       "end": 33.59
       },
       {
        "speaker": null,
        "text": "farmer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 36.81,
+       "end": 37.64
       },
       {
        "speaker": null,
        "text": "firefighter",
-       "repeat": 2
+       "repeat": 2,
+       "start": 40.66,
+       "end": 41.67
       },
       {
        "speaker": null,
        "text": "employee",
-       "repeat": 2
+       "repeat": 2,
+       "start": 44.92,
+       "end": 45.93
       }
      ]
     },
@@ -2901,22 +3815,30 @@
       {
        "speaker": null,
        "text": "work in an office",
-       "repeat": 2
+       "repeat": 2,
+       "start": 50.37,
+       "end": 51.69
       },
       {
        "speaker": null,
        "text": "a good teacher",
-       "repeat": 2
+       "repeat": 2,
+       "start": 54.92,
+       "end": 56.08
       },
       {
        "speaker": null,
        "text": "see a doctor",
-       "repeat": 2
+       "repeat": 2,
+       "start": 59.26,
+       "end": 60.37
       },
       {
        "speaker": null,
        "text": "a new job",
-       "repeat": 2
+       "repeat": 2,
+       "start": 63.67,
+       "end": 64.67
       }
      ]
     },
@@ -2926,22 +3848,30 @@
       {
        "speaker": null,
        "text": "I'm a teacher.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 69.12,
+       "end": 70.23
       },
       {
        "speaker": null,
        "text": "What do you do?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.55,
+       "end": 72.65
       },
       {
        "speaker": null,
        "text": "My brother is a doctor.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 74.0,
+       "end": 75.6
       },
       {
        "speaker": null,
        "text": "I work in an office.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.25,
+       "end": 78.7
       }
      ]
     },
@@ -2951,22 +3881,30 @@
       {
        "speaker": "A",
        "text": "What do you do?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.35,
+       "end": 82.37
       },
       {
        "speaker": "B",
        "text": "I'm an engineer. And you?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.93,
+       "end": 84.72
       },
       {
        "speaker": "A",
        "text": "I'm a student.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 85.11,
+       "end": 86.18
       },
       {
        "speaker": "B",
        "text": "Nice to meet you.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 86.67,
+       "end": 88.0
       }
      ]
     }
@@ -2986,62 +3924,86 @@
       {
        "speaker": null,
        "text": "sunny",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.27,
+       "end": 1.12
       },
       {
        "speaker": null,
        "text": "cloudy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.14,
+       "end": 4.99
       },
       {
        "speaker": null,
        "text": "rainy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.96,
+       "end": 8.79
       },
       {
        "speaker": null,
        "text": "windy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.79,
+       "end": 12.65
       },
       {
        "speaker": null,
        "text": "snow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.74,
+       "end": 16.52
       },
       {
        "speaker": null,
        "text": "storm",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.52,
+       "end": 20.38
       },
       {
        "speaker": null,
        "text": "hot",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.6,
+       "end": 24.34
       },
       {
        "speaker": null,
        "text": "cold",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.25,
+       "end": 28.06
       },
       {
        "speaker": null,
        "text": "spring",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.11,
+       "end": 31.98
       },
       {
        "speaker": null,
        "text": "summer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 35.13,
+       "end": 35.92
       },
       {
        "speaker": null,
        "text": "autumn",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.96,
+       "end": 39.77
       },
       {
        "speaker": null,
        "text": "winter",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.95,
+       "end": 43.84
       }
      ]
     },
@@ -3051,22 +4013,30 @@
       {
        "speaker": null,
        "text": "a hot day",
-       "repeat": 2
+       "repeat": 2,
+       "start": 48.14,
+       "end": 49.19
       },
       {
        "speaker": null,
        "text": "a cold night",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.44,
+       "end": 53.6
       },
       {
        "speaker": null,
        "text": "in summer",
-       "repeat": 2
+       "repeat": 2,
+       "start": 56.76,
+       "end": 57.69
       },
       {
        "speaker": null,
        "text": "heavy rain",
-       "repeat": 2
+       "repeat": 2,
+       "start": 60.72,
+       "end": 61.8
       }
      ]
     },
@@ -3076,22 +4046,30 @@
       {
        "speaker": null,
        "text": "It's hot today.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 66.39,
+       "end": 67.59
       },
       {
        "speaker": null,
        "text": "It's raining.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 68.9,
+       "end": 69.91
       },
       {
        "speaker": null,
        "text": "What's the weather like?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.3,
+       "end": 72.72
       },
       {
        "speaker": null,
        "text": "I like winter.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 74.1,
+       "end": 75.28
       }
      ]
     },
@@ -3101,22 +4079,30 @@
       {
        "speaker": "A",
        "text": "What's the weather like today?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.82,
+       "end": 79.39
       },
       {
        "speaker": "B",
        "text": "It's very hot.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.9,
+       "end": 81.25
       },
       {
        "speaker": "A",
        "text": "Do you like summer?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.75,
+       "end": 82.88
       },
       {
        "speaker": "B",
        "text": "No, I like winter.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 83.41,
+       "end": 84.86
       }
      ]
     }
@@ -3136,72 +4122,100 @@
       {
        "speaker": null,
        "text": "Sunday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.21
       },
       {
        "speaker": null,
        "text": "Monday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.44,
+       "end": 5.37
       },
       {
        "speaker": null,
        "text": "Tuesday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.6,
+       "end": 9.5
       },
       {
        "speaker": null,
        "text": "Wednesday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 12.68,
+       "end": 13.64
       },
       {
        "speaker": null,
        "text": "Thursday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.83,
+       "end": 17.77
       },
       {
        "speaker": null,
        "text": "Friday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.96,
+       "end": 21.81
       },
       {
        "speaker": null,
        "text": "Saturday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.92,
+       "end": 25.87
       },
       {
        "speaker": null,
        "text": "morning",
-       "repeat": 2
+       "repeat": 2,
+       "start": 29.07,
+       "end": 29.91
       },
       {
        "speaker": null,
        "text": "afternoon",
-       "repeat": 2
+       "repeat": 2,
+       "start": 32.99,
+       "end": 34.02
       },
       {
        "speaker": null,
        "text": "evening",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.4,
+       "end": 38.3
       },
       {
        "speaker": null,
        "text": "night",
-       "repeat": 2
+       "repeat": 2,
+       "start": 41.61,
+       "end": 42.38
       },
       {
        "speaker": null,
        "text": "today",
-       "repeat": 2
+       "repeat": 2,
+       "start": 45.21,
+       "end": 46.03
       },
       {
        "speaker": null,
        "text": "tomorrow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.03,
+       "end": 49.86
       },
       {
        "speaker": null,
        "text": "yesterday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.68,
+       "end": 53.71
       }
      ]
     },
@@ -3211,22 +4225,30 @@
       {
        "speaker": null,
        "text": "in the morning",
-       "repeat": 2
+       "repeat": 2,
+       "start": 58.19,
+       "end": 59.21
       },
       {
        "speaker": null,
        "text": "at night",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.51,
+       "end": 63.44
       },
       {
        "speaker": null,
        "text": "on Friday",
-       "repeat": 2
+       "repeat": 2,
+       "start": 66.63,
+       "end": 67.66
       },
       {
        "speaker": null,
        "text": "every day",
-       "repeat": 2
+       "repeat": 2,
+       "start": 70.93,
+       "end": 71.95
       }
      ]
     },
@@ -3236,22 +4258,30 @@
       {
        "speaker": null,
        "text": "Today is Monday.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 76.45,
+       "end": 77.74
       },
       {
        "speaker": null,
        "text": "What time is it?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.07,
+       "end": 80.27
       },
       {
        "speaker": null,
        "text": "It's three o'clock.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.58,
+       "end": 82.85
       },
       {
        "speaker": null,
        "text": "See you tomorrow.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.16,
+       "end": 85.35
       }
      ]
     },
@@ -3261,22 +4291,30 @@
       {
        "speaker": "A",
        "text": "What day is it today?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 87.93,
+       "end": 89.24
       },
       {
        "speaker": "B",
        "text": "It's Thursday.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 89.75,
+       "end": 91.01
       },
       {
        "speaker": "A",
        "text": "What time is it?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 91.47,
+       "end": 92.61
       },
       {
        "speaker": "B",
        "text": "It's four o'clock.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 93.09,
+       "end": 94.44
       }
      ]
     }
@@ -3296,82 +4334,114 @@
       {
        "speaker": null,
        "text": "eat",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.27,
+       "end": 0.99
       },
       {
        "speaker": null,
        "text": "drink",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.89,
+       "end": 4.68
       },
       {
        "speaker": null,
        "text": "sleep",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.67,
+       "end": 8.47
       },
       {
        "speaker": null,
        "text": "run",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.53,
+       "end": 12.28
       },
       {
        "speaker": null,
        "text": "read",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.18,
+       "end": 15.96
       },
       {
        "speaker": null,
        "text": "write",
-       "repeat": 2
+       "repeat": 2,
+       "start": 18.93,
+       "end": 19.69
       },
       {
        "speaker": null,
        "text": "listen",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.66,
+       "end": 23.52
       },
       {
        "speaker": null,
        "text": "speak",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.7,
+       "end": 27.54
       },
       {
        "speaker": null,
        "text": "cook",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.73,
+       "end": 31.46
       },
       {
        "speaker": null,
        "text": "swim",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.38,
+       "end": 35.19
       },
       {
        "speaker": null,
        "text": "work",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.33,
+       "end": 39.13
       },
       {
        "speaker": null,
        "text": "study",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.2,
+       "end": 43.08
       },
       {
        "speaker": null,
        "text": "wash",
-       "repeat": 2
+       "repeat": 2,
+       "start": 46.13,
+       "end": 46.96
       },
       {
        "speaker": null,
        "text": "buy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 50.04,
+       "end": 50.79
       },
       {
        "speaker": null,
        "text": "call",
-       "repeat": 2
+       "repeat": 2,
+       "start": 53.69,
+       "end": 54.42
       },
       {
        "speaker": null,
        "text": "watch",
-       "repeat": 2
+       "repeat": 2,
+       "start": 57.34,
+       "end": 58.17
       }
      ]
     },
@@ -3381,22 +4451,30 @@
       {
        "speaker": null,
        "text": "eat breakfast",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.5,
+       "end": 63.72
       },
       {
        "speaker": null,
        "text": "drink tea",
-       "repeat": 2
+       "repeat": 2,
+       "start": 67.05,
+       "end": 68.07
       },
       {
        "speaker": null,
        "text": "read a book",
-       "repeat": 2
+       "repeat": 2,
+       "start": 71.2,
+       "end": 72.2
       },
       {
        "speaker": null,
        "text": "call my mother",
-       "repeat": 2
+       "repeat": 2,
+       "start": 75.37,
+       "end": 76.43
       }
      ]
     },
@@ -3406,22 +4484,30 @@
       {
        "speaker": null,
        "text": "I eat breakfast at seven.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.94,
+       "end": 82.66
       },
       {
        "speaker": null,
        "text": "I drink coffee every day.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.38,
+       "end": 86.21
       },
       {
        "speaker": null,
        "text": "I can swim.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 87.98,
+       "end": 89.07
       },
       {
        "speaker": null,
        "text": "Let's go!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.41,
+       "end": 91.38
       }
      ]
     },
@@ -3431,22 +4517,30 @@
       {
        "speaker": "A",
        "text": "What do you do in the evening?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 93.91,
+       "end": 95.36
       },
       {
        "speaker": "B",
        "text": "I read and watch TV.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 95.91,
+       "end": 97.72
       },
       {
        "speaker": "A",
        "text": "Can you cook?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 98.12,
+       "end": 99.14
       },
       {
        "speaker": "B",
        "text": "Yes, I can cook rice.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 99.58,
+       "end": 101.26
       }
      ]
     }
@@ -3466,82 +4560,114 @@
       {
        "speaker": null,
        "text": "big",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.27,
+       "end": 1.01
       },
       {
        "speaker": null,
        "text": "small",
-       "repeat": 2
+       "repeat": 2,
+       "start": 3.92,
+       "end": 4.73
       },
       {
        "speaker": null,
        "text": "hot",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.55,
+       "end": 8.29
       },
       {
        "speaker": null,
        "text": "cold",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.2,
+       "end": 12.01
       },
       {
        "speaker": null,
        "text": "fast",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.04,
+       "end": 15.9
       },
       {
        "speaker": null,
        "text": "slow",
-       "repeat": 2
+       "repeat": 2,
+       "start": 18.97,
+       "end": 19.77
       },
       {
        "speaker": null,
        "text": "new",
-       "repeat": 2
+       "repeat": 2,
+       "start": 22.88,
+       "end": 23.59
       },
       {
        "speaker": null,
        "text": "old",
-       "repeat": 2
+       "repeat": 2,
+       "start": 26.48,
+       "end": 27.27
       },
       {
        "speaker": null,
        "text": "tall",
-       "repeat": 2
+       "repeat": 2,
+       "start": 30.26,
+       "end": 30.99
       },
       {
        "speaker": null,
        "text": "easy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 33.9,
+       "end": 34.72
       },
       {
        "speaker": null,
        "text": "difficult",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.77,
+       "end": 38.76
       },
       {
        "speaker": null,
        "text": "good",
-       "repeat": 2
+       "repeat": 2,
+       "start": 41.79,
+       "end": 42.53
       },
       {
        "speaker": null,
        "text": "bad",
-       "repeat": 2
+       "repeat": 2,
+       "start": 45.4,
+       "end": 46.18
       },
       {
        "speaker": null,
        "text": "expensive",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.11,
+       "end": 50.21
       },
       {
        "speaker": null,
        "text": "cheap",
-       "repeat": 2
+       "repeat": 2,
+       "start": 53.65,
+       "end": 54.43
       },
       {
        "speaker": null,
        "text": "clean",
-       "repeat": 2
+       "repeat": 2,
+       "start": 57.43,
+       "end": 58.24
       }
      ]
     },
@@ -3551,22 +4677,30 @@
       {
        "speaker": null,
        "text": "a big house",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.55,
+       "end": 63.64
       },
       {
        "speaker": null,
        "text": "a fast car",
-       "repeat": 2
+       "repeat": 2,
+       "start": 66.96,
+       "end": 68.09
       },
       {
        "speaker": null,
        "text": "very easy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 71.37,
+       "end": 72.42
       },
       {
        "speaker": null,
        "text": "too expensive",
-       "repeat": 2
+       "repeat": 2,
+       "start": 75.76,
+       "end": 77.0
       }
      ]
     },
@@ -3576,22 +4710,30 @@
       {
        "speaker": null,
        "text": "The car is fast.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 81.51,
+       "end": 82.79
       },
       {
        "speaker": null,
        "text": "My room is small.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.12,
+       "end": 85.38
       },
       {
        "speaker": null,
        "text": "This is easy.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 86.72,
+       "end": 87.87
       },
       {
        "speaker": null,
        "text": "It's too expensive.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 89.24,
+       "end": 90.74
       }
      ]
     },
@@ -3601,22 +4743,30 @@
       {
        "speaker": "A",
        "text": "Is your new phone good?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 93.36,
+       "end": 94.72
       },
       {
        "speaker": "B",
        "text": "Yes, it's fast, but it's expensive.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 95.18,
+       "end": 97.55
       },
       {
        "speaker": "A",
        "text": "How much is it?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 97.91,
+       "end": 99.0
       },
       {
        "speaker": "B",
        "text": "It's 3,000 riyals.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 99.43,
+       "end": 101.42
       }
      ]
     }
@@ -3636,62 +4786,86 @@
       {
        "speaker": null,
        "text": "happy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.28,
+       "end": 1.13
       },
       {
        "speaker": null,
        "text": "sad",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.13,
+       "end": 4.9
       },
       {
        "speaker": null,
        "text": "angry",
-       "repeat": 2
+       "repeat": 2,
+       "start": 7.85,
+       "end": 8.69
       },
       {
        "speaker": null,
        "text": "tired",
-       "repeat": 2
+       "repeat": 2,
+       "start": 11.79,
+       "end": 12.62
       },
       {
        "speaker": null,
        "text": "hungry",
-       "repeat": 2
+       "repeat": 2,
+       "start": 15.74,
+       "end": 16.61
       },
       {
        "speaker": null,
        "text": "thirsty",
-       "repeat": 2
+       "repeat": 2,
+       "start": 19.56,
+       "end": 20.54
       },
       {
        "speaker": null,
        "text": "sick",
-       "repeat": 2
+       "repeat": 2,
+       "start": 23.72,
+       "end": 24.47
       },
       {
        "speaker": null,
        "text": "scared",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.37,
+       "end": 28.23
       },
       {
        "speaker": null,
        "text": "bored",
-       "repeat": 2
+       "repeat": 2,
+       "start": 31.31,
+       "end": 31.99
       },
       {
        "speaker": null,
        "text": "excited",
-       "repeat": 2
+       "repeat": 2,
+       "start": 34.67,
+       "end": 35.62
       },
       {
        "speaker": null,
        "text": "surprised",
-       "repeat": 2
+       "repeat": 2,
+       "start": 38.83,
+       "end": 39.88
       },
       {
        "speaker": null,
        "text": "calm",
-       "repeat": 2
+       "repeat": 2,
+       "start": 43.05,
+       "end": 43.83
       }
      ]
     },
@@ -3701,22 +4875,30 @@
       {
        "speaker": null,
        "text": "very happy",
-       "repeat": 2
+       "repeat": 2,
+       "start": 48.09,
+       "end": 49.22
       },
       {
        "speaker": null,
        "text": "a bit tired",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.48,
+       "end": 53.68
       },
       {
        "speaker": null,
        "text": "feel sick",
-       "repeat": 2
+       "repeat": 2,
+       "start": 56.94,
+       "end": 57.9
       },
       {
        "speaker": null,
        "text": "so excited",
-       "repeat": 2
+       "repeat": 2,
+       "start": 61.19,
+       "end": 62.27
       }
      ]
     },
@@ -3726,22 +4908,30 @@
       {
        "speaker": null,
        "text": "I'm tired.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 66.76,
+       "end": 67.82
       },
       {
        "speaker": null,
        "text": "Are you OK?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 69.16,
+       "end": 70.28
       },
       {
        "speaker": null,
        "text": "I'm happy today.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 71.62,
+       "end": 72.86
       },
       {
        "speaker": null,
        "text": "Don't worry.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 74.18,
+       "end": 75.18
       }
      ]
     },
@@ -3751,22 +4941,30 @@
       {
        "speaker": "A",
        "text": "How are you today?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 77.68,
+       "end": 78.84
       },
       {
        "speaker": "B",
        "text": "I'm tired.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.39,
+       "end": 80.49
       },
       {
        "speaker": "A",
        "text": "Are you hungry?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 80.98,
+       "end": 82.06
       },
       {
        "speaker": "B",
        "text": "Yes, and thirsty!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.44,
+       "end": 83.91
       }
      ]
     }
@@ -3786,72 +4984,100 @@
       {
        "speaker": null,
        "text": "football",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.29,
+       "end": 1.23
       },
       {
        "speaker": null,
        "text": "basketball",
-       "repeat": 2
+       "repeat": 2,
+       "start": 4.27,
+       "end": 5.31
       },
       {
        "speaker": null,
        "text": "tennis",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.57,
+       "end": 9.42
       },
       {
        "speaker": null,
        "text": "swimming",
-       "repeat": 2
+       "repeat": 2,
+       "start": 12.61,
+       "end": 13.49
       },
       {
        "speaker": null,
        "text": "cycling",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.72,
+       "end": 17.63
       },
       {
        "speaker": null,
        "text": "reading",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.83,
+       "end": 21.68
       },
       {
        "speaker": null,
        "text": "music",
-       "repeat": 2
+       "repeat": 2,
+       "start": 24.93,
+       "end": 25.8
       },
       {
        "speaker": null,
        "text": "games",
-       "repeat": 2
+       "repeat": 2,
+       "start": 29.0,
+       "end": 29.89
       },
       {
        "speaker": null,
        "text": "movies",
-       "repeat": 2
+       "repeat": 2,
+       "start": 33.07,
+       "end": 33.98
       },
       {
        "speaker": null,
        "text": "camping",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.18,
+       "end": 38.09
       },
       {
        "speaker": null,
        "text": "shopping",
-       "repeat": 2
+       "repeat": 2,
+       "start": 41.25,
+       "end": 42.16
       },
       {
        "speaker": null,
        "text": "travel",
-       "repeat": 2
+       "repeat": 2,
+       "start": 45.18,
+       "end": 45.99
       },
       {
        "speaker": null,
        "text": "photography",
-       "repeat": 2
+       "repeat": 2,
+       "start": 49.09,
+       "end": 50.19
       },
       {
        "speaker": null,
        "text": "drawing",
-       "repeat": 2
+       "repeat": 2,
+       "start": 53.29,
+       "end": 54.09
       }
      ]
     },
@@ -3861,22 +5087,30 @@
       {
        "speaker": null,
        "text": "play football",
-       "repeat": 2
+       "repeat": 2,
+       "start": 58.35,
+       "end": 59.42
       },
       {
        "speaker": null,
        "text": "go shopping",
-       "repeat": 2
+       "repeat": 2,
+       "start": 62.61,
+       "end": 63.65
       },
       {
        "speaker": null,
        "text": "listen to music",
-       "repeat": 2
+       "repeat": 2,
+       "start": 66.71,
+       "end": 68.07
       },
       {
        "speaker": null,
        "text": "watch a movie",
-       "repeat": 2
+       "repeat": 2,
+       "start": 71.3,
+       "end": 72.42
       }
      ]
     },
@@ -3886,22 +5120,30 @@
       {
        "speaker": null,
        "text": "I like football.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 76.79,
+       "end": 78.02
       },
       {
        "speaker": null,
        "text": "I play games at night.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 79.37,
+       "end": 80.85
       },
       {
        "speaker": null,
        "text": "Do you like reading?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 82.24,
+       "end": 83.5
       },
       {
        "speaker": null,
        "text": "I love travel.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 84.8,
+       "end": 85.98
       }
      ]
     },
@@ -3911,22 +5153,30 @@
       {
        "speaker": "A",
        "text": "What do you do in your free time?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 88.52,
+       "end": 90.21
       },
       {
        "speaker": "B",
        "text": "I play football. And you?",
-       "repeat": 1
+       "repeat": 1,
+       "start": 90.74,
+       "end": 92.52
       },
       {
        "speaker": "A",
        "text": "I like reading and travel.",
-       "repeat": 1
+       "repeat": 1,
+       "start": 92.93,
+       "end": 94.5
       },
       {
        "speaker": "B",
        "text": "Cool!",
-       "repeat": 1
+       "repeat": 1,
+       "start": 95.0,
+       "end": 95.87
       }
      ]
     }
@@ -3946,102 +5196,142 @@
       {
        "speaker": null,
        "text": "Hello! My name is ___.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 0.3,
+       "end": 1.7
       },
       {
        "speaker": null,
        "text": "I'm from ___.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 8.78,
+       "end": 9.64
       },
       {
        "speaker": null,
        "text": "Nice to meet you.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 16.01,
+       "end": 17.26
       },
       {
        "speaker": null,
        "text": "How are you? I'm fine, thanks.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 20.55,
+       "end": 22.61
       },
       {
        "speaker": null,
        "text": "I don't understand.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 27.23,
+       "end": 28.57
       },
       {
        "speaker": null,
        "text": "Can you repeat, please?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 32.04,
+       "end": 33.51
       },
       {
        "speaker": null,
        "text": "Speak slowly, please.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 37.03,
+       "end": 38.55
       },
       {
        "speaker": null,
        "text": "What does ___ mean?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 42.19,
+       "end": 45.18
       },
       {
        "speaker": null,
        "text": "How do you say ___ in English?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 52.14,
+       "end": 55.44
       },
       {
        "speaker": null,
        "text": "I'm learning English.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 63.14,
+       "end": 64.54
       },
       {
        "speaker": null,
        "text": "I like ___.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 68.04,
+       "end": 68.94
       },
       {
        "speaker": null,
        "text": "I don't like ___.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 75.44,
+       "end": 76.46
       },
       {
        "speaker": null,
        "text": "I have ___.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 83.11,
+       "end": 84.0
       },
       {
        "speaker": null,
        "text": "I want ___, please.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 90.41,
+       "end": 93.39
       },
       {
        "speaker": null,
        "text": "Where is ___?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 100.61,
+       "end": 101.51
       },
       {
        "speaker": null,
        "text": "How much is it?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 107.78,
+       "end": 108.94
       },
       {
        "speaker": null,
        "text": "I'm hungry / tired / happy.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 112.12,
+       "end": 114.42
       },
       {
        "speaker": null,
        "text": "Can I have ___?",
-       "repeat": 2
+       "repeat": 2,
+       "start": 119.71,
+       "end": 120.74
       },
       {
        "speaker": null,
        "text": "Excuse me.",
-       "repeat": 2
+       "repeat": 2,
+       "start": 127.34,
+       "end": 128.49
       },
       {
        "speaker": null,
        "text": "See you tomorrow!",
-       "repeat": 2
+       "repeat": 2,
+       "start": 131.65,
+       "end": 132.84
       }
      ]
     }
