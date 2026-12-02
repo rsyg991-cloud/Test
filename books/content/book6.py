@@ -869,7 +869,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 7
 dict(id="history", icon="📜", title="History and memory", ar="التاريخ والذاكرة",
 goals=[("I can discuss history, heritage and how societies remember the past.", "-"),
-       ("I can describe past habits with would and used to.", "-"),
+       ("I can place events in time precisely: prior to, in the wake of, throughout, up until.", "-"),
        ("I can evaluate historical sources and interpretations.", "-")],
 words="""
 📜 | historian | مؤرّخ | A historian studies the past.
@@ -968,38 +968,38 @@ the end of an era | نهاية حقبة
 rewrite history | يعيد كتابة التاريخ
 """
 ,
-grammar=dict(title="Past habits: would and used to", ar="-",
-en="Use used to + verb for past habits and past states: People used to live in mud houses. Use would + verb only for repeated past actions, not states: In summer, we would sleep on the roof. (Not: We would live in a mud house.) Would is common in storytelling about the past. Add often, always or usually: My grandfather would always wake up before dawn.",
-rows=[("Habit", "used to / would + verb", "We would walk to the souq every morning."), ("State", "used to + verb (not would)", "The town used to be very small."),
-      ("Frequency", "would often / would always", "She would often tell us about the old days."), ("Negative", "didn't use to (not wouldn't)", "People didn't use to travel much.")],
+grammar=dict(title="Placing events in time", ar="-",
+en="Historians place events precisely. Prior to and following (formal before and after) + noun or -ing: Prior to the discovery of oil, most people lived from trade and farming. In the wake of + event means after it and because of it. Throughout or over the course of + period means all through it. By the end of + time: completed before then. Up until + time: continuing to a point, then stopping.",
+rows=[("Before / after", "prior to · following + noun", "Following unification, the country grew fast."), ("After and because of", "in the wake of + event", "In the wake of the war, trade collapsed."),
+      ("All through a period", "throughout · over the course of", "Throughout the 1950s, cities grew."), ("Until a point", "up until · by the end of", "By the end of the century, the town had doubled.")],
 practice="""
-In summer, my grandfather ___ sleep on the roof. (habit) | would
-The city ___ to be much smaller. (state) | used
-People didn't ___ to travel far from home. | use
-Every Friday, the family ___ gather for lunch. | would
-There ___ to be a market here. | used
+___ to the discovery of oil, pearl diving was the main industry. | Prior
+In the ___ of the flood, the village was rebuilt. | wake
+___ the 20th century, the city grew rapidly. (all through) | Throughout
+By the ___ of the decade, most families had a car. | end
+Up ___ 1950, the town had no electricity. | until
 """),
 say="""
-In my grandfather's time, people used to travel across the desert by camel. | -
-Every evening, my grandmother would tell us stories about the old days. | -
+Prior to the discovery of oil, pearl diving was the main industry on the coast. | -
+Throughout the 20th century, the region changed beyond recognition. | -
 The discovery of oil was a turning point in the region's history. | -
 History is written by the winners, so we need many perspectives. | -
 These traditions have been passed down from generation to generation. | -
-Primary sources, such as diaries, give us an eyewitness view of the past. | -
+In the wake of unification, new roads linked the towns. | -
 """,
 dialog="""
-A | What was life like when your grandfather was young? | -
-B | Very different. He used to live in a mud-brick house in a small village. | -
-A | No air conditioning, I suppose? | -
-B | None! In summer they would sleep on the roof, and they would wake up before dawn to work. | -
-A | Does he feel nostalgic? | -
-B | A little. He says life was harder back then, but people would always help each other. | -
+A | What was life like here before oil? | -
+B | Prior to the 1930s, most people lived from trade, farming or pearl diving. | -
+A | And then everything changed? | -
+B | Not overnight. Over the course of a few decades, towns grew into cities. | -
+A | Does your grandfather remember it? | -
+B | Yes. Up until the 1960s, his village had no electricity at all. | -
 """,
-talk=[("What was life like in your country 100 years ago?", "-", "People used to ___. They would ___."),
-      ("Describe a family tradition that has been passed down.", "-", "Every ___, we would ___."),
+talk=[("What was life like in your country 100 years ago?", "-", "Prior to ___, people ___."),
+      ("Describe a big change in your country's history.", "-", "In the wake of ___, ___."),
       ("Why is it important to learn history?", "-", "If we don't learn from history, ___."),
       ("Can we trust history books?", "-", "Every historian has a perspective, so ___.")],
-challenge=("Tell a 60-second story about life in the past, using an older relative's memories. Use used to and would at least three times.", "-"),
+challenge=("Tell the story of your town or country in 60 seconds, in order. Use prior to, in the wake of, throughout and up until.", "-"),
 speaking=dict(
     part1=["Did you like history at school?", "Do you enjoy visiting museums?",
            "What period of history interests you most?", "Do older people in your family talk about the past?"],

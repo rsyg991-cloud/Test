@@ -347,7 +347,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 3
 dict(id="cities", icon="🏙️", title="Cities and change", ar="المدن والتغيير",
 goals=[("I can describe how cities are changing and the problems they face.", "-"),
-       ("I can talk about adapting to change with be used to and get used to.", "-"),
+       ("I can describe change: has become, is getting, increasingly, more and more.", "-"),
        ("I can discuss urban planning and quality of life.", "-")],
 words="""
 🏙️ | urbanisation | التحضّر | Urbanisation is happening fast in Asia.
@@ -432,11 +432,11 @@ words="""
 🌆 | city lights | أضواء المدينة | The city lights are beautiful at night.
 🔄 | transformation | تحوّل | The city has gone through a huge transformation.
 📈 | rapid growth | نمو سريع | The rapid growth caused traffic problems.
-🔙 | be used to | معتاد على | You'll be used to the heat soon.
-🔁 | get used to | يعتاد على | I can't get used to the traffic.
-🧭 | adjust to | يتأقلم مع | It took time to adjust to city life.
-⏳ | used to live | كان يعيش (سابقًا) | I used to live in a village.
-🧠 | accustomed to | معتاد على | I'm not accustomed to the noise.
+📈 | increasingly | بشكل متزايد | Life in the city is increasingly busy.
+➕ | more and more | أكثر فأكثر | More and more people work from home.
+🏙️ | unrecognisable | لا يُعرف من شدة التغيّر | The old area is unrecognisable now.
+🗺️ | sprawling | مترامي الأطراف | It's a sprawling city.
+🏠 | rent increase | زيادة الإيجار | Another rent increase is coming.
 🏙️ | hustle and bustle | صخب الحياة | I love the hustle and bustle of the city.
 🌃 | concrete jungle | غابة إسمنتية | The city is a concrete jungle.
 """,
@@ -446,43 +446,43 @@ affordable housing | سكن ميسور التكلفة
 quality of life | جودة الحياة
 a sense of community | روح المجتمع
 the hustle and bustle | صخب الحياة
-get used to the noise | يعتاد على الضجيج
+rising rents | الإيجارات المرتفعة
 densely populated | مكتظّ بالسكان
 preserve the old town | يحافظ على البلدة القديمة
 """
 ,
-grammar=dict(title="used to, be used to, get used to", ar="-",
-en="used to + verb is a past habit that is finished: I used to live in a village. be used to + noun / -ing means something is normal for you: I'm used to the heat. I'm used to driving in traffic. get used to + noun / -ing is the process of it becoming normal: It took me a year to get used to living in Riyadh.",
-rows=[("Past habit", "used to + verb", "I used to walk to school."), ("Normal for me", "be used to + noun / -ing", "She's used to working late."),
-      ("Becoming normal", "get used to + noun / -ing", "You'll soon get used to the noise."), ("Negative", "not used to · can't get used to", "I'm not used to driving on the left.")],
+grammar=dict(title="Describing change", ar="-",
+en="To describe change that is happening now, use the present continuous with get or become + comparative: The city is getting bigger. Traffic is becoming a bigger problem. For change up to now, use the present perfect: The centre has become walkable. Rents have risen sharply. Add more and more or increasingly for a steady trend: Housing is increasingly expensive. More and more people are moving to the suburbs.",
+rows=[("Changing now", "is getting / becoming + comparative", "The roads are getting busier."), ("Change up to now", "has become / has grown / has risen", "Riyadh has grown enormously."),
+      ("A steady trend", "more and more · increasingly + adjective", "It's increasingly crowded."), ("How much", "sharply · steadily · slightly", "Rents have risen sharply.")],
 practice="""
-I ___ to live in a village, but now I live in Jeddah. | used
-I'm used to ___ (drive) in heavy traffic. | driving
-It took me months to get used to the ___. (noisy streets) | noise
-She isn't used ___ the cold. | to
-You'll soon ___ used to it. | get
+The city ___ getting bigger every year. | is
+The old market has ___ a tourist attraction. (become) | become
+Housing is ___ expensive. (one word: more and more) | increasingly
+More and ___ people are moving to the suburbs. | more
+Rents have risen ___ since 2020. (a lot, fast) | sharply / dramatically
 """),
 say="""
-I used to live in a small village, but now I'm used to the hustle and bustle of the city. | -
-It took me a year to get used to the traffic. | -
-The city is going through a huge transformation. | -
-Good urban planning can improve quality of life. | -
+The city is getting bigger and busier every year. | -
+The old town has become a popular attraction. | -
+More and more people are moving to the suburbs. | -
+Housing is increasingly expensive in the city centre. | -
 We must preserve the historic district for future generations. | -
-The city centre is walkable now, and it feels much more liveable. | -
+The city centre has become walkable, and it feels much more liveable. | -
 """,
 dialog="""
-A | How are you finding life in Riyadh? | -
-B | I love it, but I'm still not used to the traffic. | -
-A | Where did you live before? | -
-B | In a small town near Abha. I used to walk everywhere. | -
-A | You'll get used to it. And the metro makes a big difference now. | -
-B | True. And the city has so many amenities. I just miss the sense of community. | -
+A | How has Riyadh changed since you moved here? | -
+B | It has grown enormously. Some areas are unrecognisable. | -
+A | Is it getting easier to get around? | -
+B | Yes. The metro has made a big difference, although the roads are still getting busier. | -
+A | And housing? | -
+B | It's increasingly expensive. More and more families are moving to the outskirts. | -
 """,
-talk=[("How has your city changed in the last ten years?", "-", "It used to ___, but now ___."),
-      ("What do you find hard to get used to?", "-", "I can't get used to ___."),
+talk=[("How has your city changed in the last ten years?", "-", "It has become ___. It's getting ___."),
+      ("What is getting better or worse where you live?", "-", "___ is getting better, but ___ is getting worse."),
       ("Would you prefer to live in a big city or a small town?", "-", "I'd prefer ___ because ___."),
       ("What would make your city more liveable?", "-", "More ___ and better ___.")],
-challenge=("Talk for 60 seconds about how your city has changed: what it used to be like, what's different now and what you've had to get used to.", "-"),
+challenge=("Talk for 60 seconds about how your city has changed and is still changing. Use has become, is getting, and increasingly or more and more.", "-"),
 speaking=dict(
     part1=["What do you like about your city?", "Has your city changed much recently?",
            "Do you prefer old or modern buildings?", "Is it easy to get around your city?"],
@@ -1076,7 +1076,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 8
 dict(id="sleep", icon="😴", title="Sleep and health", ar="النوم والصحة",
 goals=[("I can talk about sleep, stress and health in detail.", "-"),
-       ("I can express wishes and preferences: I wish, If only, I'd rather, It's time.", "-"),
+       ("I can explain results: so tired that, such a long day that, so much… that.", "-"),
        ("I can give advice on healthy routines.", "-")],
 words="""
 😴 | sleep deprivation | الحرمان من النوم | Sleep deprivation affects your memory.
@@ -1152,10 +1152,10 @@ words="""
 😌 | soundly | بعمق (النوم) | The baby slept soundly.
 🧸 | sleep like a log | ينام كالقتيل | After the hike, I sleep like a log.
 👀 | sleep a wink | يغمض جفنه (في النفي) | I couldn't sleep a wink.
-🙏 | I wish | أتمنى | I wish I slept better.
-🔙 | regret not | يندم على عدم | I regret not going to bed earlier.
-🤷 | I'd rather | أفضّل | I'd rather sleep than go out.
-⏰ | it's time | حان الوقت | It's time you went to bed.
+😪 | nod off | يغفو | Try not to nod off in class.
+🌙 | pull an all-nighter | يسهر الليل كله | Some students pull an all-nighter before exams.
+⚡ | wired | مستثار لا يستطيع النوم | Coffee makes me wired.
+🏥 | night shift | المناوبة الليلية | Nurses often work the night shift.
 """,
 partners="""
 sleep deprivation | الحرمان من النوم
@@ -1168,38 +1168,38 @@ boost the immune system | يقوّي جهاز المناعة
 a sedentary lifestyle | نمط حياة خامل
 """
 ,
-grammar=dict(title="wish, if only, would rather, it's time", ar="-",
-en="I wish / If only + past simple is for a present situation we want to change: I wish I slept better. With the past perfect, it is a regret about the past: I wish I had gone to bed earlier. I wish + would is for something annoying we want someone to change: I wish you would turn off the TV. I'd rather + verb shows preference: I'd rather stay in. It's time + past simple means it should happen now: It's time we went home.",
-rows=[("Present wish", "wish / if only + past simple", "I wish I had more energy."), ("Past regret", "wish / if only + had + p.p.", "If only I hadn't drunk coffee."),
-      ("Preference", "would rather + verb · would rather + subject + past", "I'd rather you didn't call so late."), ("It's time", "It's time + subject + past simple", "It's time you saw a doctor.")],
+grammar=dict(title="Results: so … that, such … that", ar="-",
+en="Use so + adjective or adverb + that to show a result: I was so tired that I fell asleep on the sofa. Use such + (a) + adjective + noun + that: It was such a long day that I went to bed at nine. With amounts, use so much / so many / so little / so few + noun: I had so much coffee that I couldn't sleep. In speech, that is often left out: I was so tired I couldn't think.",
+rows=[("Adjective", "so + adjective + that", "I was so tired that I slept for ten hours."), ("Noun", "such (a) + adjective + noun + that", "It was such a noisy night that I barely slept."),
+      ("Amount", "so much / so many + noun + that", "I had so much caffeine that I couldn't sleep."), ("Adverb", "so + adverb + that", "She slept so soundly that she missed her alarm.")],
 practice="""
-I'm so tired. I wish I ___ (sleep) better. | slept
-I feel awful. If only I ___ (not / stay) up so late. | hadn't stayed
-I'd ___ stay at home than go out tonight. | rather
-It's late. It's time we ___ (go) to bed. | went
-I wish my neighbour ___ stop playing loud music. | would
+I was ___ tired that I fell asleep at my desk. | so
+It was ___ a long day that I went to bed at nine. | such
+I drank so ___ coffee that I couldn't sleep. | much
+There were so ___ mosquitoes that I didn't sleep a wink. | many
+She slept ___ soundly that she didn't hear the alarm. | so
 """),
 say="""
 Sleep deprivation affects your mood, memory and immune system. | -
-I tossed and turned all night. I wish I hadn't drunk coffee. | -
-It's time I took my sleep seriously. | -
-I'd rather go to bed early than watch another episode. | -
+I was so tired that I fell asleep on the sofa. | -
+It was such a noisy night that I hardly slept. | -
+I had so much coffee that I tossed and turned until three. | -
 Wind down an hour before bed, and keep your phone out of the bedroom. | -
 I slept like a log last night, so I feel well-rested today. | -
 """,
 dialog="""
 A | You look exhausted. Didn't you sleep? | -
-B | Not a wink. I was scrolling on my phone until three. | -
+B | Not a wink. I was so wired that I scrolled on my phone until three. | -
 A | You need a screen curfew. I stopped using my phone after ten, and it changed everything. | -
-B | I wish I could. But I'd rather relax with my phone than lie awake. | -
-A | Try a breathing exercise instead. Honestly, it's time you saw a sleep specialist. | -
-B | You're right. If only I'd listened to you months ago! | -
+B | It's such a hard habit to break, though. | -
+A | Try a breathing exercise instead. And if it goes on, see a sleep specialist. | -
+B | You're right. I'm so tired that I'll try anything. | -
 """,
-talk=[("How well do you usually sleep?", "-", "I usually sleep ___. I wish ___."),
+talk=[("How well do you usually sleep?", "-", "I usually sleep ___. When I'm stressed, ___."),
       ("What's your bedtime routine?", "-", "Before bed, I ___."),
-      ("What do you regret about your health habits?", "-", "If only I had ___."),
+      ("Describe a night when you couldn't sleep.", "-", "It was such a ___ night that ___."),
       ("Would you rather work early or late? Why?", "-", "I'd rather ___ because ___.")],
-challenge=("Talk for 60 seconds about sleep and stress in your life: your habits, what you wish were different and what it's time for you to change.", "-"),
+challenge=("Talk for 60 seconds about a night when you slept very badly or very well. Use so … that and such … that at least three times.", "-"),
 speaking=dict(
     part1=["How many hours do you usually sleep?", "Do you ever have a nap during the day?",
            "Are you a morning person or a night person?", "What do you do when you can't sleep?"],

@@ -585,7 +585,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 5
 dict(id="justice", icon="🧑‍⚖️", title="Law and justice", ar="القانون والعدالة",
 goals=[("I can discuss courts, crime and punishment.", "-"),
-       ("I can report what people said with precise reporting verbs: accuse, deny, urge, insist.", "-"),
+       ("I can talk about rules and rights formally: be required to, be entitled to, be to, shall.", "-"),
        ("I can weigh competing ideas of justice: punishment, deterrence and rehabilitation.", "-")],
 words="""
 ⚖️ | jurisprudence | الفقه القانوني | Islamic jurisprudence has a long history.
@@ -657,16 +657,16 @@ words="""
 ⚖️ | proportionate | متناسب | The punishment must be proportionate.
 😠 | harsh | قاسٍ | The sentence was too harsh.
 🍬 | lenient | متساهل | The judge was lenient.
-🗣️ | accuse someone of | يتّهم شخصًا بـ | Never accuse someone of lying without proof.
+📋 | be required to | يكون مطلوبًا منه نظامًا | You may be required to give evidence.
 🙅 | plead not guilty | يدفع ببراءته | He will plead not guilty.
-🙋 | admit to | يعترف بـ | Did she admit to taking the files?
-📣 | implore | يناشد، يتوسّل | I implore you to be lenient.
-✋ | insist on | يُصرّ على | He continues to insist on his innocence.
+⚖️ | be obliged to | يكون ملزمًا بـ | Employers may be obliged to pay damages.
+✅ | mandatory | إلزامي | Wearing a seat belt is mandatory.
+📜 | obligation | التزام | Parents have a legal obligation to send children to school.
 🗣️ | allegation | ادّعاء، اتّهام | He denied the allegation.
 ❓ | alleged | مزعوم | The alleged crime took place at night.
-⚠️ | warn against | يحذّر من | Doctors warn against eating too much salt.
-🙏 | apologise for | يعتذر عن | He must apologise for his behaviour.
-🧾 | blame someone for | يلوم شخصًا على | Don't blame someone for an accident they didn't cause.
+🆓 | exempt from | مُعفى من | Some students are exempt from the fee.
+📖 | shall | يجب (في نصوص الأنظمة والعقود) | The court shall decide within 30 days.
+🙋 | be entitled to | يحق له | You may be entitled to compensation.
 """,
 partners="""
 beyond reasonable doubt | دون أدنى شك معقول
@@ -679,38 +679,38 @@ act with impunity | يتصرّف دون خوف من العقاب
 settle out of court | يتسوّى خارج المحكمة
 """
 ,
-grammar=dict(title="Reporting verbs and their patterns", ar="-",
-en="Reporting verbs say more than say and tell, but each has its own pattern. Verb + -ing: deny, admit (to), suggest (He denied stealing the car). Verb + preposition + -ing: accuse someone of, blame someone for, insist on, apologise for (She accused him of lying). Verb + object + to-infinitive: urge, warn, advise, persuade (They urged the court to act). Verb + that: allege, claim, argue (Police allege that he stole it).",
-rows=[("Verb + -ing", "deny / admit (to) + -ing", "He admitted to taking it."), ("Verb + prep. + -ing", "accuse sb of / blame sb for", "They blamed him for losing."),
-      ("Verb + object + to", "urge / warn / advise sb to", "She urged him to confess."), ("Verb + that", "allege / claim that…", "He claims that he was at home.")],
+grammar=dict(title="Formal obligation and rights", ar="-",
+en="Laws and official texts say must and may formally. Be required to or be obliged to + verb: Witnesses are required to tell the truth. Be to + verb for an official instruction or arrangement: The defendant is to appear in court on Monday. Shall in laws and contracts: The tenant shall pay the rent monthly. Be entitled to for a right: Everyone is entitled to a fair trial. Be prohibited from + -ing for a ban: Visitors are prohibited from taking photos.",
+rows=[("Duty", "be required / obliged to + verb", "Jurors are required to stay silent."), ("Instruction", "be to + verb", "You are to report to the police daily."),
+      ("Laws and contracts", "shall + verb", "The court shall decide within 30 days."), ("Right / ban", "be entitled to · be prohibited from", "She is entitled to legal aid.")],
 practice="""
-He denied ___ (steal) the money. | stealing
-She accused him ___ lying in court. | of
-The lawyer urged the judge ___ be lenient. | to
-They blamed the driver ___ the accident. | for
-He insisted ___ seeing a lawyer. | on
+Witnesses are ___ to tell the truth. (it's their duty) | required / obliged
+The defendant ___ to appear in court on Monday. (an official arrangement) | is
+Every citizen is ___ to a fair trial. (it's their right) | entitled
+Visitors are prohibited ___ taking photos in court. | from
+The tenant ___ pay the rent on the first of each month. (contract language) | shall
 """),
 say="""
-Everyone has the right to a fair trial and the presumption of innocence. | -
-The defendant denied stealing the money, but CCTV footage proved otherwise. | -
+Everyone is entitled to a fair trial and the presumption of innocence. | -
+Witnesses are required to tell the truth under oath. | -
 Guilt must be proved beyond reasonable doubt. | -
 Critics argue that prison is not an effective deterrent. | -
 Restorative justice can reduce reoffending. | -
-The judge urged both sides to settle out of court. | -
+The defendant is to appear in court again next month. | -
 """,
 dialog="""
 A | Did you follow the fraud trial? | -
-B | Yes. The manager was accused of embezzlement. | -
-A | What did he say? | -
-B | He denied taking the money, but his accomplice admitted to everything. | -
-A | So what was the verdict? | -
-B | Guilty. His lawyer urged the judge to be lenient, but he got a custodial sentence. | -
+B | Yes. The manager was charged with embezzlement. | -
+A | Is he in prison now? | -
+B | Not yet. He's on bail, but he is obliged to report to the police every week. | -
+A | When is the verdict? | -
+B | The court is to announce it on Thursday. He's entitled to appeal, of course. | -
 """,
 talk=[("What is the purpose of prison?", "-", "Some argue it's a deterrent; others ___."),
-      ("Report a famous trial or case.", "-", "He was accused of ___. He denied ___."),
-      ("Should young offenders go to prison?", "-", "I'd urge judges to ___."),
+      ("What should every citizen be required to do?", "-", "Every citizen should be required to ___."),
+      ("What rights should young offenders have?", "-", "They should be entitled to ___."),
       ("Is the punishment always proportionate?", "-", "Sometimes it's too harsh, for example ___.")],
-challenge=("Report a short news story about a court case in 60 seconds. Use at least five different reporting verbs with the correct patterns.", "-"),
+challenge=("Explain the rules of a place you know, such as a school, a club or a workplace, in formal language for 60 seconds. Use be required to, be entitled to, be prohibited from and be to.", "-"),
 speaking=dict(
     part1=["Have you ever been a witness to anything?", "Do you like crime dramas?",
            "Are the laws in your country strict?", "Have you ever broken a rule at school?"],
@@ -722,7 +722,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 6
 dict(id="migration", icon="🧳", title="Migration and belonging", ar="الهجرة والانتماء",
 goals=[("I can discuss migration, identity and belonging.", "-"),
-       ("I can link ideas with advanced relative clauses: whereby, in which, none of whom.", "-"),
+       ("I can generalise precisely with articles: migrants, the migrant, the elderly.", "-"),
        ("I can talk at length about a place and what it means to me.", "-")],
 words="""
 🌍 | expatriate community | الجالية المغتربة | The expatriate community is large.
@@ -794,12 +794,12 @@ words="""
 🧑‍🤝‍🧑 | integrate into | يندمج في | It takes time to integrate into a new society.
 🙌 | embrace | يتقبّل، يحتضن | Learn to embrace the local culture.
 🧠 | straddle | يجمع بين، يقف على طرفين | Many writers straddle two cultures.
-🔗 | whereby | حيث، بموجبه | It's a system whereby workers need a sponsor.
-📍 | to whom | الذي إليه | She's the teacher to whom I owe everything.
-👥 | none of whom | لا أحد منهم | I met ten migrants, none of whom wanted to go back.
-🧾 | all of which | وكلّها | They faced many problems, all of which they solved.
-👤 | most of whom | معظمهم | The workers, most of whom are young, live nearby.
-❓ | by which | الذي بواسطته | Naturalisation is the process by which migrants become citizens.
+👵 | the elderly | كبار السن | The elderly often miss home.
+🧒 | the young | الشباب والصغار | The young adapt quickly.
+👋 | newcomer | قادم جديد | Every newcomer needs a friend.
+🏘️ | host community | المجتمع المضيف | The host community welcomed them.
+📝 | citizenship test | اختبار الجنسية | He passed the citizenship test.
+👨‍👩‍👧 | family reunification | لمّ شمل الأسرة | Family reunification can take years.
 """,
 partners="""
 a sense of belonging | الشعور بالانتماء
@@ -812,20 +812,20 @@ a melting pot | بوتقة انصهار
 keep in touch | يبقى على تواصل
 """
 ,
-grammar=dict(title="Advanced relative clauses", ar="-",
-en="Formal English links ideas inside one sentence with relative clauses. Put the preposition before which or whom: the city in which I grew up; the people with whom I work. Use whereby for a system or method: a scheme whereby workers can change jobs. Use quantity + of whom / of which: ten migrants, none of whom wanted to return; many problems, all of which were solved. Use whose for possession: a writer whose parents were refugees.",
-rows=[("Preposition + which", "in which / to whom", "the town in which I was born"), ("Method", "whereby", "a system whereby anyone can apply"),
-      ("Quantity", "none / most / all of whom / which", "students, most of whom are from Asia"), ("Possession", "whose + noun", "a family whose home was destroyed")],
+grammar=dict(title="Articles for generalising", ar="-",
+en="To talk about a group in general, use a plural noun with no article: Migrants send money home. Use the + adjective for a group of people: the elderly, the young, the poor. In formal writing, the + singular noun can mean a whole class: The migrant worker often lives far from family. Use the with nationalities that end in -sh, -ch or -ese: the British, the Japanese. Use no article with uncountable nouns in general: Migration changes cities (not The migration changes cities).",
+rows=[("Plural, no article", "migrants · refugees", "Refugees need safety first."), ("the + adjective", "the elderly · the young · the poor", "The young adapt quickly."),
+      ("the + singular (formal)", "the migrant worker", "The migrant worker sends money home."), ("Uncountable, no article", "migration · identity", "Identity is complicated.")],
 practice="""
-It's a city in ___ everyone is from somewhere else. | which
-I met ten migrants, none of ___ wanted to go back. | whom
-It's a scheme ___ workers can change employer. | whereby
-They faced many problems, all of ___ they solved. | which
-She's a writer ___ parents were refugees. | whose
+___ elderly often find it hardest to adapt. | The
+___ young usually learn a new language fastest. | The
+Many countries help ___ poor with housing. | the
+In formal writing: ___ migrant worker often lives far from family. | The
+___ Japanese have a word for this feeling of longing. | The
 """),
 say="""
-Riyadh is a city in which people from every continent live and work. | -
-I met many migrant workers, most of whom send remittances home. | -
+Migrants bring new skills, foods and ideas to a city. | -
+The young usually adapt faster than the elderly. | -
 Many second-generation migrants live between two worlds. | -
 It took me two years to feel at home and put down roots. | -
 A sense of belonging matters more than a passport. | -
@@ -835,15 +835,15 @@ dialog="""
 A | Where do you feel you belong? | -
 B | It's complicated. I'm a third culture kid. | -
 A | Meaning? | -
-B | I grew up in three countries, none of which feel completely like home. | -
-A | Do you ever feel like a fish out of water? | -
-B | Sometimes. But I have a hybrid identity, which I've learned to embrace. | -
+B | I grew up in three countries, and none of them feels completely like home. | -
+A | Is it harder for the older generation? | -
+B | Much harder. The young adapt quickly; the elderly often miss home all their lives. | -
 """,
-talk=[("Describe a place that means a lot to you.", "-", "It's the place in which ___."),
+talk=[("Describe a place that means a lot to you.", "-", "It's the place where ___."),
       ("Should migrants keep their own culture?", "-", "Integration doesn't mean assimilation; ___."),
-      ("What makes people feel they belong?", "-", "A sense of belonging comes from ___."),
-      ("How has migration changed your country?", "-", "Many workers, most of whom ___.")],
-challenge=("Speak for 60 seconds about a place you consider home. Use in which, whose, whereby and a quantity + of whom / which.", "-"),
+      ("Who finds it hardest to move to a new country?", "-", "The elderly ___, while the young ___."),
+      ("How has migration changed your country?", "-", "Migrants have brought ___.")],
+challenge=("Speak for 60 seconds about migration in your country. Generalise carefully: plural nouns, the + adjective (the young, the elderly) and no article with uncountable nouns.", "-"),
 speaking=dict(
     part1=["Where is your hometown?", "Have you ever lived in another country?",
            "Do you keep in touch with relatives abroad?", "What food reminds you of home?"],
@@ -989,7 +989,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 8
 dict(id="education", icon="🎓", title="Education and merit", ar="التعليم والجدارة",
 goals=[("I can discuss fairness in education, exams and opportunity.", "-"),
-       ("I can express wishes and regrets: I wish, if only, it's high time, would rather.", "-"),
+       ("I can say what schools make, let and help students do: make, let, allow, enable, force.", "-"),
        ("I can argue about talent, effort and privilege.", "-")],
 words="""
 🏅 | on merit | على أساس الجدارة | Places are awarded on merit.
@@ -1057,13 +1057,13 @@ words="""
 🧒 | early years | مرحلة الطفولة المبكرة | The early years shape everything.
 🎓 | brain drain | هجرة العقول | Poor countries suffer brain drain.
 ⏳ | late starter | من بدأ متأخرًا | I was a late starter in English.
-🙏 | wish I'd | ليتني | I wish I'd studied harder.
-😔 | looking back | بالنظر إلى الماضي | Looking back, I should have studied medicine.
-⏰ | it's high time | آن الأوان | It's high time schools changed.
-🤔 | would rather | يفضّل أن | I'd rather you didn't use your phone in class. I would rather study alone.
-💭 | wish someone would | ليت أحدًا (تذمّر) | I wish someone would fix the air conditioning.
-🔄 | kick myself | ألوم نفسي بشدّة | I could kick myself for missing it.
-😮‍💨 | it's about time | حان الوقت | It's about time exams were reformed.
+🔓 | enable | يمكّن | Grants can enable poor students to study.
+⛓️ | compel | يُجبر | The law can compel schools to change.
+🚧 | deter | يُثني، يردع | High fees can deter good students.
+📝 | teach to the test | يدرّس من أجل الاختبار فقط | Many schools teach to the test.
+🥄 | spoon-feed | يلقّن | Don't spoon-feed your students.
+🧭 | independent learner | متعلّم مستقل | She's an independent learner.
+🕰️ | allow for | يتيح، يترك مجالًا لـ | The timetable should allow for breaks.
 """,
 partners="""
 a level playing field | تكافؤ الفرص
@@ -1076,38 +1076,38 @@ take a gap year | يأخذ سنة فاصلة
 graduate with honours | يتخرّج مع مرتبة الشرف
 """
 ,
-grammar=dict(title="Wishes, regrets and preferences", ar="-",
-en="Use wish / if only + past simple for a present situation you want to be different: I wish I spoke French. Use wish / if only + past perfect for past regrets: If only I had studied harder. Use wish + would to complain about other people's behaviour: I wish he would listen. It's (high / about) time + past simple says something should already have happened: It's high time schools changed. Would rather + past simple for preferences about other people: I'd rather you stayed.",
-rows=[("Present wish", "wish / if only + past simple", "I wish I had more time."), ("Past regret", "wish / if only + past perfect", "If only I had known."),
-      ("Complaint", "wish + someone + would", "I wish they would stop talking."), ("Urgency", "It's high time + past simple", "It's high time we left.")],
+grammar=dict(title="Causative verbs: make, let, allow, enable, force", ar="-",
+en="Make and let take an object + base form, with no to: Exams make students memorise facts. Good teachers let students ask questions. Allow, enable, force, encourage and require take an object + to-infinitive: Scholarships enable poor students to attend. League tables force schools to teach to the test. Help works with or without to. In the passive, make takes to: We were made to wear a uniform.",
+rows=[("No to", "make / let + object + verb", "Exams make us memorise."), ("With to", "allow / enable / force + object + to", "Grants enable students to study."),
+      ("Help", "help + object + (to) verb", "Tutors help pupils (to) catch up."), ("Passive", "be made to · be allowed to", "We were made to stand up.")],
 practice="""
-I wish I ___ studied harder at school. (past regret) | had
-If ___ I had listened to my teacher! | only
-It's high time schools ___ (change). | changed
-I'd rather you ___ (not use) your phone in class. | didn't
-I wish teachers ___ give less homework. | would
+Exams make students ___ facts. (memorise) | memorise
+Good teachers let students ___ questions. (ask) | ask
+Scholarships enable poor students ___ attend university. | to
+We were made ___ wear a uniform at school. | to
+The new rules force schools ___ publish their results. | to
 """),
 say="""
-I wish I had studied harder when I was at school. | -
-It's high time universities stopped relying only on exams. | -
+Exams often make students memorise rather than think. | -
+Scholarships enable talented students to study abroad. | -
 Exams are meant to create a level playing field, but they don't always. | -
 Grit and perseverance matter more than innate ability. | -
-If only I had known about the scholarship earlier! | -
-I'd rather schools focused on curiosity than on cramming. | -
+Good teachers let students make mistakes. | -
+League tables force schools to teach to the test. | -
 """,
 dialog="""
 A | How did your exams go? | -
-B | Not great. I wish I had started revising earlier. | -
-A | Did you cram the night before? | -
-B | I did. If only I had listened to my teacher. | -
-A | Don't worry. Lots of people are late bloomers. | -
-B | True. But it's high time I took my studies seriously. | -
+B | Not great. Our school made us memorise everything. | -
+A | Did your teachers let you ask questions? | -
+B | Hardly. The exam system forces them to rush through the syllabus. | -
+A | My university is different. It allows students to choose their own projects. | -
+B | Lucky you. That enables you to learn what you actually care about. | -
 """,
-talk=[("What do you regret about your education?", "-", "I wish I had ___. If only ___."),
+talk=[("What did your school make you do?", "-", "My school made us ___."),
       ("Are exams a fair way to choose students?", "-", "They create a level playing field, but ___."),
-      ("What should change in schools?", "-", "It's high time schools ___."),
+      ("What should schools let students do?", "-", "Schools should let students ___ and allow them to ___."),
       ("Talent or hard work: which matters more?", "-", "I'd say grit, because ___.")],
-challenge=("Talk for 60 seconds about your education: one regret, one wish for the future and one thing it's high time schools changed.", "-"),
+challenge=("Talk for 60 seconds about your school: what it made you do, what it let you do, and what a good school should enable students to do.", "-"),
 speaking=dict(
     part1=["What did you enjoy most at school?", "Did you have a favourite teacher?",
            "Do you prefer exams or coursework?", "Would you like to study again in the future?"],
@@ -1387,7 +1387,7 @@ speaking=dict(
 # ─────────────────────────────────────────────── 11
 dict(id="media", icon="📰", title="Media and truth", ar="الإعلام والحقيقة",
 goals=[("I can discuss journalism, misinformation and media literacy.", "-"),
-       ("I can focus attention with cleft sentences: It was… that, What… is, All I…", "-"),
+       ("I can talk about facts and doubts with noun clauses: the fact that, whether, what.", "-"),
        ("I can evaluate sources and claims critically.", "-")],
 words="""
 🎭 | disinformation | التضليل المتعمَّد | Disinformation is spread on purpose.
@@ -1462,12 +1462,12 @@ words="""
 🛑 | content moderation | الإشراف على المحتوى | Content moderation is difficult.
 🤖 | bot | حساب آلي | Many accounts were bots. A bot posted thousands of times.
 🧪 | astroturfing | الحملات الشعبية المزيّفة | Astroturfing creates fake public support.
-💬 | it was not until | لم … إلا عندما | It was not until 2010 that the truth came out.
-❓ | what worries me is | ما يقلقني هو | What worries me is the speed.
-🔂 | all I want is | كل ما أريده هو | All I want is the truth.
-🎯 | the thing that | الشيء الذي | The thing that surprised me was the reaction.
-🧾 | the one thing | الشيء الوحيد | The one thing I trust is the radio.
-👤 | the person who | الشخص الذي | The person who leaked it was never found.
+📌 | the fact that | حقيقة أن | The fact that it's popular proves nothing.
+❓ | whether or not | سواء أكان ذلك أم لا | Whether or not it's true, people share it.
+🌫️ | it remains unclear whether | لا يزال غير واضح ما إذا | It remains unclear whether the photo is real.
+⚖️ | regardless of whether | بغضّ النظر عمّا إذا | Share facts regardless of whether they are popular.
+🤷 | there is no telling | لا يمكن معرفة | There is no telling who started it.
+🎯 | it is no coincidence that | ليس من قبيل المصادفة أن | It is no coincidence that the story spread before the vote.
 """,
 partners="""
 take it with a pinch of salt | يأخذه بتحفّظ
@@ -1480,38 +1480,38 @@ the news cycle | دورة الأخبار
 media literacy | التربية الإعلامية
 """
 ,
-grammar=dict(title="Cleft sentences for emphasis", ar="-",
-en="Cleft sentences split one sentence into two parts to focus on new or important information. It-clefts: It was a student that / who exposed the story (not a journalist). Wh-clefts: What worries me is the speed (= The speed worries me). All-clefts: All I want is the truth (= only the truth). Other focus phrases: The thing that…, The reason why… is…, The person who… These are very useful for sounding natural and emphatic in IELTS speaking.",
-rows=[("It-cleft", "It is / was + focus + that / who…", "It was the photo that went viral."), ("Wh-cleft", "What + clause + is / was…", "What I need is evidence."),
-      ("All-cleft", "All + subject + verb + is…", "All you have to do is check."), ("Reason", "The reason why… is that…", "The reason why it spread is that it was shocking.")],
+grammar=dict(title="Noun clauses: the fact that, whether, what", ar="-",
+en="A noun clause does the job of a noun in the sentence. The fact that + clause: The fact that it went viral doesn't make it true. Whether (or not) + clause for doubt: It remains unclear whether the photo is real. What + clause for a thing: What the article claims is misleading. After know, ask, check and wonder, a question word is followed by statement word order: Nobody knows who took the photo. I wonder whether it is true (not whether is it true).",
+rows=[("A fact", "the fact that + clause", "The fact that it's popular proves nothing."), ("Doubt", "whether (or not) + clause", "I can't tell whether it's real."),
+      ("A thing", "what + clause + verb", "What he said was taken out of context."), ("Hidden question", "know / check + who / where + statement order", "Check who wrote it.")],
 practice="""
-___ was a student that exposed the story. | It
-___ worries me is how fast lies spread. | What
-All I want ___ the truth. | is
-The reason ___ people share fake news is emotion. | why
-It was the photo ___ went viral, not the article. | that
+The ___ that a story goes viral doesn't make it true. | fact
+It remains unclear ___ the photo is genuine. | whether
+___ the article claims is simply false. | What
+Always check ___ wrote the story. (which person) | who
+I wonder whether the quote ___ real. (be) | is
 """),
 say="""
-What worries me most is how quickly false stories spread. | -
-It was a citizen journalist who filmed the event, not a TV crew. | -
-Always fact-check a story before you share it. | -
+The fact that a story goes viral doesn't make it true. | -
+It remains unclear whether the video was edited. | -
+Always check the facts before you share a story. | -
 Take anything you read online with a pinch of salt. | -
-The quote was taken out of context to start a smear campaign. | -
-All we need is a little more media literacy. | -
+What the article claims was taken out of context. | -
+Nobody knows who started the rumour. | -
 """,
 dialog="""
 A | Did you see that video of the shark in the street? | -
-B | It was doctored. A fact-checker debunked it. | -
+B | It was doctored. A fact-checker exposed it. | -
 A | Really? Everyone was sharing it. | -
-B | That's the problem. What spreads fastest is what makes people emotional. | -
+B | That's the problem. The fact that a video is shocking makes people share it. | -
 A | How did they know it was fake? | -
-B | They did a reverse image search. It was an old photo taken out of context. | -
+B | They checked where the photo first appeared. It was an old picture from a film. | -
 """,
 talk=[("Where do you get your news?", "-", "What I usually read is ___."),
-      ("Why do people believe conspiracy theories?", "-", "The reason why is that ___."),
-      ("How can you check if a story is true?", "-", "All you have to do is ___."),
-      ("Should social media remove false posts?", "-", "What worries me is ___.")],
-challenge=("Talk for 60 seconds about misinformation: why it spreads and how to fight it. Use an it-cleft, a what-cleft and an all-cleft.", "-"),
+      ("Why do people believe conspiracy theories?", "-", "The fact that ___ makes people ___."),
+      ("How can you check if a story is true?", "-", "Check who ___ and whether ___."),
+      ("Should social media remove false posts?", "-", "It depends on whether ___.")],
+challenge=("Talk for 60 seconds about misinformation: why it spreads and how to check a story. Use the fact that, whether and a what-clause.", "-"),
 speaking=dict(
     part1=["How do you usually get the news?", "Do you trust what you read online?",
            "Have you ever shared something that wasn't true?", "Do you watch the news on TV?"],
