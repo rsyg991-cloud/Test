@@ -66,8 +66,8 @@ The logo comes from the site (`public/brand/`).
 | Book | Level | Words (cumulative, approx.) | Status |
 |---|---|---|---|
 | A0 · First words | A0 | 331 + 72 phrases | Done (62 pages) |
-| 1 · First steps | A0 → A1 | 812 (481 new) | Done (78 pages) |
-| 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (94 pages) |
+| 1 · First steps | A0 → A1 | 812 (481 new) | Done (77 pages) |
+| 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (93 pages) |
 | 3 · Ready for IELTS | A2 → B1 | ~2,500 | Not started |
 | 4 · Foundation | B1 → B1+ | ~3,300 | Not started |
 | 5 · Development | B1+ → B2 | ~4,500 | Not started |

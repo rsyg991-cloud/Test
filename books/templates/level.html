@@ -63,6 +63,11 @@
 .cando .u { font: 700 9pt "Mono"; color: var(--action); margin-top: 2.5mm; }
 .cando div.g { display: grid; grid-template-columns: 6mm 1fr 1fr; gap: 2mm; padding: .8mm 0; border-bottom: 1px dotted var(--line); }
 .cando [lang="ar"] { font-size: 9.5pt; line-height: 1.4; }
+/* The book's last page lists every unit's goals: set tighter so it stays on one page. */
+.cando.all { font-size: 9.5pt; line-height: 1.3; }
+.cando.all .u { margin-top: 1.6mm; }
+.cando.all div.g { padding: .35mm 0; }
+.cando.all [lang="ar"] { font-size: 9pt; line-height: 1.3; }
 .selfc { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; font-size: 10.5pt; }
 .selfc [lang="ar"] { display: block; font-size: 9.5pt; line-height: 1.4; margin-left: 5.5mm; }
 .pr .ex { margin-bottom: 3mm; padding: 3mm 4mm; }
@@ -276,7 +281,7 @@
 <!-- CAN DO -->
 <div class="pb">
   <div class="head"><div><h2>Can you <span class="hl">do it</span>?</h2></div>{% if ARS %}<div class="ar" lang="ar">هل تستطيع؟</div>{% endif %}</div>
-  <div class="cando">
+  <div class="cando all">
   {% for u in units %}<div class="u">{{ u.icon }} UNIT {{ u.n }} · {{ u.title|upper }}</div>
     {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% else %}<span></span>{% endif %}</div>{% endfor %}
   {% endfor %}

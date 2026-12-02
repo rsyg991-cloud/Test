@@ -13,7 +13,7 @@
    "titleAr": "الحروف الإنجليزية",
    "src": "/books/a0/0.1.mp3",
    "duration": 43.5,
-   "hash": "29e9aac95676",
+   "hash": "a28d5a0ea82c",
    "sections": [
     {
      "heading": "Say the letters",
@@ -158,10 +158,10 @@
    "titleAr": "الحروف A، B، C",
    "src": "/books/a0/LA.mp3",
    "duration": 41.5,
-   "hash": "7605fe9cae41",
+   "hash": "04598d370e27",
    "sections": [
     {
-     "heading": "A",
+     "heading": "Letter A",
      "lines": [
       {
        "speaker": null,
@@ -186,7 +186,7 @@
      ]
     },
     {
-     "heading": "B",
+     "heading": "Letter B",
      "lines": [
       {
        "speaker": null,
@@ -211,7 +211,7 @@
      ]
     },
     {
-     "heading": "C",
+     "heading": "Letter C",
      "lines": [
       {
        "speaker": null,
@@ -243,10 +243,10 @@
    "titleAr": "الحروف D، E، F",
    "src": "/books/a0/LD.mp3",
    "duration": 42.2,
-   "hash": "27c95215d7f9",
+   "hash": "3582a7218954",
    "sections": [
     {
-     "heading": "D",
+     "heading": "Letter D",
      "lines": [
       {
        "speaker": null,
@@ -271,7 +271,7 @@
      ]
     },
     {
-     "heading": "E",
+     "heading": "Letter E",
      "lines": [
       {
        "speaker": null,
@@ -296,7 +296,7 @@
      ]
     },
     {
-     "heading": "F",
+     "heading": "Letter F",
      "lines": [
       {
        "speaker": null,
@@ -328,10 +328,10 @@
    "titleAr": "الحروف G، H، I",
    "src": "/books/a0/LG.mp3",
    "duration": 41.0,
-   "hash": "7642dcbf2cd4",
+   "hash": "ba8873e32eff",
    "sections": [
     {
-     "heading": "G",
+     "heading": "Letter G",
      "lines": [
       {
        "speaker": null,
@@ -356,7 +356,7 @@
      ]
     },
     {
-     "heading": "H",
+     "heading": "Letter H",
      "lines": [
       {
        "speaker": null,
@@ -381,7 +381,7 @@
      ]
     },
     {
-     "heading": "I",
+     "heading": "Letter I",
      "lines": [
       {
        "speaker": null,
@@ -413,10 +413,10 @@
    "titleAr": "الحروف J، K، L",
    "src": "/books/a0/LJ.mp3",
    "duration": 42.0,
-   "hash": "5f8686b7a48f",
+   "hash": "f200148de7be",
    "sections": [
     {
-     "heading": "J",
+     "heading": "Letter J",
      "lines": [
       {
        "speaker": null,
@@ -441,7 +441,7 @@
      ]
     },
     {
-     "heading": "K",
+     "heading": "Letter K",
      "lines": [
       {
        "speaker": null,
@@ -466,7 +466,7 @@
      ]
     },
     {
-     "heading": "L",
+     "heading": "Letter L",
      "lines": [
       {
        "speaker": null,
@@ -498,10 +498,10 @@
    "titleAr": "الحروف M، N، O",
    "src": "/books/a0/LM.mp3",
    "duration": 42.5,
-   "hash": "3fc4f2c5a55b",
+   "hash": "53947b466b14",
    "sections": [
     {
-     "heading": "M",
+     "heading": "Letter M",
      "lines": [
       {
        "speaker": null,
@@ -526,7 +526,7 @@
      ]
     },
     {
-     "heading": "N",
+     "heading": "Letter N",
      "lines": [
       {
        "speaker": null,
@@ -551,7 +551,7 @@
      ]
     },
     {
-     "heading": "O",
+     "heading": "Letter O",
      "lines": [
       {
        "speaker": null,
@@ -583,10 +583,10 @@
    "titleAr": "الحروف P، Q، R",
    "src": "/books/a0/LP.mp3",
    "duration": 42.4,
-   "hash": "2843078efdb7",
+   "hash": "cafa6ef3c06a",
    "sections": [
     {
-     "heading": "P",
+     "heading": "Letter P",
      "lines": [
       {
        "speaker": null,
@@ -611,7 +611,7 @@
      ]
     },
     {
-     "heading": "Q",
+     "heading": "Letter Q",
      "lines": [
       {
        "speaker": null,
@@ -636,7 +636,7 @@
      ]
     },
     {
-     "heading": "R",
+     "heading": "Letter R",
      "lines": [
       {
        "speaker": null,
@@ -668,10 +668,10 @@
    "titleAr": "الحروف S، T، U",
    "src": "/books/a0/LS.mp3",
    "duration": 42.4,
-   "hash": "4b050c5bd759",
+   "hash": "626e5e6ea281",
    "sections": [
     {
-     "heading": "S",
+     "heading": "Letter S",
      "lines": [
       {
        "speaker": null,
@@ -696,7 +696,7 @@
      ]
     },
     {
-     "heading": "T",
+     "heading": "Letter T",
      "lines": [
       {
        "speaker": null,
@@ -721,7 +721,7 @@
      ]
     },
     {
-     "heading": "U",
+     "heading": "Letter U",
      "lines": [
       {
        "speaker": null,
@@ -753,10 +753,10 @@
    "titleAr": "الحروف V، W، X",
    "src": "/books/a0/LV.mp3",
    "duration": 43.0,
-   "hash": "a2c7d9b5b857",
+   "hash": "de26c49d6b42",
    "sections": [
     {
-     "heading": "V",
+     "heading": "Letter V",
      "lines": [
       {
        "speaker": null,
@@ -781,7 +781,7 @@
      ]
     },
     {
-     "heading": "W",
+     "heading": "Letter W",
      "lines": [
       {
        "speaker": null,
@@ -806,7 +806,7 @@
      ]
     },
     {
-     "heading": "X",
+     "heading": "Letter X",
      "lines": [
       {
        "speaker": null,
@@ -838,10 +838,10 @@
    "titleAr": "الحروف Y، Z",
    "src": "/books/a0/LY.mp3",
    "duration": 28.2,
-   "hash": "b4ab76e05689",
+   "hash": "71210b672f55",
    "sections": [
     {
-     "heading": "Y",
+     "heading": "Letter Y",
      "lines": [
       {
        "speaker": null,
@@ -866,7 +866,7 @@
      ]
     },
     {
-     "heading": "Z",
+     "heading": "Letter Z",
      "lines": [
       {
        "speaker": null,
@@ -898,7 +898,7 @@
    "titleAr": "الأرقام",
    "src": "/books/a0/N.mp3",
    "duration": 83.1,
-   "hash": "dcc0827cc997",
+   "hash": "e4fb0ad09a98",
    "sections": [
     {
      "heading": "0 to 20",
@@ -1108,7 +1108,7 @@
    "titleAr": "الألوان",
    "src": "/books/a0/T1.mp3",
    "duration": 83.0,
-   "hash": "b1f6e3561a68",
+   "hash": "e5135d20ff19",
    "sections": [
     {
      "heading": "Words",
@@ -1258,7 +1258,7 @@
    "titleAr": "العائلة",
    "src": "/books/a0/T2.mp3",
    "duration": 90.0,
-   "hash": "10494b64542a",
+   "hash": "e852a42b2117",
    "sections": [
     {
      "heading": "Words",
@@ -1408,7 +1408,7 @@
    "titleAr": "جسمي",
    "src": "/books/a0/T3.mp3",
    "duration": 84.6,
-   "hash": "62e5dd0aac36",
+   "hash": "886e0e8f9cde",
    "sections": [
     {
      "heading": "Words",
@@ -1558,7 +1558,7 @@
    "titleAr": "الملابس",
    "src": "/books/a0/T4.mp3",
    "duration": 88.7,
-   "hash": "b65b8b157387",
+   "hash": "31f7aa24b0b3",
    "sections": [
     {
      "heading": "Words",
@@ -1708,7 +1708,7 @@
    "titleAr": "الطعام والمشروبات",
    "src": "/books/a0/T5.mp3",
    "duration": 102.3,
-   "hash": "e9f3277064fb",
+   "hash": "eb167480bcc5",
    "sections": [
     {
      "heading": "Words",
@@ -1878,7 +1878,7 @@
    "titleAr": "الفواكه والخضروات",
    "src": "/books/a0/T6.mp3",
    "duration": 99.0,
-   "hash": "83382e822d02",
+   "hash": "b0717949cb53",
    "sections": [
     {
      "heading": "Words",
@@ -2038,7 +2038,7 @@
    "titleAr": "بيتي",
    "src": "/books/a0/T7.mp3",
    "duration": 91.8,
-   "hash": "e10b2112f979",
+   "hash": "ad4c56f3e3d7",
    "sections": [
     {
      "heading": "Words",
@@ -2198,7 +2198,7 @@
    "titleAr": "المدرسة والعمل",
    "src": "/books/a0/T8.mp3",
    "duration": 95.6,
-   "hash": "ef2d9d01c67d",
+   "hash": "a96f1d0e99a9",
    "sections": [
     {
      "heading": "Words",
@@ -2358,7 +2358,7 @@
    "titleAr": "الحيوانات",
    "src": "/books/a0/T9.mp3",
    "duration": 92.3,
-   "hash": "3c277e37cf5e",
+   "hash": "a77337750520",
    "sections": [
     {
      "heading": "Words",
@@ -2518,7 +2518,7 @@
    "titleAr": "أماكن في المدينة",
    "src": "/books/a0/T10.mp3",
    "duration": 96.2,
-   "hash": "551218b3dc3a",
+   "hash": "d2ea89c75531",
    "sections": [
     {
      "heading": "Words",
@@ -2678,7 +2678,7 @@
    "titleAr": "المواصلات",
    "src": "/books/a0/T11.mp3",
    "duration": 85.5,
-   "hash": "c3fd850c4475",
+   "hash": "a16b9cad9c8e",
    "sections": [
     {
      "heading": "Words",
@@ -2828,7 +2828,7 @@
    "titleAr": "الوظائف",
    "src": "/books/a0/T12.mp3",
    "duration": 88.6,
-   "hash": "2112a5374309",
+   "hash": "ff1ea1eca5e1",
    "sections": [
     {
      "heading": "Words",
@@ -2978,7 +2978,7 @@
    "titleAr": "الطقس والفصول",
    "src": "/books/a0/T13.mp3",
    "duration": 85.5,
-   "hash": "ae8779cd65d8",
+   "hash": "684bff5f7fd5",
    "sections": [
     {
      "heading": "Words",
@@ -3128,7 +3128,7 @@
    "titleAr": "الأيام والوقت",
    "src": "/books/a0/T14.mp3",
    "duration": 95.1,
-   "hash": "bfc551c1e340",
+   "hash": "d052acf83661",
    "sections": [
     {
      "heading": "Words",
@@ -3288,7 +3288,7 @@
    "titleAr": "أفعال يومية",
    "src": "/books/a0/T15.mp3",
    "duration": 101.7,
-   "hash": "a39300a6e87e",
+   "hash": "6857ab966e98",
    "sections": [
     {
      "heading": "Words",
@@ -3458,7 +3458,7 @@
    "titleAr": "الصفات والأضداد",
    "src": "/books/a0/T16.mp3",
    "duration": 102.0,
-   "hash": "2ce2d8220cce",
+   "hash": "1835e6104f49",
    "sections": [
     {
      "heading": "Words",
@@ -3628,7 +3628,7 @@
    "titleAr": "المشاعر",
    "src": "/books/a0/T17.mp3",
    "duration": 84.4,
-   "hash": "930d8b83daba",
+   "hash": "558bcc027ef7",
    "sections": [
     {
      "heading": "Words",
@@ -3778,7 +3778,7 @@
    "titleAr": "وقت الفراغ",
    "src": "/books/a0/T18.mp3",
    "duration": 96.4,
-   "hash": "279b62d0a0ca",
+   "hash": "5bbe32ac2f1e",
    "sections": [
     {
      "heading": "Words",
@@ -3938,7 +3938,7 @@
    "titleAr": "أول 20 جملة",
    "src": "/books/a0/S.mp3",
    "duration": 136.3,
-   "hash": "175eb25a1efb",
+   "hash": "f6d3e7a58115",
    "sections": [
     {
      "heading": "Say each sentence",
