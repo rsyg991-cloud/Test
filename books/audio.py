@@ -24,9 +24,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 REPO = ROOT.parent
 sys.path.insert(0, str(ROOT))
 
-NARRATOR = "af_heart"
+# British English throughout, like the books' spelling and the IELTS test (December 2026).
+NARRATOR = "bf_emma"
 EXAMINER = "bm_george"  # IELTS examiner on the speaking pages
-VOICES = {"female": ["af_bella", "af_nicole"], "male": ["am_michael", "am_puck"]}
+VOICES = {"female": ["bf_isabella", "bf_alice"], "male": ["bm_lewis", "bm_daniel"]}
 
 
 def load(name):

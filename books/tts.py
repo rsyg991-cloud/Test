@@ -1,4 +1,4 @@
-"""Kokoro text-to-speech for the books, with the site's voices and pronunciation fixes.
+"""Kokoro text-to-speech for the books: British English voices and pronunciation, with fixes for names.
 
 Setup: Python 3.12 with misaki[en], kokoro-onnx,
 soundfile and spaCy's en_core_web_sm, plus kokoro-v1.0.onnx and voices-v1.0.bin from
@@ -16,6 +16,15 @@ REPO = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts" / "audio"))
 from pronunciations import LEXICON  # noqa: E402  the site's list of names Kokoro gets wrong
 
+
+
+def british(ph):
+    """The lexicon's US phonemes for British voices: the British goat vowel (O → Q). The r stays:
+    the lexicon is mostly Arabic names, and Arabic pronounces it (Omar, Turki, Bakr)."""
+    return ph.replace("O", "Q")
+
+
+LEXICON = {w: british(p) for w, p in LEXICON.items()}
 SR = 24000
 WORD = re.compile(r"(?<![\w'-])(" + "|".join(sorted(map(re.escape, LEXICON), key=len, reverse=True)) + r")(?![\w-])")
 SPELLED = re.compile(r"\b(?:[A-Z]-)+[A-Z]\b")
@@ -27,7 +36,7 @@ class Voice:
         from kokoro_onnx import Kokoro
         from misaki import en, espeak
         self.kokoro = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
-        self.g2p = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False))
+        self.g2p = en.G2P(trf=False, british=True, fallback=espeak.EspeakFallback(british=True))  # British English
         self.speed = speed
 
     def phonemes(self, text):

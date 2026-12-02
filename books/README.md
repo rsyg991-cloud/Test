@@ -24,7 +24,8 @@ repository's `README.md`); the site sends them on to the unit that holds the tra
 
 ## Audio
 
-One recording per QR code, made with Kokoro, played on the book's companion pages (`/books/<slug>`):
+One recording per QR code, made with Kokoro in British English (British voices and pronunciation,
+like the books' spelling and the IELTS test), played on the book's companion pages (`/books/<slug>`):
 
 ```bash
 python audio.py --model DIR a0 b1          # records what changed; --force records everything
@@ -40,7 +41,9 @@ examples) and `.4` (say-it sentences and the conversation), plus `.5` from Book 
 `book1.py`'s format: run `audio.py` with its slug (`b2` …) and add its JSON to
 `content/books/index.ts` (`BOOK_SLUGS`); `tests/books-audio.test.ts` checks every QR code has its recording.
 Setup (Python 3.12, model files) is in `tts.py`. A gap (`___`) becomes a pause; names Kokoro gets
-wrong go in `scripts/audio/pronunciations.py`. Dialogue voices follow the names speakers give.
+wrong go in `scripts/audio/pronunciations.py` (US notation; `tts.py` adapts it). Voices: `bf_emma`
+narrates, `bm_george` is the IELTS examiner, and dialogue voices (`bf_isabella`, `bf_alice`,
+`bm_lewis`, `bm_daniel`) follow the names speakers give.
 
 `audio.py` also stores where each line starts and ends, so the site can play one word or sentence on
 its own. Recordings made before it did that get their timings from `python timings.py <slugs>`, which
@@ -89,16 +92,16 @@ The logo comes from the site (`public/brand/`).
 | A0 · First words | A0 | 331 + 72 phrases | Done (62 pages) |
 | 1 · First steps | A0 → A1 | 812 (481 new) | Done (77 pages) |
 | 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (93 pages) |
-| 3 · Ready for IELTS | A2 → B1 | 2,483 (882 new) | Done (104 pages) |
-| 4 · Foundation | B1 → B1+ | 3,278 (795 new) | Done (104 pages) |
+| 3 · Ready for IELTS | A2 → B1 | 2,483 (882 new) | Done (105 pages) |
+| 4 · Foundation | B1 → B1+ | 3,278 (795 new) | Done (103 pages) |
 | 5 · Development | B1+ → B2 | 4,354 (1,076 new) | Done (118 pages) |
 | 6 · Advanced | B2 → C1 | 5,314 (960 new) | Done (118 pages) |
-| 7 · Exam Mastery | C1 | 6,238 (924 new) | Done (114 pages) |
+| 7 · Exam Mastery | C1 | 6,238 (924 new) | Done (116 pages) |
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
 **Status:** all eight books are written. Next: finish recording Books 6 and 7
-(`audio.py --model DIR b6 b7`, then `python timings.py b6 b7` for tracks recorded before December 3),
+(all books are being re-recorded in British English, December 2026),
 then set the real site address in `content/site.json` and rebuild every book so the QR codes go live.
 Books 4–7 have `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk
 carry "-" in the Arabic field and each grammar box has an English note in `en`. The review groups
@@ -107,9 +110,29 @@ IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the
 then pauses for the answer).
 
 Writing a book: `build_level.py` prints a note for every example that doesn't contain its word
-exactly (write the base form in the example) and lists words taught in an earlier book or unit:
-replace those so the new-word count is right. Units with more than 40 words get a third word page
-on their own. The cover's promise and outcomes flow in one column above the footer: keep the promise
+(the word itself or a common form: plural, -s, -ed, -ing, a few irregular pasts) and lists words
+taught in an earlier book or unit: replace those so the new-word count is right. Keep examples to
+one natural sentence; don't add a second sentence just to repeat the word. Word pages hold 18 words
+on the first page, then share the rest evenly by estimated row height (`split_word_pages`), so no
+page is left nearly empty.
+
+Each level book's content file also has:
+- `ODD`: the reviews' Odd one out, 16 hand-picked sets (four per review): three words that share
+  one plain category and one word outside it. The builder checks every word comes from that
+  review's units and none appears twice; the answer key prints the category.
+- `BOOK["ielts"]` (Books 3–7): the IELTS speaking page's instructions and its self-check under the
+  four official criteria (Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy,
+  Pronunciation), growing with the level.
+- `BOOK["challenge_checks"]`: the 60-second challenge's self-check, growing with the level.
+
+Grammar practice: 5 items per unit in Books 1–4, 8 in Books 5–7. When a gap takes more than one
+right answer, write them all: `got / had` (the key prints them; the site accepts any). Each grammar
+point appears once in the series: check the contents pages before choosing one. The box exercise
+blanks the unit's words in its say-it sentences, conversation and grammar examples, not in the
+word-page examples.
+
+Promises: covers, outcomes and goals say only what the book contains. Books 3–7 practise IELTS
+Speaking; IELTS reading, listening and writing belong to a separate supplementary book (planned). The cover's promise and outcomes flow in one column above the footer: keep the promise
 to about two lines and each outcome short, or the column runs out of room. Inside Arabic text, write English phrases without parentheses around them and list
 them with «و» rather than long " / " lists, or the reading order breaks.
 

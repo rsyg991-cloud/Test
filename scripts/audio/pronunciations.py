@@ -1,7 +1,7 @@
 """
 Pronunciations Kokoro's phonemizer (misaki) doesn't know or gets wrong: mostly Arabic names.
-Phonemes are in misaki's (US) notation; see https://github.com/hexgrad/misaki/blob/main/EN_PHONES.md
-Add a word here and re-run generate.py with --force to re-record the texts that use it.
+Phonemes are in misaki's US notation (books/tts.py turns them British); see https://github.com/hexgrad/misaki/blob/main/EN_PHONES.md
+Add a word here and re-run books/audio.py with --force to re-record the texts that use it.
 """
 LEXICON = {
     "Omar": "ˈOmɑɹ", "Omar's": "ˈOmɑɹz", "Saleh": "sˈɑlɛ", "Amira": "əmˈiɹə", "Karim": "kəɹˈim",
