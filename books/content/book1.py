@@ -19,7 +19,7 @@ BOOK = {
     "outcomes": [
         ("🗣️", "Talk about your day, home and work", "تتكلم عن يومك وبيتك وشغلك"),
         ("🧭", "Ask for directions, prices and help", "تسأل عن الطريق والسعر وتطلب مساعدة"),
-        ("📆", "Say what you did and what you're going to do", "تقول وش سويت ووش بتسوي"),
+        ("📆", "Say what you did and what you're going to do", "تقول ما فعلته وما ستفعله"),
     ],
 }
 
@@ -49,7 +49,7 @@ words="""
 🇯🇵 | Japanese | ياباني | My car is Japanese.
 🇪🇸 | Spanish | إسباني | Is he Spanish?
 📮 | address | عنوان | What's your address?
-🎂 | age | عُمر | What's your age? I'm 25.
+🎂 | age | عُمر | Please write your name and age on the form.
 💍 | married | متزوج | Are you married?
 - | single | أعزب | No, I'm single.
 🤝 | nice to meet you | تشرّفت بمعرفتك | Nice to meet you, Sara.

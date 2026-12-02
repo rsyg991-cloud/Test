@@ -24,7 +24,7 @@ BOOK = {
     # The 60-second challenge's self-check grows with the level (templates/level.html).
     "challenge_checks": ["5+ new words", "2 word partners", "the grammar", "no long stops"],
     "outcomes": [
-        ("🗣️", "Describe people, places and what's happening now", "توصف الناس والأماكن والشي اللي يصير الحين"),
+        ("🗣️", "Describe people, places and what's happening now", "تصف الناس والأماكن وما يحدث الآن"),
         ("📞", "Make plans, accept invitations and sort out problems", "ترتّب مواعيدك وتقبل الدعوات وتحل المشاكل"),
         ("📖", "Tell a story about your past and your experiences", "تحكي قصة عن ماضيك وتجاربك"),
     ],
@@ -60,11 +60,11 @@ words="""
 🦱 | curly | مجعّد | She has long, curly hair.
 💇 | straight | ناعم، مستقيم | He has short, straight hair.
 🧑‍🦲 | bald | أصلع | My grandfather is bald.
-⚪ | grey | رمادي، شايب | My grandmother has grey hair.
+⚪ | grey | رمادي، أشيب (للشعر) | My grandmother has grey hair.
 🧍 | short | قصير | My little brother is short.
 🏋️ | strong | قوي | My cousin is very strong.
 🪶 | thin | نحيف | He is tall and thin.
-🍔 | overweight | زائد الوزن | The doctor said I'm a bit overweight.
+⚖️ | overweight | زائد الوزن | The doctor said I'm a bit overweight.
 😍 | good-looking | وسيم، حسن المظهر | Her brother is very good-looking.
 👀 | look like | يشبه | You look like your mother.
 😊 | friendly | ودود | Our new neighbour is very friendly.
@@ -75,7 +75,7 @@ words="""
 😳 | shy | خجول | My son is shy with new people.
 🗣️ | talkative | كثير الكلام | My sister is very talkative.
 🧠 | clever | ذكي | She is a clever student.
-🤓 | smart | ذكي، شاطر | He's smart. He always knows the answer.
+🤓 | smart | ذكي | He's smart. He always knows the answer.
 😎 | confident | واثق من نفسه | She is confident when she speaks English.
 🤗 | generous | كريم | My grandfather is very generous.
 😒 | selfish | أناني | Don't be selfish. Share with your brother.
@@ -86,7 +86,7 @@ words="""
 😐 | serious | جادّ | My boss is very serious.
 🧘 | relaxed | هادئ، مسترخٍ | My father is relaxed at the weekend.
 😰 | nervous | متوتر | I'm nervous before exams.
-⏰ | organised | منظّم | She is very organised. Her desk is always tidy.
+🗂️ | organised | منظّم | She is very organised. Her desk is always tidy.
 🧩 | personality | شخصية | She has a great personality.
 🪞 | appearance | المظهر | Don't judge people by their appearance.
 🤝 | get on with | يتفاهم مع | I get on with my sister.
@@ -97,7 +97,7 @@ words="""
 🧑‍🤝‍🧑 | best friend | أعز صديق | Reem is my best friend.
 🫂 | close | مقرّب | We are very close.
 👋 | stranger | غريب | Don't open the door to a stranger.
-🎓 | similar | متشابه | My brother and I are very similar.
+👯 | similar | متشابه | My brother and I are very similar.
 🔀 | different | مختلف | My sisters are very different.
 🧑 | middle-aged | في منتصف العمر | He is a middle-aged man with glasses.
 👵 | elderly | مُسنّ | We help the elderly lady next door.
@@ -1182,7 +1182,7 @@ B | Thank you. Are there any side effects? | شكرًا. هل له آثار جا
 talk=[("When were you last ill? What was wrong?", "متى كنت مريضًا آخر مرة؟ ماذا كان عندك؟", "Last ___ I had ___."),
       ("What do you do when you have a cold?", "ماذا تفعل عندما تُصاب بالزكام؟", "I ___ and I ___."),
       ("What do you have to do to stay healthy?", "ماذا يجب أن تفعل لتبقى بصحة جيدة؟", "You have to ___."),
-      ("Give a friend advice about a headache.", "انصح صديقًا عنده صداع.", "You must ___, but you mustn't ___.")],
+      ("Tell a friend what the doctor says.", "أخبر صديقًا بما يقوله الطبيب.", "The doctor says you must ___, and you mustn't ___.")],
 challenge=("Talk for 60 seconds about a time you were ill: your symptoms, what the doctor or pharmacist said, and what you had to do.", "تكلّم لمدة 60 ثانية عن مرة كنت فيها مريضًا: الأعراض، وما قاله الطبيب أو الصيدلي، وما كان عليك أن تفعله.")),
 
 # ─────────────────────────────────────────────── 11
@@ -1229,7 +1229,7 @@ words="""
 ⏳ | delayed | متأخر | My order is delayed.
 🧹 | cleaning service | خدمة تنظيف | We use a cleaning service once a week.
 🧺 | laundry | مغسلة ملابس | I take my thobes to the laundry.
-👔 | dry cleaning | تنظيف جاف | My suit is at the dry cleaning.
+👔 | dry cleaner's | محل التنظيف الجاف | My suit is at the dry cleaner's.
 ✂️ | tailor | خيّاط | The tailor made my new thobe.
 👞 | shoe repair | تصليح أحذية | Is there a shoe repair shop near here?
 🔑 | locksmith | صانع أقفال | I lost my keys. Call a locksmith!

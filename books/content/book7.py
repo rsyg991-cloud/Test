@@ -89,7 +89,7 @@ words="""
 🚪 | backdoor | باب خلفي (في النظام) | Governments want a backdoor into apps.
 💔 | breach of trust | خيانة للثقة | The leak was a breach of trust.
 📉 | erode | يُضعف تدريجيًا | Scandals erode confidence.
-🚧 | gatekeeper | حارس البوابة، المتحكّم | Big platforms act as gatekeepers. A gatekeeper decides who gets in.
+🚧 | gatekeeper | حارس البوابة، المتحكّم | Big platforms act as a gatekeeper for news.
 😊 | techno-optimist | متفائل بالتقنية | She's a techno-optimist.
 🤨 | sceptic | متشكّك | I'm a sceptic about AI hype.
 🔨 | Luddite | معادٍ للتقنية | I'm not a Luddite, but I worry.
@@ -743,7 +743,7 @@ goals=[("I can discuss migration, identity and belonging.", "-"),
        ("I can talk at length about a place and what it means to me.", "-")],
 words="""
 🌍 | expatriate community | الجالية المغتربة | The expatriate community is large.
-🧳 | guest worker | عامل ضيف | Guest workers built the city. A guest worker sends money home.
+🧳 | guest worker | عامل ضيف | A guest worker often sends most of his wages home.
 ✈️ | emigrant | مهاجر (من بلده) | An emigrant often sends money home.
 🛬 | immigrate | يهاجر إلى | They plan to immigrate to Canada.
 🆘 | asylum seeker | طالب لجوء | An asylum seeker waits months for a decision.
@@ -918,7 +918,7 @@ words="""
 🏅 | a life well lived | حياة عِيشت بإحسان | His was a life well lived.
 ❓ | the meaning of life | معنى الحياة | Philosophers debate the meaning of life.
 🏃 | pursuit of happiness | السعي وراء السعادة | The pursuit of happiness can make us unhappy.
-⏰ | quality time | وقت نوعي | Spend quality time with your family.
+⏰ | quality time | وقت تقضيه مع من تحب | Spend quality time with your family.
 🎁 | zest for life | حبّ الحياة والإقبال عليها | She has a real zest for life.
 🍃 | the simple pleasures | المُتع البسيطة | I enjoy the simple pleasures of life.
 🏆 | material success | النجاح المادي | Material success isn't everything.
@@ -958,7 +958,7 @@ words="""
 partners="""
 human flourishing | الازدهار الإنساني
 peace of mind | راحة البال
-quality time | وقت نوعي
+quality time | وقت تقضيه مع من تحب
 the simple pleasures | المتع البسيطة
 diminishing returns | تناقص العوائد
 live up to expectations | يرقى إلى التوقعات
@@ -1290,14 +1290,14 @@ words="""
 💸 | polluter pays | مبدأ "الملوِّث يدفع" | The polluter pays principle is fair.
 🏭 | emitter | مُصدِر للانبعاثات | China is the largest emitter.
 🐄 | methane | الميثان | Methane traps more heat than CO2.
-💰 | fossil fuel subsidy | دعم الوقود الأحفوري | Fossil fuel subsidies encourage waste. A fossil fuel subsidy keeps prices low.
+💰 | fossil fuel subsidy | دعم الوقود الأحفوري | Removing a fossil fuel subsidy makes petrol more expensive.
 ⏬ | phase-out | الإلغاء التدريجي | A phase-out of coal is planned.
 🌫️ | carbon capture | احتجاز الكربون | Carbon capture is still expensive.
 🏷️ | carbon pricing | تسعير الكربون | Carbon pricing changes behaviour.
 💲 | carbon tax | ضريبة الكربون | A carbon tax makes pollution costly.
 🔄 | cap and trade | نظام الحدّ الأقصى والتداول | Cap and trade limits total emissions.
 📜 | Paris Agreement | اتفاقية باريس | The Paris Agreement aims to limit warming.
-🤝 | pledge | تعهّد | Countries made bold pledges. Each pledge must be met.
+🤝 | pledge | تعهّد | The country made a pledge to cut emissions.
 🌐 | COP summit | قمّة مؤتمر الأطراف | The COP summit ended with an agreement.
 💵 | climate finance | التمويل المناخي | Poor countries need climate finance.
 💔 | loss and damage | الخسائر والأضرار | A loss and damage fund was created.
@@ -1305,11 +1305,11 @@ words="""
 🔧 | adaptive capacity | القدرة على التكيّف | Poor regions have low adaptive capacity.
 🏗️ | climate resilience | الصمود المناخي | Cities must build climate resilience.
 🌊 | flash flood | سيل جارف | A flash flood hit Jeddah.
-🌪️ | sandstorm | عاصفة رملية | Sandstorms are becoming more frequent. A sandstorm closed the airport.
+🌪️ | sandstorm | عاصفة رملية | A sandstorm closed the airport for six hours.
 🌊 | sea-level rise | ارتفاع منسوب البحر | Sea-level rise threatens coastal cities.
 🏖️ | coastal erosion | تآكل السواحل | Coastal erosion is speeding up.
 🌾 | failed harvest | محصول فاشل | A failed harvest means hunger.
-🧳 | climate refugee | لاجئ مناخي | Millions may become climate refugees. A climate refugee has nowhere to go.
+🧳 | climate refugee | لاجئ مناخي | A climate refugee may never be able to return home.
 🔄 | offsetting | التعويض (الكربوني) | Offsetting is not a real solution.
 ➖ | net-negative | سالب الانبعاثات | The company aims to be net-negative.
 🔗 | decouple | يفصل بين | Can we decouple growth from emissions?
@@ -1458,7 +1458,7 @@ words="""
 🗣️ | defamation | التشهير | Defamation can destroy a career.
 🗯️ | slander | القذف (الشفهي) | That's slander!
 🎯 | smear campaign | حملة تشويه | It was a smear campaign.
-🌗 | half-truth | نصف حقيقة | The advert was full of half-truths. Every half-truth misleads.
+🌗 | half-truth | نصف حقيقة | The advert was a half-truth, not a lie.
 🌫️ | post-truth | ما بعد الحقيقة | We live in a post-truth era.
 🛸 | cover-up | تستّر | Many believe it was a cover-up.
 🤪 | conspiracy theorist | مؤمن بنظرية المؤامرة | My uncle is a conspiracy theorist.
@@ -1486,13 +1486,13 @@ words="""
 💰 | ad revenue | عائدات الإعلانات | Newspapers lost ad revenue.
 🔓 | free-to-read | مجاني للقراءة | The article is free-to-read.
 📬 | digital subscription | اشتراك رقمي | A digital subscription costs very little.
-🌐 | news aggregator | مُجمِّع أخبار | I read the news on an aggregator. A news aggregator collects stories.
+🌐 | news aggregator | مُجمِّع أخبار | I read the headlines on a news aggregator.
 🎯 | niche audience | جمهور متخصص | The podcast has a niche audience.
 🧠 | critical consumer | مستهلك ناقد | Be a critical consumer of news.
 🗳️ | swing | يغيّر (الرأي)، يرجّح | Fake stories can swing an election.
 🏷️ | warning label | علامة تحذيرية | Platforms add a warning label to false posts.
 🛑 | content moderation | الإشراف على المحتوى | Content moderation is difficult.
-🤖 | bot | حساب آلي | Many accounts were bots. A bot posted thousands of times.
+🤖 | bot | حساب آلي | A bot posted the same message thousands of times.
 🧪 | astroturfing | الحملات الشعبية المزيّفة | Astroturfing creates fake public support.
 📌 | the fact that | حقيقة أن | The fact that it's popular proves nothing.
 ❓ | whether or not | سواء أكان ذلك أم لا | Whether or not it's true, people share it.

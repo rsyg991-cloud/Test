@@ -44,8 +44,33 @@ def a0_words():
     return {x.lower() for x in w}
 
 
+IRREGULAR = {"lose": ["lost"], "win": ["won"], "teach": ["taught"], "make": ["made"], "hurt": ["hurt"]}
+
+
+def forms(token):
+    """A word's common forms: plural / third person, past, -ing (and a few irregular verbs)."""
+    out = [token, token + "s", token + "es", token + "ed", token + "d", token + "ing"]
+    if token.endswith("y"):
+        out += [token[:-1] + "ies", token[:-1] + "ied"]
+    if token.endswith("e"):
+        out.append(token[:-1] + "ing")
+    return out + IRREGULAR.get(token.lower(), [])
+
+
 def find(word, sentence):
-    return re.search(r"(?<![A-Za-z])" + re.escape(word) + r"(?![A-Za-z])", sentence, re.I)
+    """The word in the sentence: exactly, or in a common form of one of its words
+    ("languages", "starts", "lost", "plays online"), so examples can stay natural."""
+    exact = re.search(r"(?<![A-Za-z])" + re.escape(word) + r"(?![A-Za-z])", sentence, re.I)
+    if exact:
+        return exact
+    tokens = word.split(" ")
+    for i, t in enumerate(tokens):
+        alts = "|".join(re.escape(f) for f in sorted(set(forms(t)), key=len, reverse=True))
+        pat = r"\s+".join(re.escape(x) if j != i else f"(?:{alts})" for j, x in enumerate(tokens))
+        m = re.search(r"(?<![A-Za-z])" + pat + r"(?![A-Za-z])", sentence, re.I)
+        if m:
+            return m
+    return None
 
 
 def blank_html(sentence, m):

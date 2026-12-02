@@ -97,7 +97,7 @@ words="""
 ⭐ | the first time | المرة الأولى | It was the first time I saw the sea.
 🤷 | not yet | ليس بعد | Have you finished? Not yet.
 🏁 | complete | يُكمل | You need to complete the course.
-🎓 | qualification | مؤهل | What qualifications do you have? A qualification in IT is useful.
+🎓 | qualification | مؤهل | A qualification in IT can help you get a job.
 🧳 | experienced traveller | مسافر متمرّس | My aunt is an experienced traveller.
 🌄 | breathtaking | يخطف الأنفاس | The view was breathtaking.
 😬 | terrifying | مرعب | The flight was terrifying.
@@ -904,7 +904,7 @@ words="""
 👤 | whose | الذي (للملكية) | She's the friend whose brother is a pilot.
 💞 | true friend | صديق حقيقي | A true friend tells you the truth.
 🎂 | remember birthdays | يتذكّر أعياد الميلاد | Good friends remember birthdays.
-🕰️ | stand by | يقف إلى جانب | My friends stood by me. A good friend will stand by you.
+🕰️ | stand by | يقف إلى جانب | A good friend will stand by you in hard times.
 🌱 | grow apart | يتباعدان مع الوقت | We grew apart after university. Friends often grow apart.
 """,
 partners="""
@@ -1373,7 +1373,7 @@ words="""
 🚀 | space travel | السفر إلى الفضاء | Space travel will become cheaper.
 🪐 | Mars | المريخ | People might live on Mars one day.
 🛰️ | satellite | قمر صناعي | The satellite sends pictures to Earth.
-👽 | alien | كائن فضائي | Do you believe in aliens? Do you think an alien exists?
+👽 | alien | كائن فضائي | Do you think an alien has ever visited Earth?
 🧬 | medical research | الأبحاث الطبية | Medical research will cure many diseases.
 💉 | cure | يعالج، علاج | Scientists hope to find a cure for cancer.
 🧪 | disease | مرض | This disease is very rare now.
@@ -1385,8 +1385,8 @@ words="""
 🔌 | charging station | محطة شحن | There's a charging station near my house.
 🌞 | solar panel | لوح شمسي | Every house will have a solar panel.
 💧 | water shortage | نقص المياه | Water shortage is a serious problem.
-🌾 | food shortage | نقص الغذاء | Some countries face food shortages. A food shortage can cause high prices.
-🧑‍🌾 | vertical farm | مزرعة عمودية | Vertical farms grow food in buildings. A vertical farm uses little water.
+🌾 | food shortage | نقص الغذاء | A food shortage can push prices up.
+🧑‍🌾 | vertical farm | مزرعة عمودية | A vertical farm grows food inside a building.
 🏗️ | develop | يطوّر | The city will develop quickly.
 🏗️ | development | تطوير، تنمية | There's a lot of development in Riyadh.
 📈 | growth | نمو | The economy shows strong growth.

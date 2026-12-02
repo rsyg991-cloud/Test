@@ -417,7 +417,7 @@ goals=[("I can compare ways of travelling and commuting.", "-"),
        ("I can make comparisons stronger or weaker: much faster, a bit cheaper.", "-"),
        ("I can talk about people moving to new places.", "-")],
 words="""
-🚆 | commuter | من يتنقّل يوميًا للعمل | The train is full of commuters. Every commuter wants a seat.
+🚆 | commuter | من يتنقّل يوميًا للعمل | The train was packed, and every commuter wanted a seat.
 🚗 | rush hour | ساعة الذروة | Avoid driving at rush hour.
 🚦 | traffic jam | ازدحام مروري | We were stuck in a traffic jam for an hour.
 🛣️ | motorway | طريق سريع | Take the motorway to Dammam.
@@ -427,7 +427,7 @@ words="""
 🚕 | ride-hailing app | تطبيق توصيل | I use a ride-hailing app every day.
 🛴 | e-scooter | سكوتر كهربائي | You can rent an e-scooter downtown.
 🚲 | cycle lane | مسار الدراجات | There's a new cycle lane by the sea.
-🚶 | pedestrian | مشاة، ماشٍ | This street is for pedestrians only. A pedestrian crossed the road.
+🚶 | pedestrian | مشاة، ماشٍ | Be careful: a pedestrian is crossing the road.
 🚸 | pavement | رصيف | Walk on the pavement.
 🚌 | bus lane | مسار الحافلات | Don't drive in the bus lane.
 🚇 | metro line | خط المترو | The blue metro line goes to the airport.
@@ -730,7 +730,7 @@ words="""
 🎁 | housewarming gift | هدية البيت الجديد | We bought them a housewarming gift.
 🚚 | removal company | شركة نقل أثاث | We hired a removal company.
 📦 | pack up | يحزم | Let's pack up the kitchen first.
-🏡 | homeowner | مالك منزل | More young people want to be homeowners. Every homeowner pays this fee.
+🏡 | homeowner | مالك منزل | As a homeowner, you pay for your own repairs.
 🔑 | first-time buyer | مشترٍ لأول مرة | It's hard for a first-time buyer.
 """,
 partners="""
@@ -959,7 +959,7 @@ words="""
 😡 | match-fixing | التلاعب بالنتائج | Match-fixing is a crime.
 💊 | doping | تعاطي المنشطات | Doping is banned in all sports.
 🚫 | ban | يمنع، يحظر | He was banned for two years. They may ban him for life.
-🏟️ | spectator | متفرّج | There were 60,000 spectators. Every spectator stood up.
+🏟️ | spectator | متفرّج | Not a single spectator left before the end.
 📣 | chant | يهتف | The fans chanted his name. Fans chant in every match.
 🎫 | season pass | تذكرة الموسم | I bought a season pass.
 📺 | highlights | أبرز اللقطات | I only watch the highlights.
@@ -1412,7 +1412,7 @@ words="""
 🔬 | discovery | اكتشاف | It was an important discovery.
 🧪 | experiment | تجربة علمية | They did an experiment in the lab.
 🧫 | laboratory | مختبر | She works in a laboratory.
-🧑‍🔬 | researcher | باحث | The researchers published their results. A researcher found the answer.
+🧑‍🔬 | researcher | باحث | A researcher at the university found the answer.
 📊 | results | النتائج | The results were surprising.
 📑 | publish | ينشر | They will publish the study next month.
 📈 | evidence | دليل | There's no evidence for that.
@@ -1467,7 +1467,7 @@ words="""
 🔐 | patent | براءة اختراع | He has a patent for his invention.
 🏅 | Nobel Prize | جائزة نوبل | She won the Nobel Prize.
 🌍 | ancient civilisation | حضارة قديمة | The Nabataeans were an ancient civilisation.
-🏺 | archaeologist | عالم آثار | The archaeologists found old tools. An archaeologist dug for years.
+🏺 | archaeologist | عالم آثار | The archaeologist found tools that were 5,000 years old.
 ⛏️ | excavation | تنقيب | The excavation took ten years.
 🗿 | artefact | قطعة أثرية | The artefact is 2,000 years old.
 🔭 | observe | يرصد، يلاحظ | Scientists observe the stars at night.

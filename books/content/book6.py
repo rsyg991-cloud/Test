@@ -104,7 +104,7 @@ words="""
 🧪 | experimental | تجريبي | The drug is still experimental.
 🧫 | in the lab | في المختبر | It worked in the lab, but not in real life.
 🔁 | trial | تجربة سريرية | The trial lasted two years.
-⚠️ | limitation | قيد، حدّ | Every study has limitations. One limitation is the sample.
+⚠️ | limitation | قيد، حدّ | One limitation of the study is its small sample.
 🔍 | scrutiny | تدقيق | The claims don't stand up to scrutiny.
 🧠 | critical | نقدي | Be critical of what you read.
 🧾 | plausible | معقول، محتمل | It's a plausible explanation.
@@ -354,7 +354,7 @@ words="""
 🔤 | vocabulary | المفردات | His vocabulary is impressive.
 📖 | grammar rules | قواعد النحو | Grammar rules aren't always logical.
 🔊 | phonetics | علم الأصوات | Phonetics studies speech sounds.
-🗣️ | fluent | طليق | She's fluent in four languages.
+🗣️ | fluent | يتكلم بطلاقة | She's fluent in four languages.
 🧑‍🎓 | second language | لغة ثانية | English is my second language.
 👶 | first language | اللغة الأولى | Arabic is my first language.
 🧠 | first-language acquisition | اكتساب اللغة الأولى | First-language acquisition is effortless.
@@ -617,11 +617,11 @@ words="""
 🧱 | concrete | الخرسانة | Concrete produces a lot of carbon.
 🪟 | glass façade | واجهة زجاجية | The tower has a glass façade.
 🏛️ | façade | واجهة المبنى | The façade is decorated with tiles.
-🔷 | geometric pattern | نقش هندسي | The walls have geometric patterns. A geometric pattern covers the dome.
+🔷 | geometric pattern | نقش هندسي | A geometric pattern covers the whole dome.
 🕌 | dome | قبّة | The mosque has a golden dome.
 🗼 | minaret | مئذنة | The minaret is 100 metres tall.
 🏛️ | arch | قوس | The entrance has a pointed arch.
-🏛️ | column | عمود | The building has marble columns. The column is decorated.
+🏛️ | column | عمود | Each marble column is carved by hand.
 🪟 | mashrabiya | مشربية | The mashrabiya keeps the house cool.
 🌬️ | wind tower | برج هوائي (ملقف) | The wind tower is a natural air conditioner.
 🏡 | courtyard | فناء داخلي | Traditional houses have a central courtyard.
@@ -915,7 +915,7 @@ words="""
 🐫 | nomadic | بدوي، رحّال | Many tribes were nomadic.
 🏕️ | Bedouin | بدوي | Bedouin life was hard but free.
 🌴 | settlement | مستوطنة، استقرار | The oasis became a settlement.
-📜 | manuscript | مخطوطة | The library has old manuscripts. The manuscript is 600 years old.
+📜 | manuscript | مخطوطة | The library owns a 600-year-old manuscript.
 🪨 | inscription | نقش | The inscription is in Nabataean script.
 🗿 | rock art | الفن الصخري | There's ancient rock art in Hail.
 🏺 | archaeology | علم الآثار | Archaeology tells us about daily life.
@@ -939,7 +939,7 @@ words="""
 🏳️ | legacy | إرث | His legacy lives on.
 🧬 | ancestry | النسب | Many people research their ancestry.
 🌳 | family tree | شجرة العائلة | My uncle made a family tree.
-🧓 | ancestor | سلف | Our ancestors were farmers. Each ancestor had a story.
+🧓 | ancestor | سلف | My ancestor came to Jeddah as a merchant.
 👶 | descendant | سليل | He's a descendant of the founder.
 👨‍👩‍👧 | intergenerational | بين الأجيال | It's an intergenerational project.
 🔁 | hand down | يورّث | Grandparents hand down stories.
@@ -1080,7 +1080,7 @@ words="""
 🏠 | hybrid working | العمل الهجين | Hybrid working is popular.
 🌍 | offshore | خارج البلاد | They moved jobs offshore.
 🧑‍💻 | platform work | العمل عبر المنصات | Platform work offers flexibility but little security.
-📱 | gig worker | عامل مستقل مؤقت | Gig workers have few rights. A gig worker has no pension.
+📱 | gig worker | عامل مستقل مؤقت | As a gig worker, he has no pension.
 🔒 | job stability | الاستقرار الوظيفي | Job stability is falling.
 😟 | precarious | غير مستقر، هشّ | Many young people have precarious jobs.
 🧠 | technological unemployment | البطالة التقنية | Is technological unemployment real?
@@ -1180,11 +1180,11 @@ words="""
 🌱 | flora | الحياة النباتية | The flora of Asir is rich.
 🐆 | Arabian leopard | النمر العربي | The Arabian leopard is critically endangered.
 🦌 | Arabian oryx | المها العربي | The Arabian oryx was saved from extinction.
-🦅 | bird of prey | طائر جارح | Falcons are birds of prey. A bird of prey hunts small animals.
+🦅 | bird of prey | طائر جارح | The falcon is a bird of prey.
 🐢 | sea turtle | سلحفاة بحرية | Sea turtles nest on Red Sea beaches. A sea turtle can live for 80 years.
-🐋 | marine mammal | ثدييات بحرية | Dolphins are marine mammals. A whale is a marine mammal.
+🐋 | marine mammal | ثدييات بحرية | The dolphin is a marine mammal.
 🪸 | coral bleaching | ابيضاض المرجان | Coral bleaching is caused by warm water.
-🌿 | mangrove | غابة القرم (المانغروف) | Mangroves protect the coast. Every mangrove absorbs carbon.
+🌿 | mangrove | غابة القرم (المانغروف) | A mangrove forest protects the coast from storms.
 ⚠️ | critically endangered | مهدّد بالانقراض بشدة | The species is critically endangered.
 📉 | vulnerable species | نوع معرّض للخطر | It's a vulnerable species.
 ☠️ | extinction | الانقراض | Many species face extinction.
@@ -1192,10 +1192,10 @@ words="""
 🐾 | captive breeding | التكاثر في الأسر | Captive breeding saved the oryx.
 🌍 | in the wild | في البرية | There are only 200 left in the wild.
 🏞️ | nature reserve | محمية طبيعية | It's a nature reserve.
-🛡️ | protected area | منطقة محمية | Hunting is banned in protected areas. This protected area is huge.
-🧑‍🌾 | ranger | حارس محمية | Rangers protect the animals. A ranger patrols the reserve.
+🛡️ | protected area | منطقة محمية | Hunting is banned in this protected area.
+🧑‍🌾 | ranger | حارس محمية | A ranger patrols the reserve every night.
 🔫 | poaching | الصيد الجائر غير المشروع | Poaching is a major threat.
-🦏 | poacher | صيّاد غير شرعي | The poachers were arrested. A poacher was caught.
+🦏 | poacher | صيّاد غير شرعي | Police caught a poacher near the reserve.
 🛒 | illegal wildlife trade | التجارة غير المشروعة بالحياة البرية | The illegal wildlife trade is huge.
 🏞️ | habitat loss | فقدان الموائل | Habitat loss is the biggest threat.
 🪓 | logging | قطع الأشجار | Illegal logging destroys forests.
@@ -1207,19 +1207,19 @@ words="""
 🌍 | Saudi Green Initiative | مبادرة السعودية الخضراء | The Saudi Green Initiative plans to plant ten billion trees.
 🧬 | genetic diversity | التنوّع الجيني | Small populations lose genetic diversity.
 🔗 | food chain | السلسلة الغذائية | Insects are vital in the food chain.
-🐝 | pollinator | ملقّح | Bees are essential pollinators. Every pollinator matters.
-🦟 | invasive species | نوع غازٍ | Invasive species harm local wildlife. An invasive species spreads fast.
+🐝 | pollinator | ملقّح | The bee is the most important pollinator.
+🦟 | invasive species | نوع غازٍ | An invasive species can wipe out local plants.
 🧪 | contamination | التلوّث، التلويث | Water contamination killed the fish.
 🛢️ | oil spill | تسرّب نفطي | The oil spill harmed seabirds.
 🧴 | microplastics | جزيئات البلاستيك الدقيقة | Microplastics are found in fish.
 🌊 | ocean acidification | تحمّض المحيطات | Ocean acidification threatens coral.
 🌊 | blue carbon | الكربون الأزرق | Mangroves and seagrass store blue carbon.
 🌳 | carbon sink | مصرف الكربون | Forests are a carbon sink.
-📊 | carbon offset | تعويض الكربون | Airlines sell carbon offsets. A carbon offset funds new trees.
+📊 | carbon offset | تعويض الكربون | Airlines sell a carbon offset with each ticket.
 🏭 | decarbonise | يزيل الكربون | Heavy industry must decarbonise.
 🏭 | renewable sources | المصادر المتجدّدة | Half our power comes from renewable sources.
 🔋 | energy transition | التحوّل في الطاقة | The energy transition will take decades.
-🌍 | environmentalist | ناشط بيئي | Environmentalists oppose the dam. An environmentalist spoke at the meeting.
+🌍 | environmentalist | ناشط بيئي | A well-known environmentalist spoke against the dam.
 🧑‍🔬 | conservationist | مختص في الحفاظ على الطبيعة | A conservationist runs the project.
 🏛️ | environmental policy | السياسة البيئية | Environmental policy is getting stricter.
 📜 | environmental impact assessment | تقييم الأثر البيئي | Every big project needs an environmental impact assessment.
@@ -1235,7 +1235,7 @@ words="""
 🌵 | drought-resistant | مقاوم للجفاف | Plant drought-resistant trees.
 🧑‍🌾 | regenerative farming | الزراعة التجديدية | Regenerative farming restores the soil.
 🌱 | rewilding | إعادة التوحيش (إعادة الطبيعة لحالتها) | Rewilding brings back natural habitats.
-🏞️ | wildlife corridor | ممرّ للحياة البرية | Wildlife corridors connect habitats. A wildlife corridor lets animals move.
+🏞️ | wildlife corridor | ممرّ للحياة البرية | A wildlife corridor lets animals move between reserves.
 📡 | tracking collar | طوق تتبّع | The leopard wears a tracking collar.
 📸 | camera trap | كاميرا مراقبة الحياة البرية | A camera trap photographed the leopard.
 📊 | population count | إحصاء أعداد | The population count showed an increase.
@@ -1474,7 +1474,7 @@ words="""
 🧑‍🤝‍🧑 | civil society | المجتمع المدني | Civil society includes charities and clubs.
 🤲 | non-profit sector | القطاع غير الربحي | The non-profit sector is growing.
 🙋 | civic engagement | المشاركة المدنية | Volunteering is a form of civic engagement.
-🏅 | civic duty | واجب وطني | Voting is a civic duty.
+🏅 | civic duty | واجب مدني | Voting is a civic duty.
 🧾 | citizenship | المواطنة | Good citizenship means taking part.
 📜 | constitution | دستور | The constitution limits power.
 🧑‍⚖️ | rule of law | سيادة القانون | Nobody is above the rule of law.

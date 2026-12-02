@@ -101,7 +101,7 @@ words="""
 📃 | fixed-term contract | عقد محدد المدة | I'm on a fixed-term contract.
 🔐 | permanent | دائم | She got a permanent job.
 🕐 | temporary | مؤقّت | It's a temporary position.
-🧑‍🔧 | skilled worker | عامل ماهر | We need more skilled workers. A skilled worker earns more.
+🧑‍🔧 | skilled worker | عامل ماهر | A skilled worker usually earns more.
 🧑‍🏭 | manual labour | العمل اليدوي | Manual labour is hard on the body.
 🖥️ | white-collar | مكتبي (وظيفة) | It's a white-collar job.
 🔧 | blue-collar | يدوي (وظيفة) | He comes from a blue-collar family.
@@ -207,7 +207,7 @@ words="""
 📰 | mainstream media | وسائل الإعلام التقليدية | Many young people don't trust the mainstream media.
 📺 | news outlet | وسيلة إخبارية | Which news outlet do you trust?
 📡 | broadcaster | جهة بث | The broadcaster apologised for the mistake.
-🗞️ | tabloid | صحيفة شعبية | Tabloids love celebrity gossip. A tabloid exaggerates everything.
+🗞️ | tabloid | صحيفة شعبية | That tabloid exaggerates every story.
 📑 | broadsheet | صحيفة رصينة | A broadsheet has longer articles.
 ✍️ | columnist | كاتب عمود | The columnist wrote about education.
 🧾 | editorial | افتتاحية | The editorial criticised the plan.
@@ -278,7 +278,7 @@ words="""
 📊 | ratings | نسب المشاهدة | The show's ratings are falling.
 💵 | advertising revenue | عائدات الإعلانات | Newspapers depend on advertising revenue.
 🔒 | paywall | جدار الدفع | The article is behind a paywall.
-📬 | subscriber | مشترك | The paper has a million subscribers. Each subscriber pays monthly.
+📬 | subscriber | مشترك | As a subscriber, you can read every article.
 🌐 | digital edition | النسخة الرقمية | I read the digital edition.
 🗞️ | print edition | النسخة المطبوعة | The print edition is disappearing.
 🗣️ | claim | يدّعي، ادعاء | Some people claim that prices will fall.
@@ -367,7 +367,7 @@ words="""
 🌉 | flyover | جسر علوي | They built a new flyover.
 🚦 | gridlock | شلل مروري | The city centre is in gridlock.
 🅿️ | multi-storey car park | موقف سيارات متعدد الطوابق | There's a multi-storey car park near the mall.
-🏢 | skyscraper | ناطحة سحاب | Dubai is famous for its skyscrapers. The skyscraper is 800 metres tall.
+🏢 | skyscraper | ناطحة سحاب | Dubai's tallest skyscraper is over 800 metres high.
 🏗️ | high-rise | مبنى شاهق | They live in a high-rise flat.
 🏚️ | derelict | مهجور ومتهالك | The derelict building will be knocked down.
 🔨 | demolish | يهدم | They plan to demolish the old market.
@@ -665,7 +665,7 @@ words="""
 🍔 | processed food | الطعام المصنّع | Processed food is full of salt.
 🥫 | ultra-processed | فائق التصنيع | Ultra-processed snacks are cheap.
 🧂 | additive | مادة مضافة | This bread has no additives. Check every additive on the label.
-🧪 | preservative | مادة حافظة | Preservatives keep food fresh longer. A preservative stops bacteria.
+🧪 | preservative | مادة حافظة | Salt is a natural preservative.
 🍬 | refined sugar | السكر المكرّر | Cut down on refined sugar.
 🌾 | whole grain | حبوب كاملة | Whole grain bread is healthier.
 🥦 | fibre | الألياف | Vegetables are high in fibre.
@@ -690,7 +690,7 @@ words="""
 😋 | craving | رغبة شديدة | I have a craving for something sweet.
 🧠 | comfort food | طعام يبعث على الراحة | Soup is my comfort food.
 🍽️ | appetite | شهية | I've lost my appetite.
-🥄 | nutrient | عنصر غذائي | Spinach is full of nutrients. Every nutrient matters.
+🥄 | nutrient | عنصر غذائي | Iron is an important nutrient for the blood.
 🧬 | metabolism | الأيض | Exercise speeds up your metabolism.
 🩺 | obesity | السمنة | Obesity is a growing problem.
 🍬 | type 2 diabetes | السكري من النوع الثاني | Type 2 diabetes is linked to diet.
@@ -700,7 +700,7 @@ words="""
 🌾 | intolerance | عدم تحمّل | I have a lactose intolerance.
 🧑‍🌾 | agriculture | الزراعة | Agriculture uses a lot of water.
 🚜 | farming | الفلاحة | Farming is hard work.
-🌿 | pesticide | مبيد حشري | Organic farms don't use pesticides. This pesticide is banned.
+🌿 | pesticide | مبيد حشري | This pesticide has been banned in Europe.
 🧬 | genetically modified | معدّل وراثيًا | Is this corn genetically modified?
 🌍 | food security | الأمن الغذائي | Food security is a national priority.
 📦 | supply chain | سلسلة الإمداد | The supply chain was disrupted.
@@ -818,7 +818,7 @@ words="""
 🏨 | hospitality sector | قطاع الضيافة | The hospitality sector needs staff.
 ✈️ | inbound tourism | السياحة الوافدة | Inbound tourism is a national goal.
 🧳 | outbound | خارج (السفر للخارج) | Outbound travel peaks in summer.
-🎒 | backpacker | رحّالة بحقيبة ظهر | Backpackers like cheap hostels. A backpacker travels light.
+🎒 | backpacker | رحّالة بحقيبة ظهر | A backpacker usually stays in cheap hostels.
 🛳️ | cruise ship | سفينة سياحية | A cruise ship stopped in Jeddah.
 🧭 | sightseer | زائر المعالم | Every sightseer stopped to take a photo.
 🏛️ | world heritage site | موقع تراث عالمي | Hegra is a World Heritage Site.
@@ -848,7 +848,7 @@ words="""
 ⭐ | traveller reviews | تقييمات المسافرين | Read traveller reviews before booking.
 🧭 | travel plans | خطط السفر | Our travel plans changed.
 🗺️ | day trip | رحلة يومية | We took a day trip to Taif.
-🚌 | guided excursion | رحلة مع مرشد | The hotel offers guided excursions. The guided excursion lasts four hours.
+🚌 | guided excursion | رحلة مع مرشد | We booked a guided excursion to AlUla.
 🎟️ | entrance fee | رسوم الدخول | The entrance fee is 95 riyals.
 📸 | photo opportunity | فرصة للتصوير | It's a great photo opportunity.
 🧑‍🤝‍🧑 | locals | السكان المحليون | The locals were very friendly.
@@ -1115,7 +1115,7 @@ words="""
 🥱 | worn out | منهك | I'm completely worn out.
 😴 | fatigue | الإرهاق | Fatigue is a common symptom.
 🌃 | sleep disorder | اضطراب النوم | Insomnia is a common sleep disorder.
-😮‍💨 | snore | يشخر | My brother can snore very loudly.
+😮‍💨 | snore | يشخر | Does your brother snore?
 🫁 | sleep apnoea | انقطاع النفس أثناء النوم | Sleep apnoea can be dangerous.
 💭 | nightmare | كابوس | I had a nightmare last night.
 🌙 | sleepwalk | يمشي أثناء النوم | He used to sleepwalk as a child.
@@ -1292,7 +1292,7 @@ words="""
 🙅 | prejudice | تحيّز مسبق | Prejudice comes from ignorance.
 🧠 | stereotype | صورة نمطية | That's just a stereotype.
 🧑‍🦽 | disability | إعاقة | People with a disability need access.
-🧑‍🤝‍🧑 | minority | أقلية | Minorities need protection. Every minority has rights.
+🧑‍🤝‍🧑 | minority | أقلية | The law protects the rights of every minority.
 👥 | majority | أغلبية | The majority voted yes.
 🗳️ | vote | يصوّت | Everyone over 18 can vote.
 🧾 | referendum | استفتاء | There was a referendum on the change.
@@ -1469,7 +1469,7 @@ words="""
 🔮 | futuristic | مستقبلي | The car has a futuristic look.
 🤖 | robotic arm | ذراع آلية | A robotic arm builds the cars.
 🧠 | machine learning | تعلّم الآلة | Machine learning improves the app.
-📱 | wearable | جهاز قابل للارتداء | Wearables track your health. A wearable can save lives.
+📱 | wearable | جهاز قابل للارتداء | My wearable tracks my sleep and heart rate.
 🏠 | smart device | جهاز ذكي | The speaker is a smart device.
 🔗 | Bluetooth | بلوتوث | Connect your phone by Bluetooth.
 🌐 | open source | مفتوح المصدر | The software is open source.
@@ -1583,7 +1583,7 @@ words="""
 💹 | inflation | التضخّم | Inflation pushed prices up.
 🧑‍💼 | unemployment | البطالة | Unemployment is high among young people.
 ⚖️ | income gap | فجوة الدخل | The income gap is widening.
-🏚️ | slum | حيّ فقير عشوائي | A billion people live in slums. The slum has no water.
+🏚️ | slum | حيّ فقير عشوائي | He grew up in a slum with no running water.
 🏗️ | sustainable development | التنمية المستدامة | Sustainable development protects the future.
 🎯 | development goals | أهداف التنمية | The UN has 17 development goals.
 🌡️ | climate crisis | أزمة المناخ | The climate crisis is getting worse.
@@ -1596,7 +1596,7 @@ words="""
 🧑‍🤝‍🧑 | vulnerable | معرّض للخطر، ضعيف | The elderly are the most vulnerable.
 🧒 | child labour | عمالة الأطفال | Child labour is illegal.
 ⛓️ | exploitation | الاستغلال | Workers face exploitation.
-🧑‍🏭 | sweatshop | مصنع استغلالي | Some clothes are made in sweatshops. A sweatshop pays very little.
+🧑‍🏭 | sweatshop | مصنع استغلالي | The shirt was made in a sweatshop.
 ⚖️ | fair trade | التجارة العادلة | Fair trade gives farmers a fair price.
 🧑‍🌾 | smallholder | مزارع صغير | A smallholder grows food for the family.
 🌍 | global trade | التجارة العالمية | Global trade has winners and losers.
@@ -1705,7 +1705,7 @@ words="""
 💭 | perception | الإدراك، التصوّر | Our perception of time changes with age.
 🧩 | personality trait | سمة شخصية | Patience is a personality trait.
 🙂 | introvert | انطوائي | I'm an introvert. I need time alone.
-😄 | extrovert | منفتح، اجتماعي | Extroverts love parties. An extrovert gets energy from people.
+😄 | extrovert | منفتح، اجتماعي | As an extrovert, she gets energy from people.
 🔁 | ambivert | بين الانطوائي والمنفتح | Most people are ambiverts. I'm an ambivert.
 🧠 | emotional intelligence | الذكاء العاطفي | Emotional intelligence helps leaders.
 💗 | self-esteem | تقدير الذات | Praise builds self-esteem.
