@@ -17,12 +17,23 @@ BOOK = {
     "title_ar": "التطوّر", "arabic": "none", "prev_words": 3278,
     "audio_path": "/books/b5",  # audio page on the site; QR codes open <site>/books/b5#<unit>.<n>
     "cover_pics": ["💼", "📰", "🏙️", "🧠", "🥗", "🧳", "📣", "😴", "⚖️", "💡", "🌍", "🧩"],
-    "promise": "Twelve units for a confident B2: about 1,200 new words, the grammar of fluent speakers, and IELTS speaking in every unit.",
-    "promise_ar": "اثنتا عشرة وحدة لمستوى B2 بثقة: نحو 1,200 كلمة جديدة، وقواعد المتحدثين بطلاقة، ومحادثة آيلتس في كل وحدة.",
+    "promise": "Twelve units for a confident B2: about 1,100 new words, the grammar of fluent speakers, and IELTS speaking practice in every unit.",
+    "promise_ar": "اثنتا عشرة وحدة لمستوى B2 بثقة: نحو 1,100 كلمة جديدة، وقواعد المتحدثين بطلاقة، ومحادثة آيلتس في كل وحدة.",
+    # The IELTS speaking page (templates/level.html): what it asks grows from book to book.
+    "ielts": {
+        "part1": "Answer naturally in 2–4 sentences, with a detail or an example.",
+        "part2": "One minute to prepare. Then speak for the full two minutes.",
+        "part3": "Give a balanced view: one side, the other side, then your opinion.",
+        "checks": [("Fluency and Coherence", "I had no long pauses and signposted my ideas: on the other hand, as a result."),
+                   ("Lexical Resource", "I used less common words from this unit and two word partners."),
+                   ("Grammatical Range and Accuracy", "I mixed simple and complex sentences, with few mistakes."),
+                   ("Pronunciation", "My intonation showed what was important.")],
+        "part2_marks": ["2 full minutes", "all four points", "a clear ending", "no long pauses"],
+    },
     "outcomes": [
         ("🗣️", "Discuss work, media, cities and society", "تناقش العمل والإعلام والمدن والمجتمع"),
         ("🔍", "Speculate about the past and the future", "تتوقّع ما حدث وتتخيّل ما سيحدث"),
-        ("🎯", "Give organised IELTS answers at Band 6+", "تعطي إجابات آيلتس منظّمة بمستوى 6 فأعلى"),
+        ("🎯", "Give organised answers in IELTS Speaking", "تعطي إجابات منظّمة في محادثة الآيلتس"),
     ],
 }
 
@@ -1651,7 +1662,7 @@ speaking=dict(
 dict(id="mind", icon="🧩", title="The mind", ar="العقل والنفس",
 goals=[("I can talk about personality, emotions and the mind.", "-"),
        ("I can organise longer answers with linking words: furthermore, consequently, in contrast.", "-"),
-       ("I can give a well-structured IELTS answer.", "-")],
+       ("I can give a well-structured answer in IELTS Speaking.", "-")],
 words="""
 🧠 | psychology | علم النفس | She studied psychology at university.
 🧑‍⚕️ | psychologist | أخصائي نفسي | A psychologist can help with anxiety.

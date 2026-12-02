@@ -59,6 +59,7 @@
 .map td { border-bottom: 1px solid var(--line); padding: 1.8mm 2mm; }
 .map td.i { font: 18pt "Pic"; width: 10mm; }
 .map td.nn { font: 700 10pt "Mono"; color: var(--action); width: 8mm; }
+.crit { font-size: 9.5pt; margin-top: 1.2mm; display: flex; gap: 1.5mm; align-items: baseline; }
 .cando { font-size: 10.5pt; }
 .cando .u { font: 700 9pt "Mono"; color: var(--action); margin-top: 2.5mm; }
 .cando div.g { display: grid; grid-template-columns: 6mm 1fr 1fr; gap: 2mm; padding: .8mm 0; border-bottom: 1px dotted var(--line); }
@@ -115,7 +116,8 @@
 <div class="pb">
   <div class="eyebrow">Start here</div>
   <h2 style="font-size:24pt;margin-bottom:3mm">How to use this <span class="hl">book</span></h2>
-  {% if ARS %}<p class="ar" lang="ar">كل وحدة خمس صفحات: الكلمات، ثم العبارات والقواعد، ثم التمارين، ثم الكلام. ادرس وحدة كل أسبوع: 20 إلى 30 دقيقة في اليوم، وقل كل شيء بصوت مسموع. بعد كل ثلاث وحدات توجد مراجعة.</p>{% else %}<p>Each unit has five pages: words, word partners and grammar, practice, and speaking. Study one unit a week, 20–30 minutes a day, and say everything out loud. There is a review after every three units.</p>{% endif %}
+  {% set days = "أسبوع" if plan.days == 7 else plan.days ~ " أيام" %}
+  {% if ARS %}<p class="ar" lang="ar">كل وحدة {{ plan.pages }} صفحات: الكلمات، ثم العبارات والقواعد، ثم التمارين، ثم الكلام{% if plan.speaking %}، ثم صفحة محادثة الآيلتس{% endif %}. ادرس وحدة كل {{ days }}: 20 إلى 30 دقيقة في اليوم، أي نحو {{ plan.per_day }} كلمات جديدة يوميًا، وقل كل شيء بصوت مسموع. بعد كل ثلاث وحدات توجد مراجعة.{% if plan.prev %} يبدأ عدّاد الكلمات من {{ plan.prev }}، وهي كلمات الكتب التي قبل هذا الكتاب.{% endif %}</p>{% else %}<p>Each unit has {{ plan.pages }} pages: words, word partners and grammar, practice, and speaking{% if plan.speaking %}, then an IELTS speaking page{% endif %}. Study one unit {{ "a week" if plan.days == 7 else "every " ~ plan.days ~ " days" }}, 20–30 minutes a day (about {{ plan.per_day }} new words a day), and say everything out loud. There is a review after every three units.{% if plan.prev %} The word counter starts at {{ plan.prev }}: the words of the books before this one.{% endif %}</p>{% endif %}
   <div class="steps">
     <div class="step"><div class="k">📖</div><div class="t">1 · Learn the words</div>{% if AR %}<div class="ar" lang="ar">اقرأ الكلمة والمعنى والمثال. استمع وكرّر.</div>{% else %}<div class="small">Read the word, the meaning and the example. Listen and repeat.</div>{% endif %}</div>
     <div class="step"><div class="k">🔗</div><div class="t">2 · Learn words in pairs</div>{% if AR %}<div class="ar" lang="ar">احفظ العبارات كاملة، لا الكلمات وحدها.</div>{% else %}<div class="small">Learn word partners as one piece, not single words.</div>{% endif %}</div>
@@ -140,13 +142,16 @@
     {% for en, ar in u.goals %}<div class="g"><span class="cb"></span><span>{{ en }}</span>{% if ARS %}<span lang="ar">{{ ar }}</span>{% endif %}</div>{% endfor %}
   </div>
   <div class="wsub"><span class="eyebrow">Key words · 1</span>{% if AR %}<span class="instr-ar" lang="ar">استمع وكرّر كل كلمة ومثالها.</span>{% endif %}</div>
-  <table class="wt">{% for w in u.words[:18] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
+  <table class="wt">{% for w in u.word_pages[0] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
 </div>
+{# The rest of the words, shared evenly between pages; recording <unit>.2 says them all. #}
+{% for page in u.word_pages[1:] %}
 <div class="pb">
-  <div class="wsub"><span class="eyebrow">{{ u.title }} · Key words · 2</span>{{ audiobox(u.n ~ ".2") }}</div>
-  <table class="wt">{% for w in u.words[18:] %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
-  <div class="counter"><span>Words so far</span><div class="bar"><span style="width:{{ (u.running / total * 100)|round(1) }}%"></span></div><b>{{ u.running }}</b></div>
+  <div class="wsub"><span class="eyebrow">{{ u.title }} · Key words · {{ loop.index + 1 }}</span>{% if loop.first %}{{ audiobox(u.n ~ ".2") }}{% endif %}</div>
+  <table class="wt">{% for w in page %}<tr><td class="p">{{ w.pic }}</td><td class="e">{{ w.en }}{% if not w.new %}<span class="old">review</span>{% endif %}</td><td class="a" lang="ar">{{ w.ar }}</td><td class="x">{{ w.ex }}</td></tr>{% endfor %}</table>
+  {% if loop.last %}<div class="counter"><span>Words so far</span><div class="bar"><span style="width:{{ (u.running / total * 100)|round(1) }}%"></span></div><b>{{ u.running }}</b></div>{% endif %}
 </div>
+{% endfor %}
 
 <!-- UNIT {{ u.n }} · partners and grammar -->
 <div class="pb">
@@ -212,15 +217,16 @@
 <div class="pb">
   <div class="head"><div><div class="eyebrow">Unit {{ u.n }} · IELTS Speaking</div><h2>{{ u.title }}: exam <span class="hl">practice</span></h2></div>{{ audiobox(u.n ~ ".5") }}</div>
   {% if ARS %}<p class="ar" lang="ar" style="margin:0 0 2mm">شغّل التسجيل: يقرأ الممتحن كل سؤال ثم يتوقف لتجيب. سجّل صوتك، ثم استمع وقيّم نفسك.</p>{% else %}<p class="small muted" style="margin:0 0 2mm">Play the recording: the examiner asks each question, then pauses for your answer. Record yourself, then listen and check.</p>{% endif %}
-  <div class="ex">{{ ex("Part 1", "Answer each question in 2–3 sentences. Give a reason or an example.") }}<ol class="pq">{% for q in u.speaking.part1 %}<li>{{ q }}</li>{% endfor %}</ol></div>
-  <div class="ex">{{ ex("Part 2", "You have one minute to prepare. Then speak for up to two minutes.") }}
+  {# What the page asks grows with the book's level: book.ielts in the content file. #}
+  {% set ie = book.ielts %}
+  <div class="ex">{{ ex("Part 1", ie.part1) }}<ol class="pq">{% for q in u.speaking.part1 %}<li>{{ q }}</li>{% endfor %}</ol></div>
+  <div class="ex">{{ ex("Part 2", ie.part2) }}
     <div class="cue"><b>{{ u.speaking.part2.topic }}</b><div class="small">You should say:</div><ul>{% for p in u.speaking.part2.points %}<li>{{ p }}</li>{% endfor %}</ul></div></div>
-  <div class="ex">{{ ex("Part 3", "Discuss. Give your opinion, a reason and an example.") }}<ol class="pq">{% for q in u.speaking.part3 %}<li>{{ q }}</li>{% endfor %}</ol></div>
+  <div class="ex">{{ ex("Part 3", ie.part3) }}<ol class="pq">{% for q in u.speaking.part3 %}<li>{{ q }}</li>{% endfor %}</ol></div>
   <div class="chal">
-    <div class="t">CHECK YOUR ANSWERS · THE FOUR IELTS CRITERIA</div>
-    <div class="timer"><span><span class="cb"></span>Fluency: no long stops</span><span><span class="cb"></span>Vocabulary: 5+ words from this unit</span></div>
-    <div class="timer" style="margin-top:1.5mm"><span><span class="cb"></span>Grammar: this unit's grammar, used correctly</span><span><span class="cb"></span>Pronunciation: clear and not too fast</span></div>
-    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Part 2:</b><span><span class="cb"></span>1 minute</span><span><span class="cb"></span>1½ minutes</span><span><span class="cb"></span>2 minutes</span><span><span class="cb"></span>all four points</span></div>
+    <div class="t">CHECK YOUR ANSWERS · THE FOUR IELTS SPEAKING CRITERIA</div>
+    {% for name, check in ie.checks %}<div class="crit"><span class="cb"></span><b>{{ name }}:</b> {{ check }}</div>{% endfor %}
+    <div class="timer" style="margin-top:1.5mm"><b style="font-size:9.5pt">Part 2:</b>{% for m in ie.part2_marks %}<span><span class="cb"></span>{{ m }}</span>{% endfor %}</div>
   </div>
 </div>
 {% endif %}
@@ -254,7 +260,7 @@
   </div>
   <div class="chal">
     <div class="t">YOUR PROGRESS</div>
-    <div class="en">You now know about {{ r.units[-1].running }} English words.</div>
+    <div class="en">You've now met about {{ "{:,}".format(r.units[-1].running) }} English words.</div>
     {% if AR %}<div class="ar" lang="ar" style="font-size:10.5pt">أنت الآن تعرف نحو {{ r.units[-1].running }} كلمة إنجليزية. استمر!</div>{% endif %}
   </div>
   <div class="ex" style="margin-top:4mm">

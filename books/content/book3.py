@@ -22,6 +22,17 @@ BOOK = {
     "cover_pics": ["🌍", "📜", "📰", "♻️", "💳", "🧳", "🤝", "🍽️", "🙋", "💻", "🔮", "🎯"],
     "promise": "Twelve units that take you from everyday English to your first IELTS answers: about 900 new words, B1 grammar and an IELTS speaking page in every unit.",
     "promise_ar": "اثنتا عشرة وحدة تنقلك من الإنجليزية اليومية إلى أول إجاباتك في الآيلتس: نحو 900 كلمة جديدة، وقواعد المستوى B1، وصفحة محادثة آيلتس في كل وحدة.",
+    # The IELTS speaking page (templates/level.html): what it asks grows from book to book.
+    "ielts": {
+        "part1": "Answer each question in 2–3 sentences. Give a reason or an example.",
+        "part2": "You have one minute to prepare. Then speak for one to two minutes.",
+        "part3": "Give your opinion and one reason.",
+        "checks": [("Fluency and Coherence", "I kept going and linked my ideas with and, but, because."),
+                   ("Lexical Resource", "I used 5+ words from this unit."),
+                   ("Grammatical Range and Accuracy", "I used this unit's grammar correctly."),
+                   ("Pronunciation", "I spoke clearly and not too fast.")],
+        "part2_marks": ["1 minute", "1½ minutes", "2 minutes", "all four points"],
+    },
     "outcomes": [
         ("🗣️", "Talk about your experiences and tell a story", "تتكلم عن تجاربك وتحكي قصة"),
         ("💬", "Give your opinion with reasons and examples", "تعطي رأيك بأسباب وأمثلة"),

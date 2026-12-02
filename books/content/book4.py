@@ -20,6 +20,17 @@ BOOK = {
     "cover_pics": ["🔀", "🛠️", "🏃", "🚆", "👥", "🏠", "🌐", "🏆", "🎭", "💼", "📚", "🔬"],
     "promise": "Twelve units for a solid B1+: about 800 new words, the grammar for longer answers, and IELTS speaking practice in every unit.",
     "promise_ar": "اثنتا عشرة وحدة لمستوى B1+ متين: نحو 800 كلمة جديدة، والقواعد التي تحتاجها لإجابات أطول، وتدريب على محادثة الآيلتس في كل وحدة.",
+    # The IELTS speaking page (templates/level.html): what it asks grows from book to book.
+    "ielts": {
+        "part1": "Answer in 2–3 sentences: your answer, a reason and an example.",
+        "part2": "One minute to prepare: write notes, not sentences. Then speak for up to two minutes.",
+        "part3": "Give your opinion, a reason and an example.",
+        "checks": [("Fluency and Coherence", "I linked my ideas: first, also, however, so."),
+                   ("Lexical Resource", "I used 6+ words and a word partner from this unit."),
+                   ("Grammatical Range and Accuracy", "I used this unit's grammar and some longer sentences."),
+                   ("Pronunciation", "I stressed the important words.")],
+        "part2_marks": ["1½ minutes", "2 minutes", "all four points", "I spoke from notes"],
+    },
     "outcomes": [
         ("🗣️", "Explain problems, choices and changes in your life", "تشرح المشكلات والقرارات والتغييرات في حياتك"),
         ("🔁", "Report what people said and asked", "تنقل كلام الناس وأسئلتهم"),

@@ -17,12 +17,23 @@ BOOK = {
     "title_ar": "إتقان الاختبار", "arabic": "none", "prev_words": 5314,
     "audio_path": "/books/b7",  # audio page on the site; QR codes open <site>/books/b7#<unit>.<n>
     "cover_pics": ["⚖️", "🎤", "🔭", "📖", "🧑‍⚖️", "🧳", "🌅", "🎓", "🖼️", "🌍", "📰", "🏆"],
-    "promise": "Twelve C1 units: about 1,000 new words (6,000+ in all), precise grammar and IELTS speaking at Band 7–8.",
-    "promise_ar": "اثنتا عشرة وحدة بمستوى C1: نحو 1,000 كلمة جديدة، وقواعد دقيقة، ومحادثة آيلتس بمستوى متقدّم.",
+    "promise": "Twelve C1 units: about 900 new words (over 6,200 in all), precise grammar and IELTS speaking practice in every unit.",
+    "promise_ar": "اثنتا عشرة وحدة بمستوى C1: نحو 900 كلمة جديدة، وقواعد دقيقة، ومحادثة آيلتس بمستوى متقدّم.",
+    # The IELTS speaking page (templates/level.html): what it asks grows from book to book.
+    "ielts": {
+        "part1": "Answer naturally and precisely; extend only where it adds something.",
+        "part2": "One minute to prepare. Speak for two minutes with a clear shape: an opening, the details, a reflection.",
+        "part3": "Discuss abstract ideas: evaluate, speculate and support every point.",
+        "checks": [("Fluency and Coherence", "I spoke at length without effort, and my ideas were easy to follow."),
+                   ("Lexical Resource", "I used less common and idiomatic language naturally and precisely."),
+                   ("Grammatical Range and Accuracy", "I used complex structures flexibly, with very few errors."),
+                   ("Pronunciation", "I was easy to understand throughout, with a natural rhythm.")],
+        "part2_marks": ["2 full minutes", "an opening and a reflection", "all four points", "a natural rhythm"],
+    },
     "outcomes": [
         ("⚖️", "Argue, concede and persuade", "تحاجّ وتتنازل وتُقنع"),
-        ("📖", "Follow long texts, talks and debates", "تفهم النصوص والمحاضرات والمناظرات الطويلة"),
-        ("🏆", "Perform with confidence in the IELTS exam", "تؤدّي اختبار الآيلتس بثقة"),
+        ("📖", "Discuss complex topics at length", "تناقش المواضيع المركّبة باستفاضة"),
+        ("🏆", "Speak with confidence in the IELTS Speaking test", "تتكلم بثقة في اختبار محادثة الآيلتس"),
     ],
 }
 
@@ -1513,7 +1524,7 @@ speaking=dict(
 dict(id="exam", icon="🏆", title="Exam mastery", ar="إتقان الاختبار",
 goals=[("I understand how IELTS is marked and what each band needs.", "-"),
        ("I can paraphrase with synonyms, word forms and changed structures.", "-"),
-       ("I can describe data and trends accurately for Writing Task 1.", "-")],
+       ("I can describe a graph's trends aloud, with the language Task 1 reports use.", "-")],
 words="""
 🎯 | overall band | الدرجة الكلية | Her overall band was 7.5.
 📋 | band descriptor | وصف مستويات الحزم | Each band descriptor lists the criteria.
@@ -1605,7 +1616,7 @@ calm pre-exam jitters | يهدّئ رهبة الاختبار
 """
 ,
 grammar=dict(title="Paraphrasing techniques", ar="-",
-en="IELTS rewards you for saying the same idea in your own words, in the Writing introduction and in Speaking. Use a synonym: rise → increase, important → crucial. Change the word form: Prices rose sharply → There was a sharp rise in prices. Change the structure: active ↔ passive, or a clause ↔ a noun phrase: Many people believe that… → It is widely believed that… Change the order of ideas. Never copy more than three words in a row from the question.",
+en="IELTS rewards you for saying the same idea in your own words, in the Writing introduction and in Speaking. Use a synonym: rise → increase, important → crucial. Change the word form: Prices rose sharply → There was a sharp rise in prices. Change the structure: active ↔ passive, or a clause ↔ a noun phrase: Many people believe that… → It is widely believed that… Change the order of ideas. A useful habit (a tip, not an exam rule): avoid copying long phrases from the question.",
 rows=[("Synonym", "rise → increase", "Sales increased."), ("Word form", "verb + adverb → adjective + noun", "rose sharply → a sharp rise"),
       ("Structure", "active → passive", "People believe… → It is believed…"), ("Order", "cause and effect reversed", "Rain caused floods → Floods were caused by rain.")],
 practice="""

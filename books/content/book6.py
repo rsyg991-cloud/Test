@@ -18,12 +18,23 @@ BOOK = {
     "title_ar": "المستوى المتقدّم", "arabic": "none", "prev_words": 4354,
     "audio_path": "/books/b6",  # audio page on the site; QR codes open <site>/books/b6#<unit>.<n>
     "cover_pics": ["🔬", "💰", "🗣️", "🏥", "🏛️", "🎲", "📜", "🤖", "🐆", "🎨", "⚖️", "🎓"],
-    "promise": "Twelve units for C1: about 1,000 new words with the Academic Word List, advanced grammar for precise ideas, and IELTS speaking at Band 7 in every unit.",
-    "promise_ar": "اثنتا عشرة وحدة لمستوى C1: نحو 1,000 كلمة جديدة مع قائمة الكلمات الأكاديمية، وقواعد متقدمة للتعبير الدقيق، ومحادثة آيلتس بمستوى 7 في كل وحدة.",
+    "promise": "Twelve units for C1: about 950 new words with the Academic Word List, advanced grammar for precise ideas, and IELTS speaking practice in every unit.",
+    "promise_ar": "اثنتا عشرة وحدة لمستوى C1: نحو 950 كلمة جديدة مع قائمة الكلمات الأكاديمية، وقواعد متقدمة للتعبير الدقيق، ومحادثة آيلتس بمستوى 7 في كل وحدة.",
+    # The IELTS speaking page (templates/level.html): what it asks grows from book to book.
+    "ielts": {
+        "part1": "Answer fully but naturally: your answer, a reason and a personal detail.",
+        "part2": "One minute to prepare. Speak for the full two minutes and end with a clear point.",
+        "part3": "Discuss in depth: compare views, hedge where you are unsure and support each point.",
+        "checks": [("Fluency and Coherence", "I developed each answer and linked my ideas smoothly."),
+                   ("Lexical Resource", "I used precise words and some idiomatic language from this unit."),
+                   ("Grammatical Range and Accuracy", "I used a range of complex structures accurately."),
+                   ("Pronunciation", "I used stress and intonation to make my meaning clear.")],
+        "part2_marks": ["2 full minutes", "all four points", "a clear conclusion", "I corrected myself smoothly"],
+    },
     "outcomes": [
         ("🧠", "Discuss abstract and academic topics with precision", "تناقش المواضيع المجرّدة والأكاديمية بدقة"),
-        ("✍️", "Use academic vocabulary for IELTS Writing and Speaking", "تستخدم المفردات الأكاديمية في كتابة ومحادثة الآيلتس"),
-        ("🎯", "Sound natural and flexible at Band 7", "تتكلم بطبيعية ومرونة بمستوى 7"),
+        ("✍️", "Use academic vocabulary when you speak and discuss", "تستخدم المفردات الأكاديمية في الكلام والنقاش"),
+        ("🎯", "Answer IELTS Speaking questions naturally and in depth", "تجاوب على أسئلة محادثة الآيلتس بطبيعية وعمق"),
     ],
 }
 
@@ -1544,9 +1555,9 @@ speaking=dict(
 
 # ─────────────────────────────────────────────── 12
 dict(id="academic", icon="🎓", title="Academic English", ar="الإنجليزية الأكاديمية",
-goals=[("I can understand and use academic vocabulary in essays and lectures.", "-"),
+goals=[("I can understand and use the vocabulary of academic texts and talks.", "-"),
        ("I can concede and counter-argue: admittedly, granted, while it is true that…", "-"),
-       ("I can write in a formal register and structure an IELTS Task 2 essay.", "-")],
+       ("I can plan an argument the way an IELTS Task 2 essay is planned, and present it aloud.", "-")],
 words="""
 🎓 | academic register | الأسلوب الأكاديمي | Use an academic register in essays.
 📝 | formal tone | نبرة رسمية | Keep a formal tone throughout.

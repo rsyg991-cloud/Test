@@ -61,6 +61,33 @@ def hint(word):
     return " ".join(out).replace(" /  ", "  ").replace("  / ", "  ")
 
 
+PAGE_LINES = 30  # lines of word rows that fit on a continuation page (with the counter on the last)
+
+
+def row_lines(w):
+    """How many lines a word row takes: a long example, Arabic meaning or word wraps."""
+    return max(1, -(-len(w["ex"]) // 60), -(-len(w["ar"]) // 22), -(-len(w["en"]) // 17))
+
+
+def split_word_pages(words):
+    """Share the words between as few pages as fit, evenly, so no page has only one or two words."""
+    total = sum(row_lines(w) for w in words)
+    n = max(1, -(-total // PAGE_LINES))
+    while True:
+        pages, cur, used, target = [], [], 0, total / n
+        for w in words:
+            h = row_lines(w)
+            if cur and (used + h > PAGE_LINES or (used >= target and len(pages) < n - 1)):
+                pages.append(cur)
+                cur, used = [], 0
+            cur.append(w)
+            used += h
+        pages.append(cur)
+        if len(pages) <= n and all(sum(row_lines(w) for w in pg) <= PAGE_LINES for pg in pages):
+            return pages
+        n += 1
+
+
 def prepare(book, units, seen_before):
     rng = random.Random(book["n"] * 101)
     seen = set(seen_before)
@@ -86,6 +113,10 @@ def prepare(book, units, seen_before):
                 print(f"  note: example does not contain the word: {u['id']} · {w['en']}")
         running += new
         u["new"], u["running"] = new, running
+        # Word pages: 18 on the first (it also has the goals), the rest shared evenly between as
+        # few pages as fit, so no page is left with one or two words.
+        u["word_pages"] = [u["words"][:18]] + split_word_pages(u["words"][18:])
+        u["pages"] = len(u["word_pages"]) + 3 + (1 if u.get("speaking") else 0)
 
         fillable = [w for w in u["words"] if find(w["en"], w["ex"])]
         gap = rng.sample(fillable, min(8, len(fillable)))
@@ -178,7 +209,13 @@ def main():
                              autoescape=jinja2.select_autoescape(["html"]))
     env.globals.update(qr=qr_svg, font_faces=font_faces(), placeholder_links=placeholder,
                        footer=f"Balbal Book {n} · {book['title']} · {book['level']}")
-    ctx = dict(book=book, units=units, reviews=revs, index=index, total=total, new_words=new_words,
+    # "How to use this book": pages per unit and a pace of about nine new words a day, from the real book.
+    pages = sorted({u["pages"] for u in units})
+    per_unit = round(sum(len(u["words"]) for u in units) / len(units))
+    days = max(7, round(per_unit / 9))
+    plan = dict(pages=str(pages[0]) if len(pages) == 1 else f"{pages[0]}–{pages[-1]}", days=days,
+                per_day=round(per_unit / days), prev=book["prev_words"], speaking=any(u.get("speaking") for u in units))
+    ctx = dict(plan=plan, book=book, units=units, reviews=revs, index=index, total=total, new_words=new_words,
                partners=sum(len(u["partners"]) for u in units),
                logo=logo_svg())
     pdf_path = out_dir / f"balbal-book{n}-{slug}.pdf"
