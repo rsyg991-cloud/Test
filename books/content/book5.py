@@ -914,4 +914,587 @@ speaking=dict(
                points=["where it is", "when you went there", "what you learned about its history", "and explain how you felt about the visit"]),
     part3=["What are the benefits of tourism for local people?", "How can tourism damage the environment?",
            "Should famous places limit the number of visitors?"])),
+# ─────────────────────────────────────────────── 7
+dict(id="advertising", icon="📣", title="Advertising and consumers", ar="الإعلان والمستهلكون",
+goals=[("I can discuss advertising techniques and consumer behaviour.", "-"),
+       ("I can connect past and present with mixed conditionals.", "-"),
+       ("I can argue for and against consumerism.", "-")],
+words="""
+📣 | advertising campaign | حملة إعلانية | The advertising campaign was a huge success.
+🎯 | target market | السوق المستهدفة | Teenagers are their target market.
+🧑‍🤝‍🧑 | consumer behaviour | سلوك المستهلك | Social media changes consumer behaviour.
+🛒 | consumerism | النزعة الاستهلاكية | Consumerism is bad for the planet.
+💳 | consumer spending | الإنفاق الاستهلاكي | Consumer spending rose last year.
+🏷️ | branding | بناء العلامة التجارية | Good branding builds trust.
+🔖 | logo | شعار | Everyone knows the logo.
+🗣️ | slogan | شعار إعلاني | The slogan is easy to remember.
+🎵 | jingle | لحن إعلاني | I can't get the jingle out of my head.
+📺 | TV advert | إعلان تلفزيوني | The TV advert was funny.
+🖼️ | billboard | لوحة إعلانية | There's a huge billboard on the highway.
+📱 | pop-up ad | إعلان منبثق | Pop-up ads are so annoying. I closed the pop-up ad.
+🎯 | personalised ads | إعلانات مخصصة | Personalised ads use your data.
+🤝 | endorsement | تأييد (من مشهور) | The footballer's endorsement boosted sales.
+🌟 | celebrity endorsement | ترويج المشاهير | Celebrity endorsement is expensive.
+🧑‍💻 | influencer marketing | التسويق عبر المؤثرين | Influencer marketing is booming.
+📦 | sponsored content | محتوى مموّل | Sponsored content must be labelled.
+🔎 | product placement | الإعلان الضمني (في الأفلام) | There was a lot of product placement in the film.
+📧 | mailing list | قائمة بريدية | I joined their mailing list.
+🎁 | free sample | عيّنة مجانية | They gave out free samples. I tried a free sample.
+🏷️ | promotional offer | عرض ترويجي | It's a promotional offer for one week.
+🛍️ | flash sale | تخفيضات خاطفة | There's a flash sale today.
+⏰ | limited time only | لفترة محدودة فقط | The price is for a limited time only.
+😨 | fear of missing out | الخوف من تفويت الفرص | Ads play on our fear of missing out.
+🧠 | persuade | يُقنع | Ads try to persuade us to buy.
+🧲 | persuasive | مقنع | It was a very persuasive ad.
+🎭 | manipulative | تلاعبي | Some ads are manipulative.
+🤥 | false advertising | الإعلان الكاذب | False advertising is illegal.
+⚖️ | consumer rights | حقوق المستهلك | Know your consumer rights.
+🧾 | small print | الشروط المكتوبة بخط صغير | Always read the small print.
+💳 | buy now, pay later | اشترِ الآن وادفع لاحقًا | Buy now, pay later schemes are popular.
+💸 | in debt | مدين | Many young people are in debt.
+🛒 | impulse buying | الشراء الاندفاعي | Ads encourage impulse buying.
+🛍️ | shopaholic | مدمن تسوّق | My cousin is a shopaholic.
+🏷️ | status symbol | رمز للمكانة الاجتماعية | Luxury cars are a status symbol.
+💎 | luxury goods | السلع الفاخرة | Luxury goods are expensive.
+👜 | designer label | ماركة مصمم | That bag has a designer label.
+🔁 | fast fashion | الأزياء السريعة | Fast fashion creates a lot of waste.
+🧵 | counterfeit | مقلّد، مزيّف | Don't buy counterfeit goods.
+🏷️ | own brand | علامة المتجر الخاصة | Own brand products are cheaper.
+💲 | price war | حرب الأسعار | The supermarkets are in a price war.
+📈 | market share | الحصة السوقية | They're losing market share.
+🏆 | market leader | الرائد في السوق | They're the market leader in phones.
+🔁 | brand awareness | الوعي بالعلامة | The campaign raised brand awareness.
+❤️ | loyal customers | عملاء أوفياء | The shop has many loyal customers.
+📊 | market research | أبحاث السوق | Market research showed what people wanted.
+🧑‍🤝‍🧑 | focus group | مجموعة تركيز | They tested the ad on a focus group.
+🧾 | survey data | بيانات الاستبيان | The survey data was clear.
+🎯 | demographic | فئة سكانية | The ad targets a young demographic.
+👵 | older generation | الجيل الأكبر | The older generation prefers TV ads.
+🧒 | children's advertising | الإعلانات الموجهة للأطفال | Children's advertising should be limited.
+🍬 | junk food advertising | إعلانات الوجبات السريعة | Junk food advertising is banned at some times.
+🚫 | regulate | ينظّم (بقانون) | The government should regulate advertising.
+📜 | regulation | تنظيم، لائحة | A new regulation protects children.
+🧑‍⚖️ | watchdog | جهة رقابية | The consumer watchdog fined the company.
+⚠️ | backlash | ردّة فعل غاضبة | The ad caused a public backlash.
+🔁 | withdraw | يسحب | They had to withdraw the ad.
+📦 | packaging | التغليف | The packaging is beautiful.
+♻️ | eco-label | ملصق بيئي | Look for the eco-label.
+🌿 | greenwashing | الغسل الأخضر (ادعاء صداقة البيئة) | Some ads are pure greenwashing.
+🧑‍🤝‍🧑 | ethical | أخلاقي | I try to buy ethical products.
+🏭 | mass-produced | منتَج بكميات كبيرة | Mass-produced clothes are cheap.
+🧵 | handmade | مصنوع يدويًا | Handmade goods cost more.
+🛒 | minimalism | البساطة (الحد الأدنى من الممتلكات) | Minimalism is about owning less.
+🧺 | possessions | الممتلكات | I want fewer possessions.
+♻️ | second-hand market | سوق المستعمل | The second-hand market is growing.
+🔁 | resell | يعيد البيع | You can resell clothes online.
+🧑‍💻 | online marketplace | سوق إلكتروني | I sold my bike on an online marketplace.
+⭐ | product review | مراجعة منتج | Read every product review first.
+🤖 | fake review | تقييم مزيّف | That five-star rating is a fake review.
+🎯 | catchy | جذّاب، يعلق في الذهن | The slogan is very catchy.
+😂 | humorous | فكاهي | It was a humorous ad.
+😢 | emotional appeal | الاستمالة العاطفية | The ad uses emotional appeal.
+🧠 | subliminal | لا شعوري | Is subliminal advertising real?
+🎨 | eye-catching | لافت للنظر | The packaging is eye-catching.
+🗣️ | word of mouth | التوصية الشفهية | Word of mouth is the best advertising.
+🔄 | overnight success | نجاح بين ليلة وضحاها | The ad was an overnight success.
+💰 | marketing budget | ميزانية التسويق | They doubled their marketing budget.
+📊 | return on investment | العائد على الاستثمار | What's the return on investment?
+🏭 | manufacturer | الشركة المصنّعة | Contact the manufacturer.
+🛒 | retailer | بائع التجزئة | The retailer offered a refund.
+🏪 | wholesaler | تاجر الجملة | A wholesaler sells in bulk.
+📦 | in bulk | بالجملة | It's cheaper to buy in bulk.
+💳 | loyalty scheme | برنامج الولاء | Join the loyalty scheme for points.
+💸 | cashback | استرداد نقدي | I got 5% cashback.
+🧾 | subscription model | نموذج الاشتراك | Many apps use a subscription model.
+🔁 | latest model | أحدث طراز | They want you to buy the latest model every year.
+⏳ | planned obsolescence | التقادم المخطط | Planned obsolescence makes phones old fast.
+🧠 | if I hadn't | لو لم أكن | If I hadn't seen the ad, I wouldn't have this phone now.
+🤔 | would be | لكان (الآن) | If I had saved, I would be rich now.
+""",
+partners="""
+an advertising campaign | حملة إعلانية
+brand loyalty | الولاء للعلامة
+impulse buying | الشراء الاندفاعي
+read the small print | يقرأ الشروط بالخط الصغير
+a status symbol | رمز للمكانة
+fast fashion | الأزياء السريعة
+word of mouth | التوصية الشفهية
+for a limited time only | لفترة محدودة فقط
+"""
+,
+grammar=dict(title="Mixed conditionals", ar="-",
+en="Mixed conditionals connect different times. Past condition → present result: If I had saved money (past), I would be rich now (present). Present condition → past result: If I weren't so busy (generally), I would have gone to the sale (yesterday). Use had + past participle for the past part, and would + verb for the present part.",
+rows=[("Past → present", "If + had + p.p., would + verb", "If I hadn't bought it, I'd have more money now."), ("Present → past", "If + past simple, would have + p.p.", "If I were careful, I wouldn't have fallen for the ad."),
+      ("Negative", "If I hadn't…, I wouldn't…", "If I hadn't seen the ad, I wouldn't own this."), ("Question", "What would you do now if…had…?", "Where would you be now if you hadn't moved?")],
+practice="""
+If I ___ (save) more money, I would be rich now. | had saved
+If I hadn't seen the ad, I ___ own this phone now. | wouldn't
+If she ___ so impulsive, she wouldn't have bought it. | weren't
+If they had read the small print, they ___ be in debt now. | wouldn't
+If I were taller, I would ___ (join) the basketball team last year. | have joined
+"""),
+say="""
+Ads play on our fear of missing out. | -
+If I hadn't bought that car, I wouldn't be in debt now. | -
+Always read the small print before you sign. | -
+Fast fashion is cheap, but it creates a lot of waste. | -
+Word of mouth is still the best advertising. | -
+Some green ads are pure greenwashing. | -
+""",
+dialog="""
+A | Why did you buy that watch? You already have two! | -
+B | There was a flash sale, for a limited time only. | -
+A | Classic impulse buying. They got you. | -
+B | I know. If I hadn't seen the ad, I'd have more money now. | -
+A | And if you weren't so easily persuaded, you wouldn't have clicked on it! | -
+B | Fair point. I'm unsubscribing from their mailing list right now. | -
+""",
+talk=[("What ad do you remember? Why?", "-", "I remember an ad for ___. It was ___."),
+      ("Are you an impulse buyer?", "-", "Sometimes. If I hadn't ___, I would ___ now."),
+      ("Should advertising to children be banned?", "-", "I think it should be ___ because ___."),
+      ("Is consumerism good or bad for society?", "-", "It creates ___, but it also causes ___.")],
+challenge=("Talk for 60 seconds about advertising: how ads persuade us, a purchase you regret and how your life would be different now if you hadn't made it.", "-"),
+speaking=dict(
+    part1=["Do you pay attention to advertisements?", "What kind of ads do you see most?",
+           "Have you ever bought something because of an ad?", "Do you like shopping online?"],
+    part2=dict(topic="Describe an advertisement that you remember well.",
+               points=["what it advertised", "where you saw it", "what happened in it", "and explain why you remember it"]),
+    part3=["How does advertising influence young people?", "Should there be more rules about advertising?",
+           "Is it possible to live without being affected by advertising?"])),
+
+# ─────────────────────────────────────────────── 8
+dict(id="sleep", icon="😴", title="Sleep and health", ar="النوم والصحة",
+goals=[("I can talk about sleep, stress and health in detail.", "-"),
+       ("I can express wishes and preferences: I wish, If only, I'd rather, It's time.", "-"),
+       ("I can give advice on healthy routines.", "-")],
+words="""
+😴 | sleep deprivation | الحرمان من النوم | Sleep deprivation affects your memory.
+🛌 | sleep-deprived | محروم من النوم | New parents are often sleep-deprived.
+🌙 | body clock | الساعة البيولوجية | Shift work upsets your body clock.
+⏰ | circadian rhythm | الإيقاع اليومي للجسم | Light controls your circadian rhythm.
+🛌 | sleep quality | جودة النوم | Screens reduce sleep quality.
+🧠 | deep sleep | النوم العميق | Deep sleep helps the body repair.
+💭 | REM sleep | نوم حركة العين السريعة | We dream during REM sleep.
+🛌 | siesta | قيلولة الظهيرة | Many people have a siesta in summer.
+😪 | sluggish | خامل، بطيء | I feel sluggish after lunch.
+😵 | groggy | مترنّح، مشوّش (بعد النوم) | I feel groggy in the morning.
+🥱 | worn out | منهك | I'm completely worn out.
+😴 | fatigue | الإرهاق | Fatigue is a common symptom.
+🌃 | sleep disorder | اضطراب النوم | Insomnia is a common sleep disorder.
+😮‍💨 | snore | يشخر | My brother can snore very loudly.
+🫁 | sleep apnoea | انقطاع النفس أثناء النوم | Sleep apnoea can be dangerous.
+💭 | nightmare | كابوس | I had a nightmare last night.
+🌙 | sleepwalk | يمشي أثناء النوم | He used to sleepwalk as a child.
+🛏️ | toss and turn | يتقلّب في الفراش | I tossed and turned all night. I often toss and turn.
+😩 | wide awake | مستيقظ تمامًا | At 2 a.m. I was wide awake.
+⏰ | bedtime routine | روتين قبل النوم | A bedtime routine helps children sleep.
+📵 | screen curfew | حظر الشاشات (قبل النوم) | We have a screen curfew at ten.
+☕ | stimulant | منبّه | Caffeine is a stimulant.
+🫖 | decaf | منزوع الكافيين | I drink decaf in the evening.
+🧘 | unwind | يسترخي | I read to unwind.
+🛁 | wind down | يهدأ تدريجيًا | Wind down an hour before bed.
+🌡️ | room temperature | درجة حرارة الغرفة | Keep the room temperature cool.
+🌑 | blackout curtains | ستائر معتمة | Blackout curtains help me sleep.
+🎧 | white noise | الضوضاء البيضاء | White noise helps babies sleep.
+⌚ | sleep tracker | متتبّع النوم | My sleep tracker says I slept six hours.
+📊 | sleep cycle | دورة النوم | A sleep cycle lasts about 90 minutes.
+🧠 | mental wellbeing | الصحة النفسية | Sleep is vital for mental wellbeing.
+😰 | chronic stress | الإجهاد المزمن | Chronic stress harms the heart.
+🧬 | cortisol | الكورتيزول (هرمون التوتر) | Stress raises cortisol levels.
+🛡️ | immune system | جهاز المناعة | Sleep strengthens the immune system.
+🩺 | heart rate | معدّل ضربات القلب | Exercise raises your heart rate.
+⚖️ | weight gain | زيادة الوزن | Lack of sleep can cause weight gain.
+🧠 | mood swings | تقلّبات المزاج | Tiredness causes mood swings.
+😟 | irritable | سريع الانفعال | I'm irritable when I'm tired.
+🎯 | alertness | اليقظة | Coffee increases alertness.
+🚗 | drowsy driving | القيادة مع النعاس | Drowsy driving causes accidents.
+🧑‍⚕️ | sleep specialist | أخصائي النوم | She saw a sleep specialist.
+💊 | sleeping pill | حبة منوّمة | A sleeping pill isn't a long-term solution.
+🌿 | herbal remedy | علاج عشبي | Chamomile is a herbal remedy.
+🧘 | breathing exercise | تمرين تنفّس | Try a breathing exercise before bed.
+🧠 | mindfulness | اليقظة الذهنية | Mindfulness reduces stress.
+🩺 | preventive care | الرعاية الوقائية | Preventive care saves lives.
+🧑‍⚕️ | general practitioner | طبيب عام | See a general practitioner first.
+📋 | medical history | التاريخ المرضي | The doctor asked about my medical history.
+🧾 | diagnosis | تشخيص | The diagnosis was clear.
+💊 | treatment | علاج | The treatment worked well.
+🔁 | side effect | أثر جانبي | Drowsiness is a common side effect.
+🩹 | recovery | تعافٍ | Recovery takes time.
+⚠️ | risk factor | عامل خطر | Smoking is a major risk factor.
+🧬 | hereditary | وراثي | The condition is hereditary.
+🧓 | life expectancy | متوسط العمر المتوقع | Life expectancy has risen.
+💪 | physical fitness | اللياقة البدنية | Physical fitness improves sleep.
+🏃 | sedentary lifestyle | نمط حياة خامل | A sedentary lifestyle is unhealthy.
+🧘 | relaxation technique | تقنية استرخاء | Learn a relaxation technique.
+🌞 | daylight | ضوء النهار | Get daylight in the morning.
+🔋 | recharge | يجدّد نشاطه | Weekends help me recharge.
+🧠 | mental exhaustion | الإنهاك الذهني | Long hours led to mental exhaustion.
+⏰ | shift work | العمل بنظام الورديات | Shift work disrupts sleep.
+✈️ | jet-lagged | متأثر بفارق التوقيت | I'm still jet-lagged.
+🛌 | lie-in | النوم لوقت متأخر صباحًا | I love a lie-in on Friday.
+⏰ | snooze button | زر الغفوة | I always press the snooze button.
+🐦 | early bird | من يستيقظ مبكرًا | My father is an early bird.
+🦉 | late riser | من يستيقظ متأخرًا | I'm a late riser.
+💤 | catch up on sleep | يعوّض النوم | I catch up on sleep at the weekend.
+🧠 | well-rested | مرتاح، أخذ كفايته من النوم | I feel well-rested today.
+🔄 | restless | قلِق، لا يستقر | I had a restless night.
+😌 | soundly | بعمق (النوم) | The baby slept soundly.
+🧸 | sleep like a log | ينام كالقتيل | After the hike, I sleep like a log.
+👀 | sleep a wink | يغمض جفنه (في النفي) | I couldn't sleep a wink.
+🙏 | I wish | أتمنى | I wish I slept better.
+🔙 | regret not | يندم على عدم | I regret not going to bed earlier.
+🤷 | I'd rather | أفضّل | I'd rather sleep than go out.
+⏰ | it's time | حان الوقت | It's time you went to bed.
+""",
+partners="""
+sleep deprivation | الحرمان من النوم
+toss and turn | يتقلّب في الفراش
+wind down before bed | يهدأ قبل النوم
+catch up on sleep | يعوّض النوم
+sleep like a log | ينام نومًا عميقًا
+press the snooze button | يضغط زر الغفوة
+boost the immune system | يقوّي جهاز المناعة
+a sedentary lifestyle | نمط حياة خامل
+"""
+,
+grammar=dict(title="wish, if only, would rather, it's time", ar="-",
+en="I wish / If only + past simple is for a present situation we want to change: I wish I slept better. With the past perfect, it is a regret about the past: I wish I had gone to bed earlier. I wish + would is for something annoying we want someone to change: I wish you would turn off the TV. I'd rather + verb shows preference: I'd rather stay in. It's time + past simple means it should happen now: It's time we went home.",
+rows=[("Present wish", "wish / if only + past simple", "I wish I had more energy."), ("Past regret", "wish / if only + had + p.p.", "If only I hadn't drunk coffee."),
+      ("Preference", "would rather + verb · would rather + subject + past", "I'd rather you didn't call so late."), ("It's time", "It's time + subject + past simple", "It's time you saw a doctor.")],
+practice="""
+I'm so tired. I wish I ___ (sleep) better. | slept
+I feel awful. If only I ___ (not / stay) up so late. | hadn't stayed
+I'd ___ stay at home than go out tonight. | rather
+It's late. It's time we ___ (go) to bed. | went
+I wish my neighbour ___ stop playing loud music. | would
+"""),
+say="""
+Sleep deprivation affects your mood, memory and immune system. | -
+I tossed and turned all night. I wish I hadn't drunk coffee. | -
+It's time I took my sleep seriously. | -
+I'd rather go to bed early than watch another episode. | -
+Wind down an hour before bed, and keep your phone out of the bedroom. | -
+I slept like a log last night, so I feel well-rested today. | -
+""",
+dialog="""
+A | You look exhausted. Didn't you sleep? | -
+B | Not a wink. I was scrolling on my phone until three. | -
+A | You need a screen curfew. I stopped using my phone after ten, and it changed everything. | -
+B | I wish I could. But I'd rather relax with my phone than lie awake. | -
+A | Try a breathing exercise instead. Honestly, it's time you saw a sleep specialist. | -
+B | You're right. If only I'd listened to you months ago! | -
+""",
+talk=[("How well do you usually sleep?", "-", "I usually sleep ___. I wish ___."),
+      ("What's your bedtime routine?", "-", "Before bed, I ___."),
+      ("What do you regret about your health habits?", "-", "If only I had ___."),
+      ("Would you rather work early or late? Why?", "-", "I'd rather ___ because ___.")],
+challenge=("Talk for 60 seconds about sleep and stress in your life: your habits, what you wish were different and what it's time for you to change.", "-"),
+speaking=dict(
+    part1=["How many hours do you usually sleep?", "Do you ever have a nap during the day?",
+           "Are you a morning person or a night person?", "What do you do when you can't sleep?"],
+    part2=dict(topic="Describe a time when you felt very tired.",
+               points=["when it was", "why you were so tired", "what you did about it", "and explain how it affected your day"]),
+    part3=["Why do so many people not get enough sleep?", "Should companies care about their staff's health?",
+           "Is modern technology bad for our health?"])),
+# ─────────────────────────────────────────────── 9
+dict(id="fairness", icon="⚖️", title="Fairness and rules", ar="العدالة والأنظمة",
+goals=[("I can discuss fairness, rules and justice in society.", "-"),
+       ("I can talk about past obligation: had to, didn't need to, needn't have.", "-"),
+       ("I can argue whether a rule is fair.", "-")],
+words="""
+⚖️ | fairness | العدالة، الإنصاف | Fairness matters in every team.
+⚖️ | justice | العدل، القضاء | Everyone deserves justice.
+🙅 | injustice | الظلم | They fought against injustice.
+🧑‍⚖️ | equal rights | المساواة في الحقوق | Equal rights are basic human rights.
+↔️ | inequality | عدم المساواة | Income inequality is growing.
+🧑‍🤝‍🧑 | equal opportunities | تكافؤ الفرص | Everyone should have equal opportunities.
+🎯 | merit-based | قائم على الجدارة | Promotion should be merit-based.
+🤝 | favouritism | المحاباة | There's a lot of favouritism in that office.
+🧑‍🤝‍🧑 | nepotism | المحسوبية | Nepotism is unfair to other applicants.
+💸 | bribe | رشوة | He tried to give the officer a bribe.
+🧾 | transparency | الشفافية | Transparency builds trust.
+🔍 | transparent | شفّاف | The process must be transparent.
+📜 | code of conduct | مدوّنة السلوك | Every employee must follow the code of conduct.
+📋 | safety rules | قواعد السلامة | Follow the safety rules.
+🚫 | prohibit | يحظر | New rules prohibit smoking in restaurants.
+✅ | authorise | يأذن رسميًا | Only managers can authorise refunds.
+🙋 | entitled to | يحق له | You're entitled to a refund.
+🧾 | eligible | مؤهّل، يستحق | Are you eligible for the scholarship?
+🚫 | ineligible | غير مؤهّل | He was ineligible because of his age.
+📏 | criteria | معايير | What are the criteria for selection?
+🔁 | exemption | إعفاء | Students get an exemption from the fee.
+⚠️ | sanction | عقوبة رسمية | The sanction was a fine.
+💰 | parking ticket | مخالفة وقوف | I got a parking ticket.
+🚔 | enforce | يطبّق (القانون) | The police enforce the speed limit.
+🧑‍⚖️ | enforcement | التطبيق | Enforcement of the rule is weak.
+🗳️ | comply with | يمتثل لـ | All shops must comply with the new rules.
+🙅 | violate | يخالف | Don't violate the contract.
+🧾 | violation | مخالفة | It's a violation of the rules.
+🧑‍⚖️ | court | محكمة | The case went to court.
+🧑‍⚖️ | jury | هيئة المحلّفين | The jury reached a decision.
+👨‍⚖️ | legal advice | استشارة قانونية | Get legal advice first.
+🧾 | verdict | حكم | The verdict was "not guilty".
+🙋 | guilty | مذنب | He was found guilty.
+😇 | innocent | بريء | She was innocent.
+🔒 | sentence | يحكم على، حكم | He was sentenced to two years. The sentence was fair.
+📜 | appeal | يستأنف | They decided to appeal.
+🧑‍🤝‍🧑 | witness statement | إفادة الشاهد | The witness statement was important.
+🔎 | proof | إثبات | There wasn't enough proof.
+🗣️ | testify | يدلي بشهادته | She agreed to testify.
+⚖️ | legal system | النظام القانوني | Every country has a different legal system.
+📜 | legislation | التشريعات | New legislation protects workers.
+🏛️ | parliament | البرلمان | Parliament passed the law.
+✍️ | pass a law | يقرّ قانونًا | They want to pass a law on plastic.
+🔄 | amend | يعدّل | They amended the law last year. They plan to amend it again.
+❌ | abolish | يلغي | They plan to abolish the tax.
+🧑‍⚖️ | human rights | حقوق الإنسان | Human rights are universal.
+🗣️ | freedom of speech | حرية التعبير | Freedom of speech has limits.
+🔒 | civil rights | الحقوق المدنية | The civil rights movement changed America.
+🧑‍🤝‍🧑 | discrimination | التمييز | Discrimination at work is illegal.
+🚫 | discriminate | يميّز ضد | You can't discriminate because of age.
+🙅 | prejudice | تحيّز مسبق | Prejudice comes from ignorance.
+🧠 | stereotype | صورة نمطية | That's just a stereotype.
+🧑‍🦽 | disability | إعاقة | People with a disability need access.
+🧑‍🤝‍🧑 | minority | أقلية | Minorities need protection. Every minority has rights.
+👥 | majority | أغلبية | The majority voted yes.
+🗳️ | vote | يصوّت | Everyone over 18 can vote.
+🧾 | referendum | استفتاء | There was a referendum on the change.
+🏛️ | democracy | الديمقراطية | Democracy means the people decide.
+🧑‍💼 | authority | سلطة | The authority closed the shop.
+👮 | the authorities | السلطات | The authorities warned people to stay inside.
+🧑‍🏫 | discipline | الانضباط | Schools need discipline.
+😠 | corporal punishment | العقاب البدني | Corporal punishment is banned in schools.
+🙏 | reward | يكافئ | Reward good behaviour.
+🎯 | deterrent | رادع | High fines are a deterrent.
+🔁 | reoffend | يعاود ارتكاب الجريمة | Many prisoners reoffend.
+🧑‍🏫 | rehabilitation | إعادة التأهيل | Rehabilitation reduces crime.
+🏢 | community service | خدمة المجتمع | He did 100 hours of community service.
+🔒 | prison | سجن | Prison isn't always the answer.
+🧾 | criminal record | سجل جنائي | He has a criminal record.
+🧑‍🤝‍🧑 | social contract | العقد الاجتماعي | Rules are part of the social contract.
+🤝 | consensus | إجماع | We reached a consensus.
+🗣️ | debate | نقاش | There's a debate about the new rule.
+🧠 | controversial | مثير للجدل | It's a controversial law.
+😠 | outrageous | فاضح، مشين | That decision is outrageous.
+👍 | justified | مبرّر | The rule is fully justified.
+❌ | unjustified | غير مبرّر | The fine was unjustified.
+🙄 | arbitrary | اعتباطي | The rules seem arbitrary.
+📏 | uniformly | بشكل موحّد | Rules must be applied uniformly.
+🧑‍⚖️ | unbiased | غير متحيّز | Judges must be unbiased.
+🗣️ | speak out | يجهر برأيه | She spoke out against the rule. You should speak out too.
+✊ | stand up for | يدافع عن | Stand up for what's right.
+🔒 | loophole | ثغرة | They used a loophole to pay less tax.
+🧾 | tax evasion | التهرّب الضريبي | Tax evasion is a crime.
+🎓 | academic integrity | النزاهة الأكاديمية | Academic integrity means no cheating.
+📝 | plagiarism | السرقة الأدبية | Plagiarism is taken very seriously.
+🙋 | accountable | مسؤول، محاسَب | Leaders must be accountable.
+🗂️ | had to | اضطر إلى | We had to wear a uniform.
+🤷 | didn't have to | لم يكن مضطرًا | We didn't have to pay.
+🙃 | didn't need to | لم يكن بحاجة إلى | I didn't need to bring my passport, so I left it at home.
+🤦 | needn't have | لم يكن من الضروري أن (لكنه فعل) | You needn't have brought food. There was plenty.
+⚠️ | ought to have | كان ينبغي أن | They ought to have warned us.
+🚫 | weren't allowed to | لم يكن مسموحًا لهم | We weren't allowed to use phones at school.
+✔️ | were supposed to | كان من المفترض أن | We were supposed to arrive at eight.
+""",
+partners="""
+equal opportunities | تكافؤ الفرص
+comply with the rules | يمتثل للقوانين
+break the law | يخالف القانون
+be entitled to | يحق له
+a code of conduct | مدوّنة سلوك
+pass a law | يقرّ قانونًا
+stand up for your rights | يدافع عن حقوقه
+a controversial decision | قرار مثير للجدل
+"""
+,
+grammar=dict(title="Past obligation: had to, didn't need to, needn't have", ar="-",
+en="had to = it was necessary: We had to wear a uniform. didn't have to / didn't need to = it wasn't necessary (and we probably didn't do it): We didn't need to pay. needn't have + past participle = we did it, but it wasn't necessary: You needn't have brought food. should have = it was the right thing but it didn't happen. was / were supposed to = it was expected or planned.",
+rows=[("Necessary", "had to + verb", "I had to show my ID."), ("Not necessary", "didn't have to / didn't need to", "We didn't need to book."),
+      ("Done but unnecessary", "needn't have + past participle", "You needn't have worried."), ("Expected", "was / were supposed to + verb", "He was supposed to call.")],
+practice="""
+At my school, we ___ to wear a uniform. | had
+You ___ have brought a gift. It was very kind, but not necessary. | needn't
+The museum was free, so we didn't ___ to pay. | need
+They ___ have told us about the new rule. We didn't know. | should
+We were ___ to arrive at eight, but we were late. | supposed
+"""),
+say="""
+Everyone should have equal opportunities, whatever their background. | -
+At my school we had to wear a uniform, and we weren't allowed to use phones. | -
+You needn't have paid. The entrance was free. | -
+The rule seems arbitrary, and it isn't applied in a consistent way. | -
+High fines can be a deterrent, but rehabilitation reduces crime. | -
+Leaders must be transparent and accountable. | -
+""",
+dialog="""
+A | Did you hear about the new parking fines? 500 riyals! | -
+B | That's outrageous. I got one yesterday, and I was only there for five minutes. | -
+A | Didn't you see the sign? | -
+B | There wasn't one! They should have put up a sign before they started fining people. | -
+A | You could appeal. You're entitled to. | -
+B | I will. I had to pay it to avoid more charges, but I'll stand up for my rights. | -
+""",
+talk=[("What rules did you have to follow as a child?", "-", "I had to ___, but I didn't have to ___."),
+      ("Describe a rule you think is unfair.", "-", "I think ___ is unfair because ___."),
+      ("Have you ever done something you needn't have done?", "-", "Yes, I ___. I needn't have ___."),
+      ("Are punishments or rewards more effective?", "-", "I believe ___ because ___.")],
+challenge=("Talk for 60 seconds about fairness: describe a rule from your school or work, what you had to do, and whether it was fair.", "-"),
+speaking=dict(
+    part1=["Were there many rules at your school?", "Do you always follow rules?",
+           "What rule would you like to change?", "Who taught you the difference between right and wrong?"],
+    part2=dict(topic="Describe a time when something unfair happened to you or someone you know.",
+               points=["what happened", "who was involved", "what you did about it", "and explain why you felt it was unfair"]),
+    part3=["Why do some people break rules?", "Is prison the best way to deal with crime?",
+           "How can a society make sure everyone is treated fairly?"])),
+
+# ─────────────────────────────────────────────── 10
+dict(id="innovation", icon="💡", title="Innovation and design", ar="الابتكار والتصميم",
+goals=[("I can describe products, design and the innovation process.", "-"),
+       ("I can use advanced relative clauses: whose, whom, in which, and reduced clauses.", "-"),
+       ("I can explain how an idea becomes a product.", "-")],
+words="""
+💡 | innovative | مبتكر | It's an innovative design.
+🧠 | ingenious | عبقري، بارع | What an ingenious idea!
+🎨 | design thinking | التفكير التصميمي | Design thinking starts with the user.
+👤 | user experience | تجربة المستخدم | The app has a great user experience.
+🖱️ | user interface | واجهة المستخدم | The user interface is simple.
+🧑‍🤝‍🧑 | end user | المستخدم النهائي | Think about the end user.
+🎯 | user-centred | يتمحور حول المستخدم | We use a user-centred approach.
+📐 | prototype | نموذج أولي | They built a prototype in a week.
+🧪 | prototyping | صنع النماذج الأولية | Rapid prototyping saves time.
+🔁 | iterate | يكرّر ويحسّن | We iterate until it works.
+🔁 | iteration | تكرار (نسخة محسّنة) | This is the fifth iteration.
+🧪 | trial run | تجربة أولية | We did a trial run last week.
+📝 | specification | مواصفات | Check the specification before you buy.
+🧩 | feature | ميزة | The phone has a new feature.
+⚙️ | functionality | الوظائف | The app has limited functionality.
+🛠️ | functional | عملي، يؤدي وظيفته | The design is simple and functional.
+✨ | aesthetic | جمالي | The building has an aesthetic appeal.
+🎨 | sleek | أنيق وانسيابي | It has a sleek design.
+🪶 | lightweight | خفيف الوزن | The laptop is lightweight.
+💪 | durable | متين | The case is very durable.
+🧱 | robust | قوي، متين | It's a robust system.
+🔋 | energy-efficient | موفّر للطاقة | Buy energy-efficient appliances.
+♻️ | recyclable | قابل لإعادة التدوير | The packaging is recyclable.
+🧰 | modular | معياري، قابل للتركيب | The furniture is modular.
+📏 | ergonomic | مريح للاستخدام | It's an ergonomic chair.
+🧑‍🦽 | inclusive design | التصميم الشامل | Inclusive design helps everyone.
+🎯 | intuitive | سهل الفهم بديهيًا | The controls are intuitive.
+😵 | clunky | ثقيل وغير عملي | The old version was clunky.
+🧠 | cutting-edge | متطوّر جدًا | It uses cutting-edge technology.
+🚀 | state-of-the-art | أحدث ما توصّل إليه | It's a state-of-the-art lab.
+🕰️ | obsolete | متقادم، عفا عليه الزمن | Fax machines are obsolete.
+🔄 | disruptive | مزعزع (للسوق) | It's a disruptive technology.
+🏭 | mass production | الإنتاج الضخم | Mass production lowers costs.
+🖨️ | 3D printing | الطباعة ثلاثية الأبعاد | 3D printing is changing manufacturing.
+🧑‍🔬 | research and development | البحث والتطوير | They spend a lot on research and development.
+💰 | funding | تمويل | The project got government funding.
+🏦 | investor | مستثمر | We're looking for an investor.
+💡 | pitch | يعرض (فكرة على مستثمرين) | She pitched her idea to investors. You have two minutes to pitch.
+🏆 | innovation award | جائزة الابتكار | They won an innovation award.
+🧑‍💼 | founder | مؤسّس | The founder is only 24.
+🚀 | product launch | إطلاق منتج | The product launch is next month.
+📈 | market demand | الطلب في السوق | There's strong market demand.
+🧩 | gap in the market | فجوة في السوق | They found a gap in the market.
+🧑‍🤝‍🧑 | target user | المستخدم المستهدف | Who is the target user?
+🔍 | pain point | مشكلة يعاني منها العميل | What's the customer's pain point?
+💬 | user feedback | آراء المستخدمين | We changed it after user feedback.
+🧪 | beta version | النسخة التجريبية | Try the beta version.
+🐞 | bug | خلل برمجي | There's a bug in the app.
+🔧 | troubleshoot | يحدّد الأعطال ويحلّها | Can you troubleshoot the problem?
+🔒 | intellectual property | الملكية الفكرية | Protect your intellectual property.
+📜 | copyright | حقوق النشر | The design is protected by copyright.
+🔐 | trademark | علامة تجارية مسجّلة | The name is a registered trademark.
+🧑‍🎨 | industrial design | التصميم الصناعي | She studied industrial design.
+🏛️ | architecture | العمارة | Islamic architecture is beautiful.
+🏗️ | blueprint | مخطّط | Look at the blueprint.
+📐 | sketch | رسم مبدئي | I made a quick sketch.
+🖥️ | computer-aided design | التصميم بمساعدة الحاسوب | Engineers use computer-aided design.
+🎨 | colour scheme | مجموعة الألوان | I like the colour scheme.
+🔤 | typography | فن الخط والطباعة | The typography is clean.
+🖼️ | minimalist | بسيط (أسلوب) | It has a minimalist style.
+🏺 | traditional craft | حرفة تقليدية | They mix traditional craft with modern design.
+🧵 | textile | منسوجات | Saudi textile design is very colourful.
+🌿 | biomimicry | محاكاة الطبيعة في التصميم | Biomimicry copies ideas from nature.
+🧠 | lateral thinking | التفكير الجانبي | Lateral thinking solves hard problems.
+💡 | eureka moment | لحظة الاكتشاف | I had a eureka moment in the shower.
+🔄 | think outside the box | يفكّر خارج الصندوق | We need to think outside the box.
+🧩 | trial-and-error | التجربة والخطأ | It was a trial-and-error process.
+🚧 | hurdle | عقبة | Every inventor faces a hurdle.
+❌ | flop | فشل ذريع | The product was a flop.
+🏆 | game changer | نقطة تحوّل كبرى | Smartphones were a game changer.
+🌍 | widespread | واسع الانتشار | The technology is now widespread.
+🧑‍🤝‍🧑 | early adopter | من أوائل المتبنّين | He's always an early adopter.
+📈 | catch on | يلقى رواجًا | Will electric scooters catch on here?
+🔮 | futuristic | مستقبلي | The car has a futuristic look.
+🤖 | robotic arm | ذراع آلية | A robotic arm builds the cars.
+🧠 | machine learning | تعلّم الآلة | Machine learning improves the app.
+📱 | wearable | جهاز قابل للارتداء | Wearables track your health. A wearable can save lives.
+🏠 | smart device | جهاز ذكي | The speaker is a smart device.
+🔗 | Bluetooth | بلوتوث | Connect your phone by Bluetooth.
+🌐 | open source | مفتوح المصدر | The software is open source.
+🧑‍🤝‍🧑 | crowdfunding | التمويل الجماعي | They raised the money through crowdfunding.
+⚖️ | trade-off | مفاضلة | There's a trade-off between price and quality.
+💲 | cost-effective | فعّال من حيث التكلفة | It's a cost-effective solution.
+🔧 | low-maintenance | قليل الحاجة للصيانة | The garden is low-maintenance.
+⏳ | lifespan | العمر الافتراضي | The battery has a long lifespan.
+🧑‍🔬 | pioneer | رائد | She was a pioneer in robotics.
+🏅 | groundbreaking | رائد، غير مسبوق | It was groundbreaking research.
+👤 | award-winning | حائز على جوائز | She's an award-winning designer.
+🧑 | whom | الذي (مفعول به رسمي) | The engineer to whom I spoke was helpful.
+📍 | in which | الذي فيه | This is the lab in which the robot was built.
+🔗 | most of which | معظمها | They made ten prototypes, most of which failed.
+🧩 | designed by | من تصميم | The building, designed by a local firm, won an award.
+🚶 | using | باستخدام (جملة موصولة مختصرة) | People using the app love it.
+""",
+partners="""
+build a prototype | يبني نموذجًا أوليًا
+a gap in the market | فجوة في السوق
+user-centred design | تصميم يتمحور حول المستخدم
+think outside the box | يفكّر خارج الصندوق
+a game changer | نقطة تحوّل كبرى
+cutting-edge technology | تقنية متطوّرة جدًا
+pitch an idea to investors | يعرض فكرة على مستثمرين
+a trade-off between | مفاضلة بين
+"""
+,
+grammar=dict(title="Advanced relative clauses", ar="-",
+en="Use whose for possession: the designer whose app won. Use whom (formal) after a preposition: the engineer to whom I spoke. Put a preposition before which in formal English: the lab in which it was built. Use quantity + of which / whom: ten prototypes, most of which failed. Reduce relative clauses with a participle: People who use the app → People using the app. A building which was designed by… → A building designed by…",
+rows=[("Possession", "whose + noun", "The team whose idea won got funding."), ("Formal", "preposition + whom / which", "The company for which she works is Saudi."),
+      ("Quantity", "some / most / all + of which / whom", "We met twenty investors, three of whom said yes."), ("Reduced", "-ing / past participle", "Products made here are exported.")],
+practice="""
+She's the inventor ___ device won the award. | whose
+This is the lab in ___ the robot was built. | which
+We made five prototypes, most ___ which failed. | of
+The engineer to ___ I spoke was very helpful. | whom
+People ___ (use) the app say it's intuitive. | using
+"""),
+say="""
+They found a gap in the market and built a prototype in a week. | -
+The designer whose app won the competition is only twenty-four. | -
+We tested ten versions, most of which failed. | -
+Products designed with the user in mind are more successful. | -
+There's always a trade-off between price and quality. | -
+Smartphones were a game changer. | -
+""",
+dialog="""
+A | How did your start-up begin? | -
+B | We noticed a pain point: people whose parents were elderly couldn't monitor their health. | -
+A | So you designed a wearable? | -
+B | Exactly. We built a prototype, tested it with users and iterated many times. | -
+A | Were there any setbacks? | -
+B | Plenty! Our first version, designed in a hurry, was clunky. But user feedback helped us fix it. | -
+""",
+talk=[("Describe a product you think is well designed.", "-", "___ is well designed because ___."),
+      ("What's an invention whose impact surprised you?", "-", "___, whose ___, changed ___."),
+      ("What problem in your life needs a new product?", "-", "I'd like something that ___."),
+      ("Is good design more about beauty or function?", "-", "I think ___ matters more because ___.")],
+challenge=("Pitch a new product for 60 seconds: the problem, the users, the design, and why it would be a game changer.", "-"),
+speaking=dict(
+    part1=["What piece of technology do you use most?", "Do you like modern design?",
+           "Have you ever designed or made something?", "Do you prefer new or old things?"],
+    part2=dict(topic="Describe a product you think is very well designed.",
+               points=["what the product is", "how you use it", "what makes its design good", "and explain how it has improved your life"]),
+    part3=["Why do some new products succeed while others fail?", "Should governments invest in innovation?",
+           "Is good design more important than low price?"])),
 ]

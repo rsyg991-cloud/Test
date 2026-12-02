@@ -13,3 +13,6 @@ screenshots
 content/mock/licensed/*
 !content/mock/licensed/README.md
 __pycache__/
+
+# Half-written recordings (books/audio.py, scripts/a1/audio.py write *.tmp.mp3, then rename)
+*.tmp.mp3
