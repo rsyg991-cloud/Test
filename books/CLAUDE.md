@@ -54,6 +54,7 @@ One content file per book → Jinja2 HTML template → headless Chrome → A4 PD
 | `content/book2.py` | Book 2 content, same format: 12 units of about 66 words, following the platform's Stage 2 topics |
 | `content/book3.py` | Book 3 content: 12 units of about 74 words, Stage 3 topics, `arabic="summary"`, plus `speaking` (IELTS Parts 1–3) |
 | `content/book4.py` | Book 4 content: 12 units of about 66 words, Stage 4 topics, `arabic="none"`, English grammar notes (`grammar.en`) |
+| `content/book5.py` | Book 5 content: 12 units of about 90 words, Stage 5 topics plus global issues and the mind |
 | `build_level.py` + `templates/level.html` | Shared engine for Books 1–7. Builds the exercises, reviews, word list and answer key from the content, and flags words already taught in A0 or an earlier book |
 | `build_a0.py` + `templates/a0.html` | A0 builder. Prints the cover on its own and swaps it in as page 1, because Chrome shrinks a page whose margins differ from the rest |
 | `templates/base.css` | Styles shared by every book |
@@ -72,16 +73,17 @@ The logo comes from the site (`public/brand/`).
 | 2 · Everyday English | A1 → A2 | 1,601 (789 new) | Done (93 pages) |
 | 3 · Ready for IELTS | A2 → B1 | 2,483 (882 new) | Done (104 pages) |
 | 4 · Foundation | B1 → B1+ | 3,278 (795 new) | Done (104 pages) |
-| 5 · Development | B1+ → B2 | ~4,500 | Not started |
+| 5 · Development | B1+ → B2 | 4,354 (1,076 new) | Done (118 pages) |
 | 6 · Advanced | B2 → C1 | ~5,500 + Academic Word List | Not started |
 | 7 · Exam Mastery | C1 | ~6,500 | Not started |
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Next task:** Book 5 (B1+ → B2, "Development") as `content/book5.py`, same format as
-`book4.py`, about 1,200 new words (12 units of about 100: units get a fourth word page on their
-own). `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk carry "-"
-in the Arabic field and each grammar box has an English note in `en`. Books 3–7
+**Next task:** Book 6 (B2 → C1, "Advanced") as `content/book6.py`, same format as `book5.py`,
+about 1,000 new words plus the Academic Word List, following the platform's Stage 6 topics
+(`content/general/stage6.ts`). `arabic="none"`: only word meanings stay in Arabic, so goals, say,
+dialog and talk carry "-" in the Arabic field and each grammar box has an English note in `en`.
+The review groups units in threes, so a book with 10 or 11 units fails to build until it has 12. Books 3–7
 print an IELTS speaking page per unit with its own QR code and recording (`<unit>.5`: the examiner
 asks, then pauses for the answer).
 

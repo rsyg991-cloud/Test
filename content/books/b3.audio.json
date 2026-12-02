@@ -12,8 +12,8 @@
    "title": "Experiences: key words 1",
    "titleAr": "التجارب: الكلمات 1",
    "src": "/books/b3/1.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 110.8,
+   "hash": "2b439717be95",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -207,8 +207,8 @@
    "title": "Experiences: key words 2",
    "titleAr": "التجارب: الكلمات 2",
    "src": "/books/b3/1.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 335.0,
+   "hash": "0087f64d6869",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -792,8 +792,8 @@
    "title": "Experiences: word partners",
    "titleAr": "التجارب: كلمات تأتي معًا",
    "src": "/books/b3/1.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 51.5,
+   "hash": "5dbb09ebd358",
    "sections": [
     {
      "heading": "Word partners",
@@ -872,8 +872,8 @@
    "title": "Experiences: say it",
    "titleAr": "التجارب: تكلّم",
    "src": "/books/b3/1.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.7,
+   "hash": "e4b05e47cae5",
    "sections": [
     {
      "heading": "1.6 Say each sentence three times",
@@ -952,8 +952,8 @@
    "title": "Experiences: IELTS speaking",
    "titleAr": "التجارب: محادثة IELTS",
    "src": "/books/b3/1.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 130.4,
+   "hash": "4aea147be728",
    "sections": [
     {
      "heading": "Part 1",
@@ -1032,8 +1032,8 @@
    "title": "Rules and advice: key words 1",
    "titleAr": "القوانين والنصائح: الكلمات 1",
    "src": "/books/b3/2.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 102.0,
+   "hash": "db9ba8d7da7c",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -1227,8 +1227,8 @@
    "title": "Rules and advice: key words 2",
    "titleAr": "القوانين والنصائح: الكلمات 2",
    "src": "/books/b3/2.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 311.3,
+   "hash": "7367a9e28e03",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -1802,8 +1802,8 @@
    "title": "Rules and advice: word partners",
    "titleAr": "القوانين والنصائح: كلمات تأتي معًا",
    "src": "/books/b3/2.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 51.7,
+   "hash": "d6a5c2a474e4",
    "sections": [
     {
      "heading": "Word partners",
@@ -1882,8 +1882,8 @@
    "title": "Rules and advice: say it",
    "titleAr": "القوانين والنصائح: تكلّم",
    "src": "/books/b3/2.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.5,
+   "hash": "2a516a40928c",
    "sections": [
     {
      "heading": "2.6 Say each sentence three times",
@@ -1962,8 +1962,8 @@
    "title": "Rules and advice: IELTS speaking",
    "titleAr": "القوانين والنصائح: محادثة IELTS",
    "src": "/books/b3/2.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 128.7,
+   "hash": "3201a13d9035",
    "sections": [
     {
      "heading": "Part 1",
@@ -2042,8 +2042,8 @@
    "title": "News and stories: key words 1",
    "titleAr": "الأخبار والقصص: الكلمات 1",
    "src": "/books/b3/3.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 108.0,
+   "hash": "35b9b282e11e",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -2237,8 +2237,8 @@
    "title": "News and stories: key words 2",
    "titleAr": "الأخبار والقصص: الكلمات 2",
    "src": "/books/b3/3.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 325.0,
+   "hash": "7a7454a2ab8b",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -2822,8 +2822,8 @@
    "title": "News and stories: word partners",
    "titleAr": "الأخبار والقصص: كلمات تأتي معًا",
    "src": "/books/b3/3.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.9,
+   "hash": "414176e910f9",
    "sections": [
     {
      "heading": "Word partners",
@@ -2902,8 +2902,8 @@
    "title": "News and stories: say it",
    "titleAr": "الأخبار والقصص: تكلّم",
    "src": "/books/b3/3.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.8,
+   "hash": "f1380438521c",
    "sections": [
     {
      "heading": "3.6 Say each sentence three times",
@@ -2982,8 +2982,8 @@
    "title": "News and stories: IELTS speaking",
    "titleAr": "الأخبار والقصص: محادثة IELTS",
    "src": "/books/b3/3.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 131.8,
+   "hash": "8ad0a14477a5",
    "sections": [
     {
      "heading": "Part 1",
@@ -3062,8 +3062,8 @@
    "title": "The environment: key words 1",
    "titleAr": "البيئة: الكلمات 1",
    "src": "/books/b3/4.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 110.3,
+   "hash": "e77b4248be6e",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -3257,8 +3257,8 @@
    "title": "The environment: key words 2",
    "titleAr": "البيئة: الكلمات 2",
    "src": "/books/b3/4.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 351.6,
+   "hash": "5a7f45bac5f9",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -3842,8 +3842,8 @@
    "title": "The environment: word partners",
    "titleAr": "البيئة: كلمات تأتي معًا",
    "src": "/books/b3/4.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 56.5,
+   "hash": "87625eeb3642",
    "sections": [
     {
      "heading": "Word partners",
@@ -3922,8 +3922,8 @@
    "title": "The environment: say it",
    "titleAr": "البيئة: تكلّم",
    "src": "/books/b3/4.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 64.4,
+   "hash": "72e7c8e1ebd2",
    "sections": [
     {
      "heading": "4.6 Say each sentence three times",
@@ -4002,8 +4002,8 @@
    "title": "The environment: IELTS speaking",
    "titleAr": "البيئة: محادثة IELTS",
    "src": "/books/b3/4.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 132.1,
+   "hash": "1b859000cc56",
    "sections": [
     {
      "heading": "Part 1",
@@ -4082,8 +4082,8 @@
    "title": "Money and shopping: key words 1",
    "titleAr": "المال والتسوّق: الكلمات 1",
    "src": "/books/b3/5.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 102.8,
+   "hash": "f5f9d3186f99",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -4277,8 +4277,8 @@
    "title": "Money and shopping: key words 2",
    "titleAr": "المال والتسوّق: الكلمات 2",
    "src": "/books/b3/5.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 322.1,
+   "hash": "518d20e82695",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -4842,8 +4842,8 @@
    "title": "Money and shopping: word partners",
    "titleAr": "المال والتسوّق: كلمات تأتي معًا",
    "src": "/books/b3/5.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.1,
+   "hash": "67ed34a247e4",
    "sections": [
     {
      "heading": "Word partners",
@@ -4922,8 +4922,8 @@
    "title": "Money and shopping: say it",
    "titleAr": "المال والتسوّق: تكلّم",
    "src": "/books/b3/5.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 64.7,
+   "hash": "8e80a50492b4",
    "sections": [
     {
      "heading": "5.6 Say each sentence three times",
@@ -5002,8 +5002,8 @@
    "title": "Money and shopping: IELTS speaking",
    "titleAr": "المال والتسوّق: محادثة IELTS",
    "src": "/books/b3/5.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 129.6,
+   "hash": "c31d30a1a0af",
    "sections": [
     {
      "heading": "Part 1",
@@ -5082,8 +5082,8 @@
    "title": "Travel problems: key words 1",
    "titleAr": "مشكلات السفر: الكلمات 1",
    "src": "/books/b3/6.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 104.6,
+   "hash": "d126fa11efb8",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -5277,8 +5277,8 @@
    "title": "Travel problems: key words 2",
    "titleAr": "مشكلات السفر: الكلمات 2",
    "src": "/books/b3/6.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 303.3,
+   "hash": "28dd9e2b7f88",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -5832,8 +5832,8 @@
    "title": "Travel problems: word partners",
    "titleAr": "مشكلات السفر: كلمات تأتي معًا",
    "src": "/books/b3/6.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.6,
+   "hash": "76b09623e94b",
    "sections": [
     {
      "heading": "Word partners",
@@ -5912,8 +5912,8 @@
    "title": "Travel problems: say it",
    "titleAr": "مشكلات السفر: تكلّم",
    "src": "/books/b3/6.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 68.6,
+   "hash": "66ebe7544ffe",
    "sections": [
     {
      "heading": "6.6 Say each sentence three times",
@@ -5992,8 +5992,8 @@
    "title": "Travel problems: IELTS speaking",
    "titleAr": "مشكلات السفر: محادثة IELTS",
    "src": "/books/b3/6.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 128.9,
+   "hash": "34b8bf51bb35",
    "sections": [
     {
      "heading": "Part 1",
@@ -6072,8 +6072,8 @@
    "title": "Friendship: key words 1",
    "titleAr": "الصداقة: الكلمات 1",
    "src": "/books/b3/7.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 99.7,
+   "hash": "2a3462e62456",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -6267,8 +6267,8 @@
    "title": "Friendship: key words 2",
    "titleAr": "الصداقة: الكلمات 2",
    "src": "/books/b3/7.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 314.2,
+   "hash": "b8bd79b419f6",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -6832,8 +6832,8 @@
    "title": "Friendship: word partners",
    "titleAr": "الصداقة: كلمات تأتي معًا",
    "src": "/books/b3/7.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 52.9,
+   "hash": "f603889df300",
    "sections": [
     {
      "heading": "Word partners",
@@ -6912,8 +6912,8 @@
    "title": "Friendship: say it",
    "titleAr": "الصداقة: تكلّم",
    "src": "/books/b3/7.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 55.4,
+   "hash": "864183353bcb",
    "sections": [
     {
      "heading": "7.6 Say each sentence three times",
@@ -6992,8 +6992,8 @@
    "title": "Friendship: IELTS speaking",
    "titleAr": "الصداقة: محادثة IELTS",
    "src": "/books/b3/7.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 130.5,
+   "hash": "312070a99d6f",
    "sections": [
     {
      "heading": "Part 1",
@@ -7072,8 +7072,8 @@
    "title": "Food and culture: key words 1",
    "titleAr": "الطعام والثقافة: الكلمات 1",
    "src": "/books/b3/8.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 104.3,
+   "hash": "00639f946450",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -7267,8 +7267,8 @@
    "title": "Food and culture: key words 2",
    "titleAr": "الطعام والثقافة: الكلمات 2",
    "src": "/books/b3/8.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 334.6,
+   "hash": "3051644af5b7",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -7832,8 +7832,8 @@
    "title": "Food and culture: word partners",
    "titleAr": "الطعام والثقافة: كلمات تأتي معًا",
    "src": "/books/b3/8.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.8,
+   "hash": "b4ea401dbdf2",
    "sections": [
     {
      "heading": "Word partners",
@@ -7912,8 +7912,8 @@
    "title": "Food and culture: say it",
    "titleAr": "الطعام والثقافة: تكلّم",
    "src": "/books/b3/8.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 66.7,
+   "hash": "06392b05226b",
    "sections": [
     {
      "heading": "8.6 Say each sentence three times",
@@ -7992,8 +7992,8 @@
    "title": "Food and culture: IELTS speaking",
    "titleAr": "الطعام والثقافة: محادثة IELTS",
    "src": "/books/b3/8.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 129.6,
+   "hash": "5bce21bb13b8",
    "sections": [
     {
      "heading": "Part 1",
@@ -8072,8 +8072,8 @@
    "title": "Volunteering and helping: key words 1",
    "titleAr": "التطوّع والمساعدة: الكلمات 1",
    "src": "/books/b3/9.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 114.4,
+   "hash": "018b4b58a72f",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -8267,8 +8267,8 @@
    "title": "Volunteering and helping: key words 2",
    "titleAr": "التطوّع والمساعدة: الكلمات 2",
    "src": "/books/b3/9.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 321.3,
+   "hash": "9ee08a061f40",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -8822,8 +8822,8 @@
    "title": "Volunteering and helping: word partners",
    "titleAr": "التطوّع والمساعدة: كلمات تأتي معًا",
    "src": "/books/b3/9.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 53.2,
+   "hash": "96bc62de10db",
    "sections": [
     {
      "heading": "Word partners",
@@ -8902,8 +8902,8 @@
    "title": "Volunteering and helping: say it",
    "titleAr": "التطوّع والمساعدة: تكلّم",
    "src": "/books/b3/9.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 62.3,
+   "hash": "24d90e41110a",
    "sections": [
     {
      "heading": "9.6 Say each sentence three times",
@@ -8982,8 +8982,8 @@
    "title": "Volunteering and helping: IELTS speaking",
    "titleAr": "التطوّع والمساعدة: محادثة IELTS",
    "src": "/books/b3/9.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 129.1,
+   "hash": "8fef581ad835",
    "sections": [
     {
      "heading": "Part 1",
@@ -9062,8 +9062,8 @@
    "title": "Technology and the internet: key words 1",
    "titleAr": "التقنية والإنترنت: الكلمات 1",
    "src": "/books/b3/10.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 98.5,
+   "hash": "a10a74eb0a3b",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -9257,8 +9257,8 @@
    "title": "Technology and the internet: key words 2",
    "titleAr": "التقنية والإنترنت: الكلمات 2",
    "src": "/books/b3/10.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 316.7,
+   "hash": "b01205440f52",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -9832,8 +9832,8 @@
    "title": "Technology and the internet: word partners",
    "titleAr": "التقنية والإنترنت: كلمات تأتي معًا",
    "src": "/books/b3/10.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 56.8,
+   "hash": "5937b8550fc6",
    "sections": [
     {
      "heading": "Word partners",
@@ -9912,8 +9912,8 @@
    "title": "Technology and the internet: say it",
    "titleAr": "التقنية والإنترنت: تكلّم",
    "src": "/books/b3/10.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 63.7,
+   "hash": "bbb7b6428c85",
    "sections": [
     {
      "heading": "10.6 Say each sentence three times",
@@ -9992,8 +9992,8 @@
    "title": "Technology and the internet: IELTS speaking",
    "titleAr": "التقنية والإنترنت: محادثة IELTS",
    "src": "/books/b3/10.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 128.2,
+   "hash": "29ac2e8fab27",
    "sections": [
     {
      "heading": "Part 1",
@@ -10072,8 +10072,8 @@
    "title": "The future: key words 1",
    "titleAr": "المستقبل: الكلمات 1",
    "src": "/books/b3/11.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 109.3,
+   "hash": "660d1e45f7eb",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -10267,8 +10267,8 @@
    "title": "The future: key words 2",
    "titleAr": "المستقبل: الكلمات 2",
    "src": "/books/b3/11.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 363.5,
+   "hash": "78df889358de",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -10832,8 +10832,8 @@
    "title": "The future: word partners",
    "titleAr": "المستقبل: كلمات تأتي معًا",
    "src": "/books/b3/11.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 49.5,
+   "hash": "5d6aef5f5067",
    "sections": [
     {
      "heading": "Word partners",
@@ -10912,8 +10912,8 @@
    "title": "The future: say it",
    "titleAr": "المستقبل: تكلّم",
    "src": "/books/b3/11.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 58.8,
+   "hash": "70470482de3c",
    "sections": [
     {
      "heading": "11.6 Say each sentence three times",
@@ -10992,8 +10992,8 @@
    "title": "The future: IELTS speaking",
    "titleAr": "المستقبل: محادثة IELTS",
    "src": "/books/b3/11.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 131.3,
+   "hash": "23ad9b417fcb",
    "sections": [
     {
      "heading": "Part 1",
@@ -11072,8 +11072,8 @@
    "title": "Plans and ambitions: key words 1",
    "titleAr": "الخطط والطموحات: الكلمات 1",
    "src": "/books/b3/12.1.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 120.4,
+   "hash": "5a8908baf01f",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -11267,8 +11267,8 @@
    "title": "Plans and ambitions: key words 2",
    "titleAr": "الخطط والطموحات: الكلمات 2",
    "src": "/books/b3/12.2.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 313.9,
+   "hash": "b8a7f0ef7980",
    "sections": [
     {
      "heading": "Each word, then its example",
@@ -11832,8 +11832,8 @@
    "title": "Plans and ambitions: word partners",
    "titleAr": "الخطط والطموحات: كلمات تأتي معًا",
    "src": "/books/b3/12.3.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 54.0,
+   "hash": "a85e22c96afe",
    "sections": [
     {
      "heading": "Word partners",
@@ -11912,8 +11912,8 @@
    "title": "Plans and ambitions: say it",
    "titleAr": "الخطط والطموحات: تكلّم",
    "src": "/books/b3/12.4.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 63.6,
+   "hash": "f5cacb467ca2",
    "sections": [
     {
      "heading": "12.6 Say each sentence three times",
@@ -11992,8 +11992,8 @@
    "title": "Plans and ambitions: IELTS speaking",
    "titleAr": "الخطط والطموحات: محادثة IELTS",
    "src": "/books/b3/12.5.mp3",
-   "duration": null,
-   "hash": null,
+   "duration": 131.8,
+   "hash": "2a02715987fc",
    "sections": [
     {
      "heading": "Part 1",

@@ -1497,4 +1497,300 @@ speaking=dict(
                points=["what the product is", "how you use it", "what makes its design good", "and explain how it has improved your life"]),
     part3=["Why do some new products succeed while others fail?", "Should governments invest in innovation?",
            "Is good design more important than low price?"])),
+# ─────────────────────────────────────────────── 11
+dict(id="global", icon="🌍", title="Global issues", ar="القضايا العالمية",
+goals=[("I can discuss global problems such as poverty, conflict and health.", "-"),
+       ("I can emphasise ideas with cleft sentences: What we need is… It's … that…", "-"),
+       ("I can propose solutions and evaluate them.", "-")],
+words="""
+🌍 | global issue | قضية عالمية | Climate change is a global issue.
+🧑‍🤝‍🧑 | developing country | دولة نامية | Every developing country needs clean water.
+🏙️ | developed country | دولة متقدّمة | A developed country produces more waste.
+💸 | poverty | الفقر | Millions live in poverty.
+📉 | poverty line | خط الفقر | They live below the poverty line.
+🍚 | hunger | الجوع | Hunger is still a global problem.
+🥣 | malnutrition | سوء التغذية | Malnutrition affects children's growth.
+🌾 | famine | مجاعة | The drought caused a famine.
+💧 | clean water | المياه النظيفة | Clean water saves lives.
+🚽 | sanitation | الصرف الصحي | Poor sanitation spreads disease.
+🦠 | epidemic | وباء | There was an epidemic of cholera.
+🌐 | pandemic | جائحة | The pandemic changed the world.
+💉 | immunisation | التحصين | Immunisation protects children.
+🏥 | healthcare system | نظام الرعاية الصحية | The healthcare system needs funding.
+⏳ | infant mortality | وفيات الرضّع | Infant mortality has fallen.
+🧑‍🎓 | access to education | الوصول إلى التعليم | Girls need access to education.
+🔤 | illiteracy | الأمية | Illiteracy is falling worldwide.
+⚔️ | conflict | نزاع | The conflict has lasted ten years.
+🕊️ | peacekeeping | حفظ السلام | UN peacekeeping troops arrived.
+🏠 | displaced | مهجَّر | Millions of people are displaced.
+⛺ | refugee camp | مخيّم لاجئين | They live in a refugee camp.
+🛂 | asylum | لجوء | He asked for asylum.
+🤝 | humanitarian | إنساني | It's a humanitarian crisis.
+🆘 | humanitarian aid | المساعدات الإنسانية | Humanitarian aid reached the area.
+💰 | foreign aid | المساعدات الخارجية | Foreign aid helps build schools.
+🏛️ | United Nations | الأمم المتحدة | The United Nations was founded in 1945.
+🧑‍🤝‍🧑 | NGO | منظمة غير حكومية | An NGO runs the clinic.
+🌍 | international cooperation | التعاون الدولي | It needs international cooperation.
+🤝 | summit | قمة | World leaders met at the summit.
+📜 | treaty | معاهدة | They signed a peace treaty.
+🗳️ | sanctions | عقوبات (دولية) | The country faces sanctions.
+💸 | debt relief | إعفاء الديون | Debt relief helps poor countries.
+📈 | economic growth | النمو الاقتصادي | Economic growth creates jobs.
+📉 | recession | ركود اقتصادي | The country is in recession.
+💹 | inflation | التضخّم | Inflation pushed prices up.
+🧑‍💼 | unemployment | البطالة | Unemployment is high among young people.
+⚖️ | income gap | فجوة الدخل | The income gap is widening.
+🏚️ | slum | حيّ فقير عشوائي | A billion people live in slums. The slum has no water.
+🏗️ | sustainable development | التنمية المستدامة | Sustainable development protects the future.
+🎯 | development goals | أهداف التنمية | The UN has 17 development goals.
+🌡️ | climate crisis | أزمة المناخ | The climate crisis is getting worse.
+🌊 | natural disaster | كارثة طبيعية | The earthquake was a natural disaster.
+🌪️ | hurricane | إعصار | The hurricane destroyed thousands of homes.
+🔥 | wildfire | حريق غابات | A wildfire destroyed the forest.
+🏜️ | water scarcity | شُح المياه | Water scarcity affects the region.
+🌾 | crop failure | فشل المحاصيل | Drought caused crop failure.
+🛡️ | adaptability | القدرة على التكيّف | Communities need adaptability.
+🧑‍🤝‍🧑 | vulnerable | معرّض للخطر، ضعيف | The elderly are the most vulnerable.
+🧒 | child labour | عمالة الأطفال | Child labour is illegal.
+⛓️ | exploitation | الاستغلال | Workers face exploitation.
+🧑‍🏭 | sweatshop | مصنع استغلالي | Some clothes are made in sweatshops. A sweatshop pays very little.
+⚖️ | fair trade | التجارة العادلة | Fair trade gives farmers a fair price.
+🧑‍🌾 | smallholder | مزارع صغير | A smallholder grows food for the family.
+🌍 | global trade | التجارة العالمية | Global trade has winners and losers.
+🧑‍🤝‍🧑 | interconnected | مترابط | The world is interconnected.
+💻 | digital divide | الفجوة الرقمية | The digital divide leaves people behind.
+🔌 | access to electricity | الوصول إلى الكهرباء | Access to electricity changes lives.
+🧑‍⚕️ | life-saving | منقذ للحياة | It's a life-saving vaccine.
+💊 | affordable medicine | دواء بسعر معقول | Affordable medicine is a right.
+🧠 | awareness campaign | حملة توعية | An awareness campaign started.
+💬 | raise awareness | يرفع الوعي | We want to raise awareness of the problem.
+✊ | activist | ناشط | She's a climate activist.
+📢 | protest | احتجاج | There was a peaceful protest.
+🗳️ | petition | عريضة | Sign the petition.
+💪 | empower | يمكّن | Education can empower women.
+🧑‍🤝‍🧑 | empowerment | التمكين | Women's empowerment is a priority.
+🎓 | microfinance | التمويل الأصغر | Microfinance helps small businesses.
+🧾 | bribery | الرشوة | Bribery slows development.
+🏛️ | governance | الحوكمة | Good governance reduces poverty.
+🔍 | root cause | السبب الجذري | Poverty is a root cause of conflict.
+🌀 | vicious circle | حلقة مفرغة | Poverty is a vicious circle.
+🔁 | long-term solution | حل طويل المدى | Aid isn't a long-term solution.
+🩹 | quick fix | حل سريع (مؤقت) | There's no quick fix.
+🎯 | tackle | يعالج، يتصدّى لـ | We must tackle poverty.
+🛑 | combat | يكافح | They're working to combat malaria.
+⬇️ | alleviate | يخفّف | Aid can alleviate suffering.
+🧯 | eradicate | يقضي على | We could eradicate polio.
+🌱 | prosperity | الرخاء | Trade brings prosperity.
+🕊️ | stability | الاستقرار | Peace brings stability.
+🧑‍🤝‍🧑 | solidarity | التضامن | We stand in solidarity with them.
+💔 | suffering | المعاناة | The war caused great suffering.
+🧑‍🤝‍🧑 | the international community | المجتمع الدولي | The international community must act.
+📊 | statistics show | تُظهر الإحصاءات | Statistics show that poverty is falling.
+🌍 | across the globe | في أنحاء العالم | Across the globe, hunger is falling.
+🎯 | top priority | أولوية قصوى | Education should be a top priority.
+💸 | allocate | يخصّص | Governments allocate money to health.
+🏦 | World Bank | البنك الدولي | The World Bank funds projects.
+🧠 | what we need is | ما نحتاجه هو | What we need is long-term investment.
+💡 | the reason why | السبب في | The reason why aid fails is corruption.
+🎯 | it is precisely | إنه بالتحديد | It is precisely education that changes lives.
+🧭 | all we can do | كل ما يمكننا فعله | All we can do is help locally.
+🔍 | the thing is | المشكلة هي | The thing is, aid doesn't always arrive.
+""",
+partners="""
+live below the poverty line | يعيش تحت خط الفقر
+a humanitarian crisis | أزمة إنسانية
+raise awareness of | يرفع الوعي بـ
+tackle the root causes | يعالج الأسباب الجذرية
+a vicious circle | حلقة مفرغة
+international cooperation | التعاون الدولي
+there's no quick fix | لا يوجد حل سريع
+the international community | المجتمع الدولي
+"""
+,
+grammar=dict(title="Cleft sentences for emphasis", ar="-",
+en="Cleft sentences put the important idea in focus. What + clause + is/was: What we need is investment. It is / was + focus + that / who: It is education that changes lives. It was the drought that caused the famine. The reason why … is … / The thing that … is … / All we can do is… These are very useful in IELTS speaking to show your main point.",
+rows=[("What-cleft", "What + subject + verb + is…", "What worries me is the cost."), ("It-cleft", "It is / was + focus + that…", "It was the war that displaced them."),
+      ("Reason", "The reason why … is (that)…", "The reason why aid fails is corruption."), ("All", "All + subject + verb + is…", "All we need is more time.")],
+practice="""
+___ we need is a long-term solution. | What
+It ___ education that changes lives. | is
+It was the drought ___ caused the famine. | that
+The reason ___ people move is to find work. | why
+___ we can do is raise awareness. | All
+"""),
+say="""
+What we need is a long-term solution, not a quick fix. | -
+It is education that breaks the vicious circle of poverty. | -
+Millions of people live below the poverty line. | -
+The reason why aid sometimes fails is corruption. | -
+We must tackle the root causes, not just the effects. | -
+The international community has to work together. | -
+""",
+dialog="""
+A | Do you think foreign aid really works? | -
+B | It helps in emergencies, but what really changes things is development. | -
+A | What do you mean? | -
+B | It's education and jobs that break the cycle. Aid alone is a quick fix. | -
+A | So what should rich countries do? | -
+B | What they should do is invest in schools and fair trade, and fight corruption. | -
+""",
+talk=[("What do you think is the biggest global issue?", "-", "What worries me most is ___."),
+      ("How can ordinary people help?", "-", "All we can do is ___, but it makes a difference."),
+      ("Why does poverty continue?", "-", "The reason why ___ is ___."),
+      ("Should rich countries give more aid?", "-", "It is ___ that really helps, so ___.")],
+challenge=("Talk for 60 seconds about one global issue: what causes it, what has been done, and what you think is really needed. Use What… is… and It is… that…", "-"),
+speaking=dict(
+    part1=["Do you follow international news?", "What global problem worries you most?",
+           "Have you ever given to charity?", "Do young people in your country care about global issues?"],
+    part2=dict(topic="Describe a global problem that you think is serious.",
+               points=["what the problem is", "which countries it affects", "what is being done about it", "and explain why you think it is serious"]),
+    part3=["Should rich countries help poor countries? How?", "Can individuals really make a difference to global problems?",
+           "Which global problem will be solved first? Why?"])),
+
+# ─────────────────────────────────────────────── 12
+dict(id="mind", icon="🧩", title="The mind", ar="العقل والنفس",
+goals=[("I can talk about personality, emotions and the mind.", "-"),
+       ("I can organise longer answers with linking words: furthermore, consequently, in contrast.", "-"),
+       ("I can give a well-structured IELTS answer.", "-")],
+words="""
+🧠 | psychology | علم النفس | She studied psychology at university.
+🧑‍⚕️ | psychologist | أخصائي نفسي | A psychologist can help with anxiety.
+🧠 | mindset | طريقة التفكير | Change your mindset.
+💭 | perception | الإدراك، التصوّر | Our perception of time changes with age.
+🧩 | personality trait | سمة شخصية | Patience is a personality trait.
+🙂 | introvert | انطوائي | I'm an introvert. I need time alone.
+😄 | extrovert | منفتح، اجتماعي | Extroverts love parties. An extrovert gets energy from people.
+🔁 | ambivert | بين الانطوائي والمنفتح | Most people are ambiverts. I'm an ambivert.
+🧠 | emotional intelligence | الذكاء العاطفي | Emotional intelligence helps leaders.
+💗 | self-esteem | تقدير الذات | Praise builds self-esteem.
+💪 | self-confidence | الثقة بالنفس | She's full of self-confidence.
+🪞 | self-aware | مدرك لذاته | He's very self-aware.
+🧘 | self-control | ضبط النفس | Self-control is hard when you're angry.
+🎯 | determination | العزيمة | Her determination is amazing.
+🧗 | grit | العزيمة والإصرار | Grit pays off.
+🌱 | optimism | التفاؤل | Optimism is good for your health.
+🌧️ | pessimism | التشاؤم | His pessimism annoys everyone.
+😟 | uneasy | غير مرتاح، قلق | I feel uneasy before exams.
+😰 | panic attack | نوبة هلع | She had a panic attack.
+😔 | depression | الاكتئاب | Depression is a serious illness.
+🧠 | mental illness | المرض النفسي | Mental illness is nothing to be ashamed of.
+🗣️ | stigma | وصمة | There's still a stigma around therapy.
+🛋️ | therapy | العلاج النفسي | Therapy helped me a lot.
+🧑‍⚕️ | counsellor | مستشار نفسي | The school has a counsellor.
+💬 | counselling | الإرشاد النفسي | Free counselling is available.
+🧘 | cope with | يتعامل مع | How do you cope with stress?
+🛡️ | coping strategy | استراتيجية للتأقلم | Exercise is a good coping strategy.
+😤 | frustration | الإحباط | I felt a lot of frustration.
+😡 | resentment | الاستياء | Resentment damages relationships.
+😳 | embarrassment | الإحراج | His face went red with embarrassment.
+😔 | guilt | الشعور بالذنب | I felt guilt for days.
+😮 | shame | الخجل، العار | There's no shame in asking for help.
+🥰 | compassionate | رحيم، متعاطف | She's very compassionate.
+🙏 | gratitude | الامتنان | Gratitude makes us happier.
+😌 | contentment | القناعة، الرضا | Contentment is real happiness.
+🎢 | emotional rollercoaster | تقلّبات عاطفية حادّة | The week was an emotional rollercoaster.
+🧠 | overthink | يفرط في التفكير | I tend to overthink everything.
+💭 | daydream | يحلم أحلام يقظة | I daydream in boring meetings.
+🧠 | subconscious | العقل الباطن | Dreams come from the subconscious.
+💤 | instinct | غريزة | Trust your instinct.
+🎯 | gut feeling | إحساس داخلي | I had a gut feeling something was wrong.
+🧩 | rational | عقلاني | Try to be rational.
+❤️ | emotional | عاطفي | It was an emotional decision.
+🧠 | logical thinking | التفكير المنطقي | Maths develops logical thinking.
+🧩 | decision-making | اتخاذ القرار | Stress affects decision-making.
+⚖️ | judgement | حكم، تقدير | Use your judgement.
+🔀 | impulsive | مندفع | Don't be so impulsive.
+🧘 | composed | رابط الجأش | She stayed composed under pressure.
+😤 | hot-headed | سريع الغضب | He's a bit hot-headed.
+😌 | even-tempered | هادئ الطباع | My father is even-tempered.
+🌀 | temperament | المزاج، الطبع | She has a calm temperament.
+🧬 | nature or nurture | الطبيعة أم التنشئة | Is personality nature or nurture?
+🧒 | childhood experiences | تجارب الطفولة | Childhood experiences shape who we are.
+🧬 | genes | الجينات | Some traits come from genes.
+🔁 | habit loop | حلقة العادة | Every habit follows a habit loop.
+🧠 | inner strength | القوة الداخلية | She has great inner strength.
+🎯 | eager | متلهّف، متحمّس | I'm eager to change.
+🙃 | procrastination | المماطلة | Procrastination is my worst habit.
+🏁 | goal-setting | تحديد الأهداف | Goal-setting gives direction.
+🔥 | passion | شغف | Follow your passion.
+🌊 | in the zone | في قمة التركيز | When I paint, I'm in the zone.
+🌊 | flow | حالة الانسياب (تركيز تام) | Athletes talk about being in flow.
+🧘 | present moment | اللحظة الحالية | Focus on the present moment.
+🪞 | look inward | يتأمّل في داخله | Sometimes you need to look inward.
+🗒️ | journaling | كتابة اليوميات | Journaling helps me think clearly.
+😴 | mental fatigue | الإجهاد الذهني | Mental fatigue makes us slower.
+🔋 | recharge your batteries | يجدّد طاقته | Take a holiday to recharge your batteries.
+🧠 | brain health | صحة الدماغ | Sleep is vital for brain health.
+🧓 | cognitive decline | التدهور المعرفي | Reading may slow cognitive decline.
+🧩 | brain teaser | لغز ذهني | A brain teaser keeps the mind active.
+🧑‍🤝‍🧑 | social connection | التواصل الاجتماعي | Social connection is good for the mind.
+😞 | loneliness | الوحدة | Loneliness is a public health issue.
+🧠 | peace of mind | راحة البال | Nature gives me peace of mind.
+🌳 | time in nature | الوقت في الطبيعة | Time in nature reduces stress.
+🔍 | in other words | بعبارة أخرى | In other words, we need balance.
+➕ | furthermore | علاوة على ذلك | Furthermore, it saves money.
+➕ | moreover | فضلًا عن ذلك | Moreover, it's good for your health.
+➕ | in addition | بالإضافة إلى ذلك | In addition, it improves sleep.
+➡️ | consequently | وبالتالي | He didn't sleep. Consequently, he failed.
+➡️ | as a result | نتيجةً لذلك | As a result, stress levels fell.
+➡️ | therefore | لذلك | Therefore, we need more research.
+↔️ | in contrast | في المقابل | In contrast, introverts prefer quiet.
+↔️ | conversely | على العكس | Conversely, some people love crowds.
+🎯 | for instance | على سبيل المثال | For instance, many people fear public speaking.
+🎯 | such as | مثل | Activities such as yoga reduce stress.
+🧭 | firstly | أولًا | Firstly, let's look at the causes.
+🏁 | lastly | أخيرًا | Lastly, I'd like to add one more point.
+🧾 | overall | بشكل عام | Overall, I think it's positive.
+💬 | as far as I'm concerned | بالنسبة لي | As far as I'm concerned, health comes first.
+""",
+partners="""
+emotional intelligence | الذكاء العاطفي
+cope with stress | يتعامل مع التوتر
+a gut feeling | إحساس داخلي
+nature or nurture | الطبيعة أم التنشئة
+recharge your batteries | يجدّد طاقته
+step out of your comfort zone | يخرج من منطقة راحته
+there's no shame in | لا عيب في
+as far as I'm concerned | بالنسبة لي
+"""
+,
+grammar=dict(title="Linking ideas in a longer answer", ar="-",
+en="Organise long answers with linking words. Adding: furthermore, moreover, in addition. Result: consequently, as a result, therefore. Contrast: in contrast, however, on the contrary (= the opposite is true). Example: for instance, such as. Order: firstly, finally, overall. Most linkers go at the start of a sentence with a comma: Consequently, he failed. Use such as before a noun: activities such as yoga.",
+rows=[("Adding", "Furthermore, / Moreover, / In addition,", "Moreover, it's free."), ("Result", "Consequently, / As a result, / Therefore,", "As a result, he felt calmer."),
+      ("Contrast", "In contrast, / However, / On the contrary,", "In contrast, extroverts love crowds."), ("Example", "For instance, / such as + noun", "Hobbies such as painting help.")],
+practice="""
+Exercise improves mood. ___, it helps you sleep. (adding) | Furthermore
+He didn't revise. ___, he failed the exam. (result) | Consequently
+Introverts need quiet. In ___, extroverts need people. | contrast
+Activities ___ as yoga reduce stress. | such
+It isn't boring. On the ___, it's fascinating. | contrary
+"""),
+say="""
+As far as I'm concerned, mental health is as important as physical health. | -
+I'm an introvert. In contrast, my brother is a real extrovert. | -
+Exercise reduces stress. Furthermore, it improves sleep. | -
+There's no shame in asking for help or seeing a counsellor. | -
+I tend to overthink. Consequently, I find decisions hard. | -
+Overall, I think personality comes from both nature and nurture. | -
+""",
+dialog="""
+A | Do you think personality is fixed? | -
+B | Not completely. Our genes matter, but upbringing matters too. In other words, it's nature and nurture. | -
+A | Can an introvert become an extrovert? | -
+B | Probably not. However, introverts can learn to be confident in social situations. | -
+A | How do you cope with stress? | -
+B | Firstly, I exercise. Furthermore, I write in a journal. As a result, I sleep much better. | -
+""",
+talk=[("Are you an introvert or an extrovert?", "-", "I'm ___. For instance, ___."),
+      ("How do you cope with stress?", "-", "Firstly, I ___. Furthermore, ___."),
+      ("Is personality nature or nurture?", "-", "As far as I'm concerned, ___. In contrast, ___."),
+      ("Why is mental health important?", "-", "It affects ___. Consequently, ___.")],
+challenge=("Give a structured 60-second answer: How can people look after their mental health? Use firstly, furthermore, for instance, as a result and overall.", "-"),
+speaking=dict(
+    part1=["Would you say you are a calm person?", "What do you do when you feel stressed?",
+           "Do you prefer spending time alone or with others?", "Has your personality changed since you were a child?"],
+    part2=dict(topic="Describe a time when you had to stay calm in a difficult situation.",
+               points=["what the situation was", "when and where it happened", "what you did to stay calm", "and explain what you learned from it"]),
+    part3=["Why do people today seem more stressed than in the past?", "Should schools teach children how to manage their emotions?",
+           "Is it better to make decisions with your head or your heart?"])),
 ]
