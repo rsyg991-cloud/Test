@@ -21,7 +21,7 @@ sessions:
   blocks:
   - type: recall
     en: "Before you start: say the alphabet from A to Z, then count from 0 to 20."
-    ar: "قبل أن تبدأ: قل الحروف من A إلى Z، ثم عُدّ من 0 إلى 20. هذه مراجعة لوحدة البداية."
+    ar: "قبل أن تبدأ: قل الحروف من A إلى Z، ثم عُدّ من 0 إلى 20. هذه مراجعة لوحدة البداية (Starter) في الكتاب الكامل، وهي ليست في هذه النسخة المجانية. إذا لم تدرسها بعد، فاستمع إلى الحروف في التسجيل 1.3 في الجلسة الرابعة."
   - type: vocab
     id: a1.u01.v
     audio: "1.1"
@@ -36,7 +36,7 @@ sessions:
       - {en: country, pos: noun, ar: "دولة، بلد", stress: "COUN·try", ex: "What country are you from?"}
       - {en: city, pos: noun, ar: "مدينة", stress: "CI·ty", ex: "Jeddah is a big city."}
       - {en: from, pos: preposition, ar: "مِن", stress: "FROM", ex: "I'm from Riyadh."}
-      - {en: teacher, pos: noun, ar: "معلّم، معلّمة", stress: "TEA·cher", ex: "Mr Lee is my teacher."}
+      - {en: teacher, pos: noun, ar: "معلّم، معلّمة", stress: "TEA·cher", ex: "Mr. Lee is my teacher."}
       - {en: student, pos: noun, ar: "طالب، طالبة", stress: "STU·dent", ex: "I'm a student."}
       - {en: friend, pos: noun, ar: "صديق، صديقة", stress: "FRIEND", ex: "Omar is my friend."}
       - {en: phone number, pos: noun, ar: "رقم الهاتف", stress: "PHONE num·ber", ex: "What's your phone number?"}
@@ -82,8 +82,8 @@ sessions:
   - type: exercise
     id: "1.2"
     kind: match
-    instr: "Match the questions 1–5 to the answers a–e."
-    instr_ar: "صِل كل سؤال بجوابه."
+    instr: "Match 1–5 to a–e to make short conversations."
+    instr_ar: "صِل كل جملة من 1 إلى 5 بالردّ المناسب من a إلى e."
     left: ["What's your name?", "Where are you from?", "How are you?", "Nice to meet you.", "What's your phone number?"]
     right: ["I'm fine, thanks. And you?", "It's 050 213 4876.", "My name's Faisal.", "Nice to meet you too.", "I'm from Egypt."]
     answers: ["1 c", "2 e", "3 a", "4 d", "5 b"]
@@ -139,8 +139,8 @@ sessions:
       - ["she", "her", "Her name is Maria."]
   - type: watch_out
     items:
-      - {wrong: "He teacher.", right: "He is a teacher.", ar: "لا تحذف is."}
-      - {wrong: "I am student.", right: "I am a student.", ar: "نضع a قبل الوظيفة بالمفرد."}
+      - {wrong: "He a teacher.", right: "He is a teacher.", ar: "لا تحذف is."}
+      - {wrong: "I am student.", right: "I am a student.", ar: "نضع a قبل الوظيفة بالمفرد، وan قبل الكلمة التي تبدأ بصوت حرف علّة (a, e, i, o, u): an engineer."}
       - {wrong: "Where you from?", right: "Where are you from?", ar: "السؤال يحتاج are."}
       - {wrong: "i am from riyadh.", right: "I am from Riyadh.", ar: "I وأسماء الأماكن تبدأ دائمًا بحرف كبير."}
   - type: exercise
@@ -184,7 +184,7 @@ sessions:
       - {q: "Hello, (my / your) name's Noura.", a: "my"}
       - {q: "This is Omar. (His / Her) phone number is 055 610 2398.", a: "His"}
       - {q: "This is Maria. (His / Her) city is Riyadh.", a: "Her"}
-      - {q: "Mr Lee, what's (my / your) phone number?", a: "your"}
+      - {q: "Mr. Lee, what's (my / your) phone number?", a: "your"}
   - type: exercise
     id: "2.5"
     kind: open
@@ -209,13 +209,13 @@ sessions:
     setting_ar: "حصة إنجليزي عبر الإنترنت. المعلّم يقابل طالبين جديدين."
     lines:
       - [MR LEE, "Good morning, everyone. I'm Daniel Lee, your teacher."]
-      - [NOURA, "Good morning, Mr Lee. My name's Noura."]
+      - [NOURA, "Good morning, Mr. Lee. My name's Noura."]
       - [MR LEE, "Nice to meet you, Noura. What's your last name?"]
       - [NOURA, "Al-Harbi."]
       - [MR LEE, "Can you spell that, please?"]
       - [NOURA, "Sure. A-L, H-A-R-B-I."]
       - [MR LEE, "Thank you. Where are you from?"]
-      - [NOURA, "I'm from Saudi Arabia. I'm in Jeddah. Where are you from, Mr Lee?"]
+      - [NOURA, "I'm from Saudi Arabia. I'm in Jeddah. Where are you from, Mr. Lee?"]
       - [MR LEE, "I'm from Australia. Oh, hello! What's your name?"]
       - [FAISAL, "Hi, sorry! I'm Faisal. Am I late?"]
       - [MR LEE, "No, you're fine. Faisal, this is Noura. She's from Jeddah."]
@@ -229,11 +229,11 @@ sessions:
     instr: "Listen and read. True or False?"
     instr_ar: "استمع واقرأ. صحيح (True) أم خطأ (False)؟"
     items:
-      - {q: "Mr Lee is a teacher.", a: "True"}
+      - {q: "Mr. Lee is a teacher.", a: "True"}
       - {q: "Noura's last name is Al-Harbi.", a: "True"}
       - {q: "Noura is in Riyadh.", a: "False. She's in Jeddah."}
-      - {q: "Mr Lee is from Australia.", a: "True"}
-      - {q: "Faisal is late.", a: "False. Mr Lee says, \"No, you're fine.\""}
+      - {q: "Mr. Lee is from Australia.", a: "True"}
+      - {q: "Noura is from Australia.", a: "False. She's from Saudi Arabia."}
       - {q: "Faisal is from Riyadh.", a: "True"}
   - type: reading
     id: a1.u01.r1
@@ -247,7 +247,8 @@ sessions:
     glossary:
       - {en: nurse, ar: "ممرّض، ممرّضة"}
       - {en: university, ar: "جامعة"}
-      - {en: engineer, ar: "مهندس، مهندسة"}
+      - {en: an engineer, ar: "مهندس، مهندسة (an قبل صوت حرف علّة)"}
+      - {en: "I'm 22.", ar: "عمري 22 سنة."}
       - {en: but, ar: "لكن"}
       - {en: happy, ar: "سعيد"}
   - type: exercise
@@ -345,12 +346,12 @@ sessions:
     fields: ["First name", "Last name", "Country", "City", "Phone number"]
   - type: write
     id: "4.8"
-    instr: "Read Mr Lee's message. Write a reply of 3–4 sentences."
+    instr: "Read Mr. Lee's message. Write a reply of 3–4 sentences."
     instr_ar: "اقرأ رسالة المعلّم واكتب ردًا من 3 إلى 4 جمل."
     prompt: "Hi everyone! Please say hello. Tell us your name and where you're from. — Daniel Lee"
-    lines: 5
+    lines: 9
     checklist: ["Each sentence starts with a capital letter.", "I is always a capital letter.", "Names, cities and countries start with a capital letter.", "Each sentence ends with . or !"]
-    model: "Hi Mr Lee! My name's Faisal Al-Qahtani. I'm from Riyadh, Saudi Arabia. I'm a student. Nice to meet you!"
+    model: "Hi Mr. Lee! My name's Faisal Al-Qahtani. I'm from Riyadh, Saudi Arabia. I'm a student. Nice to meet you!"
 
 # ───────────────────────── Session 5
 - n: 5
@@ -380,12 +381,13 @@ sessions:
       - {q: "A: Nice to ___ you.", a: "meet"}
       - {q: "B: Nice to meet you ___.", a: "too"}
       - {q: "A: Where are you ___?", a: "from"}
-      - {q: "B: I'm from Jordan. And you? A: I'm ___ Saudi Arabia.", a: "from"}
+      - {q: "B: I'm from Jordan. ___ you?", a: "And"}
+      - {q: "A: I'm ___ Saudi Arabia.", a: "from"}
   - type: exercise
     id: "5.3"
     kind: gap
     instr: "Starter review. Write the numbers."
-    instr_ar: "مراجعة وحدة البداية: اكتب الأرقام."
+    instr_ar: "مراجعة وحدة البداية (في الكتاب الكامل): اكتب الأرقام."
     items:
       - {q: "seven ___", a: "7"}
       - {q: "three ___", a: "3"}

@@ -136,7 +136,8 @@ def main():
         blankify=blankify,
         script_text=a1lib.script_text,
         audio_url=lambda u, tid: a1lib.audio_url(site, u, tid),
-        audio_page=lambda u: f"{site}/a1/{u['slug']}",
+        # Printed without "https://": shorter to type, and copies cleanly out of the PDF. The QR codes keep the full URL.
+        audio_page=lambda u: re.sub(r"^https?://", "", site) + f"/a1/{u['slug']}",
     )
     logo = (ROOT / "public/brand/balbal-logo.svg").read_text(encoding="utf-8")
     mark = (ROOT / "public/brand/balbal-mark.svg").read_text(encoding="utf-8")

@@ -27,7 +27,7 @@
 
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font-family: "Body", sans-serif; font-size: 12.5pt; line-height: 1.45; color: var(--ink); }
+body { margin: 0; font-family: "Body", sans-serif; font-size: 12pt; line-height: 1.42; color: var(--ink); }
 .ar, [lang="ar"] { font-family: "Arab", sans-serif; direction: rtl; text-align: right; font-size: 11.5pt; line-height: 1.85; font-weight: 500; }
 /* Headlines use Thmanyah Serif Display Black only: never a faked weight. Smaller heads are Sans Bold. */
 h1, h2 { font-family: "Head", serif; font-weight: 900; font-synthesis: none; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
@@ -86,7 +86,7 @@ table.plan td.num { width: 10mm; color: var(--action); font-weight: 700; }
 .session-head h2 { font-size: 22pt; }
 .session-head .ar { font-size: 13pt; font-weight: 700; }
 
-section.block { margin: 0 0 6mm; }
+section.block { margin: 0 0 5mm; }
 h3 { font-size: 14.5pt; margin-bottom: 2.5mm; }
 
 /* Tables */
@@ -127,8 +127,8 @@ table.t td.ar { font-size: 11pt; }
 .right::before { content: "✓ "; }
 
 /* Exercises */
-.ex-block { border: 1px solid var(--line); border-radius: 10px; padding: 4mm; break-inside: avoid; margin-bottom: 5mm; }
-.ex-head { display: grid; grid-template-columns: auto 1fr auto; gap: 3mm; align-items: start; margin-bottom: 2.5mm; }
+.ex-block { border: 1px solid var(--line); border-radius: 10px; padding: 3.5mm 4mm; break-inside: avoid; margin-bottom: 4mm; }
+.ex-head { display: grid; grid-template-columns: auto 1fr auto; gap: 3mm; align-items: start; margin-bottom: 2mm; }
 .exno { font: 700 11pt "Mono"; background: var(--sunken); border-radius: 6px; padding: 1mm 2mm; color: var(--ink); }
 .instr { font-weight: 700; }
 .instr-ar { font-size: 10.5pt; color: var(--muted); }
@@ -136,8 +136,13 @@ table.t td.ar { font-size: 11pt; }
 .audio .lbl { font: 700 8pt "Mono"; color: var(--listen); text-align: center; line-height: 1.2; }
 .qr { display: block; }
 ol.items { margin: 0; padding-left: 7mm; }
-ol.items li { padding: 1.6mm 0; border-bottom: 1px dotted var(--line); }
+ol.items li { padding: 1.3mm 0; border-bottom: 1px dotted var(--line); }
 ol.items li:last-child { border-bottom: 0; }
+/* Short sentences to rewrite: the answer line sits beside the sentence, not under it. */
+ol.items.inline { list-style: none; padding-left: 0; counter-reset: item; }
+ol.items.inline li { display: grid; grid-template-columns: 7mm minmax(0, 0.9fr) 1.1fr; gap: 0 3mm; align-items: end; padding: 1mm 0; counter-increment: item; }
+ol.items.inline li::before { content: counter(item) "."; text-align: right; }
+ol.items.inline .answer-line { height: 7mm; }
 .blank { display: inline-block; min-width: 26mm; border-bottom: 1.2px solid var(--ink); height: 1em; margin: 0 1mm; }
 .answer-line { border-bottom: 1.2px solid var(--muted); height: 9mm; }
 .match { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
@@ -190,8 +195,8 @@ ol.items li:last-child { border-bottom: 0; }
 .card .e { font-size: 9.5pt; color: var(--muted); margin-top: 1mm; }
 
 .key h3 { font-size: 12pt; }
-.key-grid { columns: 2; column-gap: 8mm; font-size: 10.5pt; }
-.key-item { break-inside: avoid; margin-bottom: 3mm; }
+.key-grid { columns: 3; column-gap: 6mm; font-size: 9.5pt; line-height: 1.35; }
+.key-item { break-inside: avoid; margin-bottom: 2.5mm; }
 .key-item .id { font: 700 9.5pt "Mono"; color: var(--action); }
 .small { font-size: 9.5pt; }
 .lat { unicode-bidi: isolate; font-family: "Body"; }
@@ -395,7 +400,7 @@ ol.items li:last-child { border-bottom: 0; }
       {% elif b.kind in ["gap", "choose"] %}
         <ol class="items">{% for it in b["items"] %}<li>{{ blankify(it.q) }}</li>{% endfor %}</ol>
       {% elif b.kind in ["rewrite", "open"] %}
-        <ol class="items">{% for it in b["items"] %}<li>{{ it.q }}<div class="answer-line" style="height:7mm"></div></li>{% endfor %}</ol>
+        <ol class="items inline">{% for it in b["items"] %}<li><span>{{ it.q }}</span><span class="answer-line"></span></li>{% endfor %}</ol>
       {% endif %}
     </section>
   {% endif %}
