@@ -10,6 +10,7 @@ form, pick their books and type their WhatsApp number. It then:
    books, the price, the code and how to activate it. You attach the PDFs and send.
 
 The price follows the site's rule (`orderPrice` in `lib/buy.ts`): three books for 49 SAR, one for 24.
+Tested on n8n 2.50 (December 2026): form password, one- and three-book orders, saved codes.
 
 ## Set it up (once)
 

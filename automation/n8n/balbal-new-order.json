@@ -28,25 +28,25 @@
                     "option": "A0 · أول كلماتك"
                   },
                   {
-                    "option": "كتاب 1 · A1 · خطواتك الأولى"
+                    "option": "Book 1 · A1 · خطواتك الأولى"
                   },
                   {
-                    "option": "كتاب 2 · A2 · الإنجليزية اليومية"
+                    "option": "Book 2 · A2 · الإنجليزية اليومية"
                   },
                   {
-                    "option": "كتاب 3 · B1 · جاهز للآيلتس"
+                    "option": "Book 3 · B1 · جاهز للآيلتس"
                   },
                   {
-                    "option": "كتاب 4 · B1+ · الأساس"
+                    "option": "Book 4 · B1+ · الأساس"
                   },
                   {
-                    "option": "كتاب 5 · B2 · التطوّر"
+                    "option": "Book 5 · B2 · التطوّر"
                   },
                   {
-                    "option": "كتاب 6 · C1 · المستوى المتقدّم"
+                    "option": "Book 6 · C1 · المستوى المتقدّم"
                   },
                   {
-                    "option": "كتاب 7 · C1 · إتقان الاختبار"
+                    "option": "Book 7 · C1 · إتقان الاختبار"
                   }
                 ]
               }
@@ -69,16 +69,32 @@
       }
     },
     {
+      "id": "a1b2c3d4-0005-4000-8000-000000000005",
+      "name": "Random bytes",
+      "type": "n8n-nodes-base.crypto",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "action": "generate",
+        "dataPropertyName": "random",
+        "encodingType": "hex",
+        "stringLength": 64
+      }
+    },
+    {
       "id": "a1b2c3d4-0002-4000-8000-000000000002",
       "name": "Make the code",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        240,
+        440,
         0
       ],
       "parameters": {
-        "jsCode": "const BOOKS = [{\"slug\": \"a0\", \"label\": \"A0 · أول كلماتك\"}, {\"slug\": \"b1\", \"label\": \"كتاب 1 · A1 · خطواتك الأولى\"}, {\"slug\": \"b2\", \"label\": \"كتاب 2 · A2 · الإنجليزية اليومية\"}, {\"slug\": \"b3\", \"label\": \"كتاب 3 · B1 · جاهز للآيلتس\"}, {\"slug\": \"b4\", \"label\": \"كتاب 4 · B1+ · الأساس\"}, {\"slug\": \"b5\", \"label\": \"كتاب 5 · B2 · التطوّر\"}, {\"slug\": \"b6\", \"label\": \"كتاب 6 · C1 · المستوى المتقدّم\"}, {\"slug\": \"b7\", \"label\": \"كتاب 7 · C1 · إتقان الاختبار\"}];\nconst SITE = \"https://balbalbook.vercel.app\";\nconst PRICE = {\"level\": 24, \"threeLevels\": 49};\nconst ALPHABET = \"23456789ABCDEFGHJKMNPQRSTUVWXYZ\"; // lib/access.ts: no 0/O, 1/I/L\n\nconst form = $input.first().json;\nconst picked = [].concat(form[\"الكتب\"] || []);\nconst chosen = BOOKS.filter((b) => picked.includes(b.label));\nif (chosen.length === 0) throw new Error(\"اختر كتابًا واحدًا على الأقل.\");\n\n// The customer's WhatsApp number in international form: 05xxxxxxxx → 9665xxxxxxxx.\nlet phone = String(form[\"رقم واتساب العميل\"] || \"\").replace(/\\D/g, \"\");\nif (phone.startsWith(\"00\")) phone = phone.slice(2);\nif (phone.length === 10 && phone.startsWith(\"05\")) phone = \"966\" + phone.slice(1);\nif (phone.length === 9 && phone.startsWith(\"5\")) phone = \"966\" + phone;\nif (phone.length < 9 || phone.length > 15) throw new Error(\"رقم الواتساب غير صحيح: \" + form[\"رقم واتساب العميل\"]);\n\n// One code opens every book in the order. Its first part names the book, or BB for several.\nconst bytes = new Uint8Array(8);\ncrypto.getRandomValues(bytes);\nconst r = Array.from(bytes, (x) => ALPHABET[x % ALPHABET.length]).join(\"\");\nconst prefix = chosen.length === 1 ? chosen[0].slug.toUpperCase() : \"BB\";\nconst code = `${prefix}-${r.slice(0, 4)}-${r.slice(4)}`;\n\nconst n = chosen.length;\nconst total = Math.floor(n / 3) * PRICE.threeLevels + (n % 3) * PRICE.level;\nconst month = new Date().toISOString().slice(0, 7);\nconst batch = `n8n-${month}`;\nconst slugs = chosen.map((b) => `'${b.slug}'`).join(\", \");\nconst sql = `INSERT INTO \"ActivationCode\" (\"code\", \"books\", \"batch\") VALUES ('${code}', ARRAY[${slugs}], '${batch}') RETURNING \"code\"`;\n\nconst name = String(form[\"اسم العميل\"] || \"\").trim();\nconst message = [\n  name ? `هلا ${name}، شكرًا لطلبك من بلبل.` : \"هلا، شكرًا لطلبك من بلبل.\",\n  \"\",\n  \"كتبك:\",\n  ...chosen.map((b) => `- ${b.label}`),\n  `المجموع: ${total} ريال`,\n  \"\",\n  `كود التفعيل: ${code}`,\n  \"\",\n  \"طريقة فتح الكتب على الموقع:\",\n  `1. ادخل ${SITE.replace(/^https?:\\/\\//, \"\")} وسوّ حسابك برقم جوالك.`,\n  \"2. اضغط «تفعيل» واكتب الكود.\",\n  \"3. تنفتح لك الكتب: كل كلمة بصوتها، والتسجيلات، والبطاقات، والتمارين.\",\n  \"\",\n  \"ملفات الكتب (PDF) راح أرسلها لك هنا.\",\n].join(\"\\n\");\n\nreturn [{ json: {\n  code, books: chosen.map((b) => b.slug), labels: chosen.map((b) => b.label), total, sql, phone,\n  whatsapp: `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,\n} }];"
+        "jsCode": "const BOOKS = [{\"slug\": \"a0\", \"label\": \"A0 · أول كلماتك\", \"ar\": \"أول كلماتك (A0)\"}, {\"slug\": \"b1\", \"label\": \"Book 1 · A1 · خطواتك الأولى\", \"ar\": \"كتاب 1: خطواتك الأولى (A1)\"}, {\"slug\": \"b2\", \"label\": \"Book 2 · A2 · الإنجليزية اليومية\", \"ar\": \"كتاب 2: الإنجليزية اليومية (A2)\"}, {\"slug\": \"b3\", \"label\": \"Book 3 · B1 · جاهز للآيلتس\", \"ar\": \"كتاب 3: جاهز للآيلتس (B1)\"}, {\"slug\": \"b4\", \"label\": \"Book 4 · B1+ · الأساس\", \"ar\": \"كتاب 4: الأساس (B1+)\"}, {\"slug\": \"b5\", \"label\": \"Book 5 · B2 · التطوّر\", \"ar\": \"كتاب 5: التطوّر (B2)\"}, {\"slug\": \"b6\", \"label\": \"Book 6 · C1 · المستوى المتقدّم\", \"ar\": \"كتاب 6: المستوى المتقدّم (C1)\"}, {\"slug\": \"b7\", \"label\": \"Book 7 · C1 · إتقان الاختبار\", \"ar\": \"كتاب 7: إتقان الاختبار (C1)\"}];\nconst SITE = \"https://balbalbook.vercel.app\";\nconst PRICE = {\"level\": 24, \"threeLevels\": 49};\nconst ALPHABET = \"23456789ABCDEFGHJKMNPQRSTUVWXYZ\"; // lib/access.ts: no 0/O, 1/I/L\n\nconst form = $input.first().json; // the form's answers, plus \"random\" from the Crypto node\nconst picked = [].concat(form[\"الكتب\"] || []);\nconst chosen = BOOKS.filter((b) => picked.includes(b.label));\nif (chosen.length === 0) throw new Error(\"اختر كتابًا واحدًا على الأقل.\");\n\n// The customer's WhatsApp number in international form: 05xxxxxxxx → 9665xxxxxxxx.\nlet phone = String(form[\"رقم واتساب العميل\"] || \"\").replace(/\\D/g, \"\");\nif (phone.startsWith(\"00\")) phone = phone.slice(2);\nif (phone.length === 10 && phone.startsWith(\"05\")) phone = \"966\" + phone.slice(1);\nif (phone.length === 9 && phone.startsWith(\"5\")) phone = \"966\" + phone;\nif (phone.length < 9 || phone.length > 15) throw new Error(\"رقم الواتساب غير صحيح: \" + form[\"رقم واتساب العميل\"]);\n\n// One code opens every book in the order. Its first part names the book, or BB for several.\n// The randomness comes from the Crypto node (the Code node has no secure random of its own).\n// Bytes of 248 and up are skipped so that every letter is equally likely (248 = 31 × 8).\nconst bytes = (String(form.random || \"\").match(/../g) || []).map((h) => parseInt(h, 16));\nconst fair = bytes.filter((x) => x < 248);\nif (fair.length < 8) throw new Error(\"Not enough random bytes: run the order again.\");\nconst r = fair.slice(0, 8).map((x) => ALPHABET[x % ALPHABET.length]).join(\"\");\nconst prefix = chosen.length === 1 ? chosen[0].slug.toUpperCase() : \"BB\";\nconst code = `${prefix}-${r.slice(0, 4)}-${r.slice(4)}`;\n\nconst n = chosen.length;\nconst total = Math.floor(n / 3) * PRICE.threeLevels + (n % 3) * PRICE.level;\nconst month = new Date().toISOString().slice(0, 7);\nconst batch = `n8n-${month}`;\nconst slugs = chosen.map((b) => `'${b.slug}'`).join(\", \");\nconst sql = `INSERT INTO \"ActivationCode\" (\"code\", \"books\", \"batch\") VALUES ('${code}', ARRAY[${slugs}], '${batch}') RETURNING \"code\"`;\n\nconst name = String(form[\"اسم العميل\"] || \"\").trim();\nconst message = [\n  name ? `هلا ${name}، شكرًا لطلبك من بلبل.` : \"هلا، شكرًا لطلبك من بلبل.\",\n  \"\",\n  \"كتبك:\",\n  ...chosen.map((b) => `- ${b.ar}`),\n  `المجموع: ${total} ريال`,\n  \"\",\n  `كود التفعيل: ${code}`,\n  \"\",\n  \"طريقة فتح الكتب على الموقع:\",\n  `1. ادخل ${SITE.replace(/^https?:\\/\\//, \"\")} وسوّ حسابك برقم جوالك.`,\n  \"2. اضغط «تفعيل» واكتب الكود.\",\n  \"3. تنفتح لك الكتب: كل كلمة بصوتها، والتسجيلات، والبطاقات، والتمارين.\",\n  \"\",\n  \"ملفات الكتب (PDF) راح أرسلها لك هنا.\",\n].join(\"\\n\");\n\nreturn [{ json: {\n  code, books: chosen.map((b) => b.slug), labels: chosen.map((b) => b.ar), total, sql, phone,\n  whatsapp: `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,\n} }];"
       }
     },
     {
@@ -87,7 +103,7 @@
       "type": "n8n-nodes-base.postgres",
       "typeVersion": 2.6,
       "position": [
-        480,
+        660,
         0
       ],
       "parameters": {
@@ -102,19 +118,30 @@
       "type": "n8n-nodes-base.form",
       "typeVersion": 1,
       "position": [
-        720,
+        880,
         0
       ],
       "webhookId": "b5a1c0de-0004-4000-8000-00000000b004",
       "parameters": {
         "operation": "completion",
         "respondWith": "showText",
-        "responseText": "=<div style=\"font-family:system-ui,sans-serif;direction:rtl;text-align:center\">\n<p style=\"margin:0 0 8px\">كود التفعيل</p>\n<p style=\"font-family:monospace;font-size:32px;font-weight:700;letter-spacing:2px;margin:0 0 8px\">{{ $('Make the code').item.json.code }}</p>\n<p style=\"margin:0 0 20px\">{{ $('Make the code').item.json.labels.join(' + ') }}<br>المجموع: {{ $('Make the code').item.json.total }} ريال</p>\n<p><a href=\"{{ $('Make the code').item.json.whatsapp }}\" target=\"_blank\" style=\"display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none\">افتح محادثة العميل في واتساب</a></p>\n<p style=\"color:#667;font-size:14px\">الرسالة جاهزة فيها الكود وطريقة التفعيل. أرفق معها ملفات الـ PDF.</p>\n</div>"
+        "responseText": "=<div style=\"font-family:system-ui,sans-serif;direction:rtl;text-align:center;max-width:420px;margin:24px auto;padding:0 16px;line-height:1.7\">\n<p style=\"margin:0 0 8px\">كود التفعيل</p>\n<p style=\"font-family:monospace;font-size:32px;font-weight:700;letter-spacing:2px;margin:0 0 8px\">{{ $('Make the code').item.json.code }}</p>\n<p style=\"margin:0 0 20px\">{{ $('Make the code').item.json.labels.join('<br>') }}<br>المجموع: {{ $('Make the code').item.json.total }} ريال</p>\n<p><a href=\"{{ $('Make the code').item.json.whatsapp }}\" target=\"_blank\" style=\"display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none\">افتح محادثة العميل في واتساب</a></p>\n<p style=\"color:#667;font-size:14px\">الرسالة جاهزة فيها الكود وطريقة التفعيل. أرفق معها ملفات الـ PDF.<br>لطلب جديد افتح رابط النموذج مرة ثانية.</p>\n</div>"
       }
     }
   ],
   "connections": {
     "New order": {
+      "main": [
+        [
+          {
+            "node": "Random bytes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Random bytes": {
       "main": [
         [
           {
