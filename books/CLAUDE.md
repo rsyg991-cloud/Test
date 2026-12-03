@@ -29,8 +29,10 @@ like the books' spelling and the IELTS test), played on the book's companion pag
 
 ```bash
 python audio.py a0 b1                      # records what changed; --force records everything
-python audio.py b1 --only 3.2              # one track
+python audio.py b1 --only 3.2              # one track (or several: --only 3.2,4.1)
+python audio.py b1 --only 3.2 --clear      # say each word again until a recogniser hears it right
 python audio.py --json-only a0 b1          # page data only
+python loudness.py a0 b1                   # level recordings made before tts.py did it
 ```
 
 Recording all eight books takes about an hour and a quarter on four CPU cores: run four `audio.py`
@@ -51,6 +53,13 @@ IELTS examiner, and dialogue voices (`anna`, `vera`, `paul`, `charles`) follow t
 give. `vera` was chosen by test: a speech recogniser heard 34 of 40 single words exactly (Kokoro's
 `bf_emma`: 19, often hearing a sound before the word). The voices are CC BY 4.0: the listen page
 credits Kyutai and VCTK (`listen.credit`). `--engine kokoro --model DIR` still records the old way.
+
+Clarity and loudness: every line is levelled to the same speech level (`tts.level`: the voices
+differ by about 2 dB) and every track to -19 LUFS (`tts.write_mp3`, one gain per track, so timings
+never move). `--clear` (needs `faster-whisper`) checks each word and word partner as the site plays it
+with a speech recogniser (`clarity.py`, small.en) and says it again, up to six times, until it is
+heard right; Pocket TTS says a word a little differently each time. British words without an r
+(car, ear) rarely pass this American-trained recogniser and keep their first take.
 
 `audio.py` also stores where each line starts and ends, so the site can play one word or sentence on
 its own. Recordings made before it did that get their timings from `python timings.py <slugs>`, which

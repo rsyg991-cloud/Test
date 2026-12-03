@@ -10,6 +10,7 @@ Two engines, both 24 kHz:
   en_core_web_sm, plus kokoro-v1.0.onnx and voices-v1.0.bin from
   https://huggingface.co/fastrtc/kokoro-onnx in one folder (--model DIR).
 """
+import json
 import os
 import pathlib
 import re
@@ -81,7 +82,23 @@ class PocketVoice(_Lines):
         text = SPELLED.sub(lambda m: ", ".join(m.group(0).split("-")), text)
         text = RESPELL_RE.sub(lambda m: RESPELL[m.group(1)], text.replace("Al-", "Al "))
         audio = self.model.generate_audio(self.states[voice], text).detach().cpu().numpy().reshape(-1).astype(np.float32)
-        return trim(audio)
+        return level(trim(audio))
+
+
+LINE_LEVEL = -20.0  # dBFS of speech in every line, whichever voice says it
+
+
+def level(audio, target=LINE_LEVEL, frame=0.01):
+    """One gain for a line so its speech sits at `target` dBFS: Pocket's voices differ by ~2 dB
+    (vera quieter than anna and paul), which a learner hears when speakers take turns."""
+    n = int(SR * frame)
+    fr = audio[: len(audio) // n * n].reshape(-1, n)
+    rms = np.sqrt((fr ** 2).mean(1))
+    speech = rms[rms > 0.01]
+    if len(speech) < 5:
+        return audio
+    gain = 10 ** ((target - 20 * np.log10(np.sqrt((speech ** 2).mean()))) / 20)
+    return audio * float(np.clip(gain, 0.5, 2.0))
 
 
 def trim(audio, threshold=0.01, keep=0.04):
@@ -115,11 +132,22 @@ def silence(seconds):
     return np.zeros(int(SR * seconds), dtype=np.float32)
 
 
+LOUDNESS = dict(I=-19.0, TP=-1.5, LRA=20.0)  # every track equally loud (EBU R128), peaks kept under -1.5 dB
+
+
 def write_mp3(audio, dest: pathlib.Path, bitrate="64k"):
+    """MP3 at the same loudness as every other track: one gain for the whole track (two-pass
+    loudnorm, linear), so voices keep their balance and line timings don't move."""
     dest.parent.mkdir(parents=True, exist_ok=True)
     pcm = (audio.clip(-1, 1) * 32767).astype("<i2").tobytes()
+    raw = ["-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-"]
+    target = ":".join(f"{k}={v}" for k, v in LOUDNESS.items())
+    out = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *raw, "-af", f"loudnorm={target}:print_format=json", "-f", "null", "-"],
+                         input=pcm, capture_output=True, check=True).stderr.decode()
+    m = json.loads(out[out.rindex("{"):])
+    measured = f"measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}"
     tmp = dest.with_suffix(".tmp.mp3")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *raw, "-af", f"loudnorm={target}:{measured}:linear=true", "-ar", str(SR),
                     "-b:a", bitrate, str(tmp)], input=pcm, check=True)
     os.replace(tmp, dest)
 

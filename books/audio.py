@@ -128,9 +128,11 @@ def script_hash(track):
     return hashlib.sha1(json.dumps(said, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 
 
-def record(voice, track, cast):
-    """The track's audio, and where each line starts and ends (its first time, in seconds)."""
+def record(voice, track, cast, checker=None):
+    """The track's audio, and where each line starts and ends (its first time, in seconds). With a
+    checker (--clear), a word or word partner is said again until a recogniser hears it right."""
     import numpy as np
+    from clarity import TRIES, short
     from tts import silence
     chunks = [silence(0.4)]
     pos = len(chunks[0])
@@ -141,6 +143,14 @@ def record(voice, track, cast):
             pos += len(chunks[-1])
         for s in segs:
             line = voice.say(s["text"], cast[s["voice"]])
+            if checker is not None and short(s["text"]):
+                for _ in range(TRIES - 1):
+                    if checker.clear(line, s["text"]):
+                        break
+                    retry = voice.say(s["text"], cast[s["voice"]])
+                    if checker.clear(retry, s["text"]):
+                        line = retry
+                        break
             dur = len(line) / 24000
             marks.append((round(pos / 24000, 2), round((pos + len(line)) / 24000, 2)))
             for r in range(s["repeat"]):
@@ -171,14 +181,15 @@ def main():
     ap.add_argument("books", nargs="+", help="a0, b1, b2 …")
     ap.add_argument("--engine", choices=list(ENGINES), default="pocket")
     ap.add_argument("--model", help="Kokoro's model folder (--engine kokoro)")
-    ap.add_argument("--only")
+    ap.add_argument("--only", help="one track, or several: 1.1,3.2")
+    ap.add_argument("--clear", action="store_true", help="say short lines again until a recogniser hears them right (clarity.py)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--json-only", action="store_true")
     ap.add_argument("--accept", action="store_true", help="with --json-only: take the recordings on disk as up to date")
     args = ap.parse_args()
     if not args.json_only and args.engine == "kokoro" and not args.model:
         ap.error("--model DIR is required to record with Kokoro (or pass --json-only)")
-    voice = None
+    voice = checker = None
     for slug in args.books:
         mod = load(slug)
         tracks = a0_tracks(mod) if slug == "a0" else level_tracks(mod)
@@ -191,7 +202,7 @@ def main():
             h = script_hash(t)
             prev = old.get(t["id"], {})
             duration = prev.get("duration")
-            todo = not args.json_only and (args.only in (None, t["id"])) and (args.force or prev.get("hash") != h or not dest.exists())
+            todo = not args.json_only and (args.only is None or t["id"] in args.only.split(",")) and (args.force or prev.get("hash") != h or not dest.exists())
             # Line timings (the site plays one line on its own): new ones when recorded, else the old ones
             # while the script is unchanged (books/timings.py fills them for older recordings).
             old_lines = [l for sec in prev.get("sections", []) for l in sec["lines"]]
@@ -200,7 +211,10 @@ def main():
                 if voice is None:
                     from tts import PocketVoice, Voice
                     voice = PocketVoice() if args.engine == "pocket" else Voice(args.model, speed=0.9)
-                audio, marks = record(voice, t, ENGINES[args.engine])
+                if args.clear and checker is None:
+                    from clarity import Checker
+                    checker = Checker()
+                audio, marks = record(voice, t, ENGINES[args.engine], checker)
                 from tts import write_mp3
                 write_mp3(audio, dest)
                 duration = round(len(audio) / 24000, 1)
