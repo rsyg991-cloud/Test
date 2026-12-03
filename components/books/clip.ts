@@ -13,6 +13,12 @@ export interface Clip {
 
 export const PLAYING_EVENT = "balbal-audio-playing";
 
+// Every line in a track has at least 0.4 s of silence before it and 0.8 s after it (books/audio.py),
+// so a clip starts a little early and ends a little late: phones and Bluetooth speakers take a
+// moment to start sounding, which would otherwise swallow the first sound of the word.
+const LEAD = 0.3;
+const TAIL = 0.2;
+
 let el: HTMLAudioElement | null = null;
 let stopAt = 0;
 let frame = 0;
@@ -65,8 +71,20 @@ export async function playClip(clip: Clip, rate = 1) {
     });
   }
   a.playbackRate = rate;
-  a.currentTime = clip.start;
-  stopAt = clip.end;
+  const from = Math.max(0, clip.start - LEAD);
+  if (Math.abs(a.currentTime - from) > 0.01) {
+    // Play only once the jump is done, so nothing from the old position sounds first.
+    await new Promise<void>((resolve) => {
+      const done = () => {
+        a.removeEventListener("seeked", done);
+        resolve();
+      };
+      a.addEventListener("seeked", done);
+      a.currentTime = from;
+      setTimeout(done, 400);
+    });
+  }
+  stopAt = clip.end + TAIL;
   current = clip;
   notify();
   try {

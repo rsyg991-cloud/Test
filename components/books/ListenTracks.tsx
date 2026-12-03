@@ -65,7 +65,7 @@ function Track({ track, title, focused }: { track: BookTrack; title: string; foc
                       <button
                         type="button"
                         disabled={!timed || l.start == null}
-                        onClick={() => l.start != null && player.current?.playFrom(l.start)}
+                        onClick={() => l.start != null && player.current?.playFrom(Math.max(0, l.start - 0.3))}
                         className="w-full rounded-md px-2 py-1 text-start leading-relaxed transition-colors disabled:cursor-default"
                         style={on ? { background: "var(--highlighter)", color: "var(--on-highlighter)" } : undefined}
                       >
