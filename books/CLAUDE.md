@@ -102,7 +102,7 @@ The logo comes from the site (`public/brand/`).
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
 **Status:** all eight books are written and recorded in British English (December 2026).
-Next: set the real site address in `content/site.json` and rebuild every book so the QR codes go live.
+The site is live at https://balbalbook.vercel.app (`content/site.json`) and every book was rebuilt with live QR codes (December 2026). If the address changes (e.g. a custom domain), set it there and rebuild all eight books.
 Books 4–7 have `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk
 carry "-" in the Arabic field and each grammar box has an English note in `en`. The review groups
 units in threes, so a book with 10 or 11 units fails to build until it has 12. Books 3–7 print an
