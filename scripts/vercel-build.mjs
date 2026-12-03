@@ -40,4 +40,5 @@ const run = (cmd, args) => {
 };
 
 run("npx", ["prisma", "migrate", "deploy"]);
+run("node", ["scripts/import-codes.mjs"]); // codes from BALBAL_IMPORT_CODES, if set (see that file)
 run("npx", ["next", "build"]);
