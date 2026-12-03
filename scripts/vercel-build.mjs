@@ -41,4 +41,5 @@ const run = (cmd, args) => {
 
 run("npx", ["prisma", "migrate", "deploy"]);
 run("node", ["scripts/import-codes.mjs"]); // codes from BALBAL_IMPORT_CODES, if set (see that file)
+run("node", ["scripts/import-old-site.mjs"]); // learners of the old site, if its database is connected as OLD (see that file)
 run("npx", ["next", "build"]);

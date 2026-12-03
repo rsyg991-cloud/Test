@@ -64,6 +64,14 @@ activate it.
   `scripts/import-codes.mjs` adds them during the build. Empty the variable afterwards.
 - Each WhatsApp sale can make its own code with the n8n form in `automation/n8n/`.
 
+### The old address
+
+`balbaleng.vercel.app` was an older Vercel project with its own database. Its pages now redirect to
+the live site (`next.config.ts`). To bring its learners across (accounts, open books, flashcards,
+progress and its codes), connect its database to this project in Vercel → Storage with the prefix
+`OLD` and redeploy: `scripts/import-old-site.mjs` copies them during the build and prints counts.
+Then disconnect it again.
+
 ### The owner's dashboard
 
 `/admin` lists subscribers (name, number, open books), filters them by book and writes a WhatsApp
