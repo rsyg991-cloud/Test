@@ -60,9 +60,9 @@ export default async function Home() {
             >
               {t("landing.cta")} <Icon name="arrow" size={18} />
             </Link>
-            <a href={buyAny} target="_blank" rel="noopener noreferrer" className="btn btn-ghost px-5 py-3.5">
+            <Link href="/buy" className="btn btn-ghost px-5 py-3.5">
               <Icon name="chat" size={18} /> {t("landing.buy")}
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -186,15 +186,13 @@ export default async function Home() {
                     units: units.length,
                   })}
                 </div>
-                <a
-                  href={buyLink(t("buy.messageBook", { book: `${book.n ? t("book.number", { n: book.n, level: book.level }) : t("book.a0")} · ${locale === "ar" ? book.titleAr : book.title}` }))}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href={`/buy?book=${slug}`}
                   className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold"
                   style={{ color: "var(--brand)" }}
                 >
                   <Icon name="chat" size={16} /> {t("landing.order")}
-                </a>
+                </Link>
                 {!LIVE_BOOKS.includes(slug) && (
                   <div className="mt-2 text-sm font-bold" style={{ color: "var(--brand)" }}>
                     {t("landing.siteSoon")}
@@ -232,9 +230,9 @@ export default async function Home() {
             </div>
           </div>
         </div>
-        <a href={buyAny} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-8 px-6 py-3.5 text-base">
+        <Link href="/buy" className="btn btn-primary mt-8 px-6 py-3.5 text-base">
           <Icon name="chat" size={18} /> {t("landing.orderNow")}
-        </a>
+        </Link>
       </section>
 
       <section

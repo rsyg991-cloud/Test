@@ -8,3 +8,6 @@ export const WHATSAPP_DISPLAY = site.whatsappDisplay;
 
 /** A WhatsApp chat with the seller, with a ready message. */
 export const buyLink = (message: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
+
+/** What n books cost: every three together at the three-level price, the rest at the single price. */
+export const orderPrice = (n: number) => Math.floor(n / 3) * PRICES.threeLevels + (n % 3) * PRICES.level;
