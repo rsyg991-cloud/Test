@@ -59,6 +59,19 @@ activate it.
 - Make codes for the shop: `npx tsx scripts/codes.ts b3 500 --batch salla-2026-12` with `DATABASE_URL`
   pointing at the production database. It saves them and writes `codes/b3-salla-2026-12.csv`. The
   `codes/` folder is git-ignored: codes are like gift cards, never commit or share them except with the shop.
+- When nobody can open the database (its Vercel variables are *sensitive*): put the codes in the
+  sensitive variable `BALBAL_IMPORT_CODES`, one per line (`B3-7KQ4-M9XP b3 batch-name`), and redeploy;
+  `scripts/import-codes.mjs` adds them during the build. Empty the variable afterwards.
+- Each WhatsApp sale can make its own code with the n8n form in `automation/n8n/`.
+
+### The owner's dashboard
+
+`/admin` lists subscribers (name, number, open books), filters them by book and writes a WhatsApp
+message to each, with `{name}` for their first name: one tap opens the chat with the message ready.
+It also shows how many codes are left per book. It has its own password, `ADMIN_PASSWORD` (a
+sensitive Vercel variable, 10+ characters), because sign-up does not verify phone numbers; without
+it the dashboard stays shut. Sending to everyone at once needs the WhatsApp Business API (Meta) and
+n8n on the internet: not built yet.
 
 ## Pages
 
@@ -70,6 +83,8 @@ activate it.
 /books/<slug>           a book's units (QR codes land here and jump to their unit)
 /books/<slug>/<unit>    ?tab=words | listen | practice | cards
 /review                 flashcards due today; ?book=&unit= for one unit
+/buy                    pick books and order on WhatsApp (public)
+/admin                  the owner's dashboard (ADMIN_PASSWORD)
 ```
 
 ## Code
