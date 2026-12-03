@@ -39,7 +39,8 @@ British recordings are in (December 2026: all eight books).
 
 ## How a learner gets in
 
-1. Buys a book (the shop is run outside this site) and receives its code, e.g. `B3-7KQ4-M9XP`.
+1. Buys a book on WhatsApp (the site's buy buttons open a chat with the seller; number and prices in
+   `content/site.json`) and receives the PDF with its code, e.g. `B3-7KQ4-M9XP`.
 2. Creates an account with a mobile number (`/register`, any country; email optional).
 3. Enters the code on `/activate`. The book opens on the account for good (`BookAccess`).
 

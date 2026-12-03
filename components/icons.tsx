@@ -37,6 +37,7 @@ const paths: Record<string, React.ReactNode> = {
   play: <path d="M7 4v16l13-8L7 4Z" />,
   pause: <path d="M7 4h3v16H7zM14 4h3v16h-3z" />,
   arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
+  chat: <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.45L3 20.5l1.55-5.1A8.5 8.5 0 1 1 21 11.5Z" />,
   back: <path d="M19 12H5M11 18l-6-6 6-6" />,
   calendar: (
     <>

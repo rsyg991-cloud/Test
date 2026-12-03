@@ -7,6 +7,7 @@ import { ProgressBar } from "@/components/ui";
 import { hasBook } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { getBook, isBookSlug } from "@/lib/books";
+import { buyLink } from "@/lib/buy";
 import { prisma } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 
@@ -40,9 +41,14 @@ export default async function BookPage({ params, searchParams }: Params) {
         <p className="mt-3" style={{ color: "var(--muted)" }}>
           {t("book.lockedBody")}
         </p>
-        <Link href="/activate" className="btn btn-primary mt-6">
-          {t("library.activate")} <Icon name="arrow" size={18} />
-        </Link>
+        <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <Link href="/activate" className="btn btn-primary">
+            {t("library.activate")} <Icon name="arrow" size={18} />
+          </Link>
+          <a href={buyLink(t("buy.messageBook", { book: `${label} · ${title}` }))} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+            <Icon name="chat" size={18} /> {t("activate.buy")}
+          </a>
+        </div>
       </div>
     );
   }

@@ -4,6 +4,7 @@ import { BookCard } from "@/components/books/BookCard";
 import { Icon } from "@/components/icons";
 import { PageHeader } from "@/components/ui";
 import { BOOK_CONTENT, LIVE_BOOKS, type BookSlug } from "@/content/books";
+import { buyLink } from "@/lib/buy";
 import { ownedBooks } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -51,9 +52,14 @@ export default async function LibraryPage() {
           <p className="mt-2 max-w-xl" style={{ color: "var(--muted)" }}>
             {t("library.emptyBody")}
           </p>
-          <Link href="/activate" className="btn btn-primary mt-5">
-            {t("library.activate")} <Icon name="arrow" size={18} />
-          </Link>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href="/activate" className="btn btn-primary">
+              {t("library.activate")} <Icon name="arrow" size={18} />
+            </Link>
+            <a href={buyLink(t("buy.message"))} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+              <Icon name="chat" size={18} /> {t("activate.buy")}
+            </a>
+          </div>
         </div>
       )}
       {mine.length > 0 && <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{mine.map(card)}</div>}
@@ -61,7 +67,10 @@ export default async function LibraryPage() {
         <section className="mt-12">
           <h2 className="mb-1 font-display text-2xl">{t("library.othersTitle")}</h2>
           <p className="mb-4 text-sm" style={{ color: "var(--muted)" }}>
-            {t("library.othersBody")}
+            {t("library.othersBody")}{" "}
+            <a href={buyLink(t("buy.message"))} target="_blank" rel="noopener noreferrer" className="font-bold" style={{ color: "var(--brand)" }}>
+              {t("activate.buy")}
+            </a>
           </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{others.map(card)}</div>
         </section>

@@ -4,6 +4,7 @@ import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { Logo } from "@/components/ui";
 import { BOOK_CONTENT, BOOK_SLUGS, LIVE_BOOKS } from "@/content/books";
 import { getCurrentUser } from "@/lib/auth";
+import { PRICES, WHATSAPP_DISPLAY, buyLink } from "@/lib/buy";
 import { getT } from "@/lib/i18n/server";
 
 const FEATURES = [
@@ -20,6 +21,7 @@ export default async function Home() {
   const { t, rich, locale, number } = await getT();
   const start = user ? "/activate" : "/register?next=%2Factivate";
   const sample = BOOK_CONTENT.b3.units[0].words[0];
+  const buyAny = buyLink(t("buy.message"));
 
   return (
     <div className="overflow-x-hidden">
@@ -58,11 +60,9 @@ export default async function Home() {
             >
               {t("landing.cta")} <Icon name="arrow" size={18} />
             </Link>
-            {!user && (
-              <Link href="/login" className="btn btn-ghost px-5 py-3.5">
-                {t("landing.haveAccount")}
-              </Link>
-            )}
+            <a href={buyAny} target="_blank" rel="noopener noreferrer" className="btn btn-ghost px-5 py-3.5">
+              <Icon name="chat" size={18} /> {t("landing.buy")}
+            </a>
           </div>
         </div>
 
@@ -186,6 +186,15 @@ export default async function Home() {
                     units: units.length,
                   })}
                 </div>
+                <a
+                  href={buyLink(t("buy.messageBook", { book: `${book.n ? t("book.number", { n: book.n, level: book.level }) : t("book.a0")} · ${locale === "ar" ? book.titleAr : book.title}` }))}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold"
+                  style={{ color: "var(--brand)" }}
+                >
+                  <Icon name="chat" size={16} /> {t("landing.order")}
+                </a>
                 {!LIVE_BOOKS.includes(slug) && (
                   <div className="mt-2 text-sm font-bold" style={{ color: "var(--brand)" }}>
                     {t("landing.siteSoon")}
@@ -195,6 +204,37 @@ export default async function Home() {
             );
           })}
         </ol>
+      </section>
+
+      <section id="prices" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
+        <h2 className="font-display text-3xl sm:text-4xl">
+          {rich("landing.pricesTitle")}
+        </h2>
+        <p className="mt-2 max-w-2xl" style={{ color: "var(--muted)" }}>
+          {t("landing.pricesBody")}
+        </p>
+        <div className="mt-10 grid max-w-3xl gap-4 sm:grid-cols-2">
+          <div className="card p-6">
+            <div className="font-bold">{t("landing.priceOne")}</div>
+            <div className="mt-2 flex items-baseline gap-2">
+              <span className="num text-5xl font-bold">{number(PRICES.level)}</span>
+              <span className="font-bold" style={{ color: "var(--muted)" }}>{t("landing.sar")}</span>
+            </div>
+          </div>
+          <div className="card p-6" style={{ background: "#0a2540", borderColor: "#0a2540", color: "#fff" }}>
+            <div className="font-bold">{t("landing.priceThree")}</div>
+            <div className="mt-2 flex items-baseline gap-2">
+              <span className="num text-5xl font-bold" style={{ color: "#4cc3f5" }}>{number(PRICES.threeLevels)}</span>
+              <span className="font-bold">{t("landing.sar")}</span>
+            </div>
+            <div className="mt-1 text-sm" style={{ color: "#bfe8fb" }}>
+              {t("landing.priceThreeNote", { full: number(PRICES.level * 3) })}
+            </div>
+          </div>
+        </div>
+        <a href={buyAny} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-8 px-6 py-3.5 text-base">
+          <Icon name="chat" size={18} /> {t("landing.orderNow")}
+        </a>
       </section>
 
       <section
@@ -241,6 +281,10 @@ export default async function Home() {
       >
         <Logo small />
         <span>{t("landing.footer")}</span>
+        <a href={buyAny} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-bold" style={{ color: "var(--brand)" }}>
+          <Icon name="chat" size={16} /> {t("landing.contact")}{" "}
+          <span className="num" dir="ltr">{WHATSAPP_DISPLAY}</span>
+        </a>
       </footer>
     </div>
   );

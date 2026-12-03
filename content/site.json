@@ -1,4 +1,11 @@
 {
   "url": null,
-  "note": "The site address printed in every book's QR codes (books/). Set it to the real domain, e.g. \"https://balbal.co\", then rebuild the PDFs. null = draft books with placeholder links."
+  "note": "The site address printed in every book's QR codes (books/). Set it to the real domain, e.g. \"https://balbal.co\", then rebuild the PDFs. null = draft books with placeholder links.",
+  "whatsapp": "966575316741",
+  "whatsappDisplay": "057 531 6741",
+  "prices": {
+    "level": 24,
+    "threeLevels": 49
+  },
+  "salesNote": "Books are sold on WhatsApp (international number without + or spaces) at these prices in SAR; the site's buy buttons open a chat with a ready message."
 }

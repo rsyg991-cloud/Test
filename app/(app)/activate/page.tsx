@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui";
+import { Icon } from "@/components/icons";
 import { requireUser } from "@/lib/auth";
+import { buyLink } from "@/lib/buy";
 import { getT } from "@/lib/i18n/server";
 import { ActivateForm } from "./ActivateForm";
 
@@ -23,6 +25,12 @@ export default async function ActivatePage() {
         <li>2. {t("activate.step2")}</li>
         <li>3. {t("activate.step3")}</li>
       </ol>
+      <p className="mt-6 text-sm">
+        <span style={{ color: "var(--muted)" }}>{t("activate.noCode")}</span>{" "}
+        <a href={buyLink(t("buy.message"))} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-bold" style={{ color: "var(--brand)" }}>
+          <Icon name="chat" size={16} /> {t("activate.buy")}
+        </a>
+      </p>
     </div>
   );
 }
