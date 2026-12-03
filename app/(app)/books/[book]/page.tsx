@@ -6,11 +6,12 @@ import { Icon } from "@/components/icons";
 import { ProgressBar } from "@/components/ui";
 import { hasBook } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
+import { pdfsOnSite } from "@/lib/book-pdf";
 import { getBook, isBookSlug } from "@/lib/books";
 import { prisma } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 
-type Params = { params: Promise<{ book: string }>; searchParams: Promise<{ activated?: string }> };
+type Params = { params: Promise<{ book: string }>; searchParams: Promise<{ activated?: string; pdf?: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { book } = await params;
@@ -52,7 +53,8 @@ export default async function BookPage({ params, searchParams }: Params) {
     );
   }
 
-  const { activated } = await searchParams;
+  const { activated, pdf } = await searchParams;
+  const hasPdf = !!(await pdfsOnSite())[book];
   const cards = await prisma.vocabCard.groupBy({ by: ["unit"], where: { userId: user.id, book }, _count: true });
   const inCards = new Map(cards.map((c) => [c.unit, c._count]));
   const trackUnits = Object.fromEntries(units.flatMap((u) => u.tracks.map((tr) => [tr, u.id])));
@@ -74,6 +76,17 @@ export default async function BookPage({ params, searchParams }: Params) {
         <p className={`mt-1 text-lg font-bold ${locale === "ar" ? "" : "ar"}`} lang={locale === "ar" ? "en" : "ar"} dir={locale === "ar" ? "ltr" : "rtl"} style={{ color: "var(--muted)" }}>
           {locale === "ar" ? info.title : info.titleAr}
         </p>
+        {hasPdf ? (
+          <a href={`/download/${book}`} className="btn btn-primary mt-4">
+            <Icon name="book" size={18} /> {t("book.download")}
+          </a>
+        ) : (
+          pdf === "soon" && (
+            <p role="status" className="mt-4 text-sm font-bold" style={{ color: "var(--muted)" }}>
+              {t("book.pdfSoon")}
+            </p>
+          )
+        )}
         {(locale === "ar" ? info.promiseAr : info.promise) && (
           <p className="mt-3 max-w-2xl" style={{ color: "var(--muted)" }}>
             {locale === "ar" ? info.promiseAr : info.promise}

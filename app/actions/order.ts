@@ -1,6 +1,7 @@
 "use server";
 
 import { Prisma } from "@prisma/client";
+import { revalidateTag } from "next/cache";
 import { randomInt } from "node:crypto";
 import { LIVE_BOOKS } from "@/content/books";
 import { isAdmin } from "@/lib/admin";
@@ -39,4 +40,9 @@ export async function savePaymentInfo(value: string): Promise<{ ok: boolean }> {
   const text = value.trim().slice(0, 1000);
   await prisma.setting.upsert({ where: { key: PAYMENT_KEY }, create: { key: PAYMENT_KEY, value: text }, update: { value: text } });
   return { ok: true };
+}
+
+/** After an upload: the book pages and this page see the new file at once. */
+export async function pdfUploaded(): Promise<void> {
+  if (await isAdmin()) revalidateTag("book-pdfs");
 }

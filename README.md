@@ -89,6 +89,13 @@ code for the ticked books in the database (one book: `B4-…`, several: `BB-…`
 so the site accepts it at once. The payment details are typed on that page and kept in the database
 (`Setting`), never in the code.
 
+**The books' PDFs** live in a private Vercel Blob store (`balbal-book-pdfs`, connected as
+`BLOB_READ_WRITE_TOKEN`), never in this repository, which is public. The owner uploads each book once
+under "Book files" on `/admin/order` (the browser sends it straight to the store). A learner who
+opened a book gets a "Download the book" button on its page; `/download/<book>` checks the book is
+theirs and sends a link that works for ten minutes (`lib/book-pdf.ts`). Once every book of an order
+is uploaded, the "Book and code" message gives download links instead of asking for attachments.
+
 ## Pages
 
 ```
@@ -101,7 +108,8 @@ so the site accepts it at once. The payment details are typed on that page and k
 /review                 flashcards due today; ?book=&unit= for one unit
 /buy                    pick books and order on WhatsApp (public)
 /admin                  the owner's dashboard (ADMIN_PASSWORD)
-/admin/order            ready Arabic messages and a code for one order
+/admin/order            ready Arabic messages and a code for one order; the books' PDFs
+/download/<book>        the book's PDF, for learners who opened it
 ```
 
 ## Code

@@ -5,6 +5,7 @@ import { createOrderCode, savePaymentInfo } from "@/app/actions/order";
 import { Icon } from "@/components/icons";
 import { PRICES, orderPrice } from "@/lib/buy";
 import { useT } from "@/lib/i18n/client";
+import { BookFiles, type PdfStatus } from "./BookFiles";
 import { orderMessages, waTo, waUrl, type OrderBook, type OrderMessage, type Stage } from "@/lib/order-messages";
 
 export interface DeskBook extends OrderBook {
@@ -17,7 +18,7 @@ const STAGE_KEY = { before: "order.stageBefore", after: "order.stageAfter", late
 const WHATSAPP = { background: "#25D366", borderColor: "#25D366", color: "#fff" };
 
 /** One order: who, which books, the code once paid, and every message to send them. */
-export function OrderDesk({ books, payment: savedPayment, site }: { books: DeskBook[]; payment: string; site: string }) {
+export function OrderDesk({ books, payment: savedPayment, site, pdfs, storeConnected }: { books: DeskBook[]; payment: string; site: string; pdfs: PdfStatus; storeConnected: boolean }) {
   const { t, number } = useT();
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -38,7 +39,7 @@ export function OrderDesk({ books, payment: savedPayment, site }: { books: DeskB
   const number_ = waTo(phone);
 
   const toggle = (slug: string) => setPicked((p) => (p.includes(slug) ? p.filter((s) => s !== slug) : [...p, slug]));
-  const messages = orderMessages({ name, picked: chosen, all: books, payment, code, site });
+  const messages = orderMessages({ name, picked: chosen, all: books, payment, code, site, pdfs: Object.keys(pdfs) });
 
   const makeCode = async () => {
     setCodeState("making");
@@ -186,6 +187,8 @@ export function OrderDesk({ books, payment: savedPayment, site }: { books: DeskB
             </p>
           )}
         </section>
+
+        <BookFiles books={books} pdfs={pdfs} connected={storeConnected} />
 
         {/* Payment details */}
         <section className="card p-4 sm:p-5">

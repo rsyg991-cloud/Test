@@ -7,6 +7,7 @@ import { Logo } from "@/components/ui";
 import site from "@/content/site.json";
 import { BOOK_CONTENT, LIVE_BOOKS } from "@/content/books";
 import { requireAdmin } from "@/lib/admin";
+import { pdfStoreConnected, pdfsOnSite } from "@/lib/book-pdf";
 import { prisma } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 import { OrderDesk, type DeskBook } from "./OrderDesk";
@@ -22,7 +23,11 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function OrderPage() {
   await requireAdmin();
   const { t, locale } = await getT();
-  const payment = (await prisma.setting.findUnique({ where: { key: "payment" } }))?.value ?? "";
+  const [setting, pdfs] = await Promise.all([
+    prisma.setting.findUnique({ where: { key: "payment" } }),
+    pdfsOnSite(),
+  ]);
+  const payment = setting?.value ?? "";
 
   const books: DeskBook[] = LIVE_BOOKS.map((slug) => {
     const info = BOOK_CONTENT[slug].book;
@@ -54,7 +59,7 @@ export default async function OrderPage() {
           {t("order.back")}
         </Link>
         <h1 className="font-display text-4xl sm:text-5xl">{t("order.title")}</h1>
-        <OrderDesk books={books} payment={payment} site={site.url} />
+        <OrderDesk books={books} payment={payment} site={site.url} pdfs={pdfs} storeConnected={pdfStoreConnected()} />
       </main>
     </>
   );

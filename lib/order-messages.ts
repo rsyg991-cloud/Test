@@ -31,6 +31,7 @@ export interface OrderInput {
   payment: string; // how to pay (the owner's bank details), set on the page
   code: string; // the activation code once made
   site: string; // e.g. "https://balbalbook.vercel.app"
+  pdfs?: string[]; // books whose PDF is on the site: the customer downloads them instead of getting files in the chat
 }
 
 /** "كتاب 4 (B1+) · الأساس"; A0 is the zero level. A left-to-right mark keeps the + of "B1+" after it in Arabic text. */
@@ -67,7 +68,7 @@ export const waUrl = (text: string, number: string | null) => `https://wa.me/${n
 
 const riyal = (n: number) => `${n} ريال`;
 
-export function orderMessages({ name, picked, all, payment, code, site }: OrderInput): OrderMessage[] {
+export function orderMessages({ name, picked, all, payment, code, site, pdfs = [] }: OrderInput): OrderMessage[] {
   const first = name.trim().split(/\s+/)[0] ?? "";
   const hi = first ? `هلا ${first}` : "هلا والله";
   const n = picked.length;
@@ -80,6 +81,7 @@ export function orderMessages({ name, picked, all, payment, code, site }: OrderI
   const up = topUp(n, all.length);
   const next = nextBook(all, picked);
   const noBooks = n === 0 ? ("books" as const) : undefined;
+  const online = n > 0 && picked.every((b) => pdfs.includes(b.slug)); // every book ticked can be downloaded
 
   const messages: OrderMessage[] = [
     {
@@ -135,7 +137,7 @@ export function orderMessages({ name, picked, all, payment, code, site }: OrderI
       missing: noBooks ?? (code ? undefined : "code"),
       text: [
         `وصل التحويل، شكرًا ${first || "لك"}! 🌿`,
-        `مرفق لك ${one ? "الكتاب" : "الكتب"} (PDF):`,
+        online ? "طلبك:" : `مرفق لك ${one ? "الكتاب" : "الكتب"} (PDF):`,
         list,
         "",
         `كود التفعيل: ${code || "—"}`,
@@ -145,6 +147,13 @@ export function orderMessages({ name, picked, all, payment, code, site }: OrderI
         `1. ادخل الموقع: ${site}/activate`,
         "2. سوّ حساب برقم جوالك (وإذا عندك حساب سجّل دخول)",
         "3. اكتب الكود واضغط «تفعيل»",
+        ...(online
+          ? [
+              `4. حمّل ${one ? "الكتاب" : "الكتب"} PDF من ${one ? "هنا" : "هنا (رابط لكل كتاب)"}:`,
+              ...picked.map((b) => (one ? `${site}/download/${b.slug}` : `- ${b.n ? `كتاب ${b.n}` : "A0"}: ${site}/download/${b.slug}`)),
+              "(أو من «كتبي» في الموقع: افتح الكتاب واضغط «حمّل الكتاب PDF»)",
+            ]
+          : []),
         "",
         `وبعدها كل QR في ${one ? "الكتاب" : "الكتب"} يفتح لك تسجيله، وتسمع نطق كل كلمة في الموقع.`,
         "ملاحظة: الكود لحساب واحد بس، فاحتفظ فيه ولا تشاركه.",

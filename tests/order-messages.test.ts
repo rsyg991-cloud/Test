@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { pdfPath } from "@/lib/book-pdf-path";
 import { bookLineAr, nextBook, orderCodePrefix, orderMessages, topUp, waTo, waUrl, type OrderBook } from "@/lib/order-messages";
 
 const ALL: OrderBook[] = [
@@ -67,5 +68,21 @@ describe("order messages", () => {
     expect(waTo("")).toBeNull();
     expect(waUrl("هلا", null)).toBe("https://wa.me/?text=%D9%87%D9%84%D8%A7");
     expect(waUrl("هلا", "966575316741").startsWith("https://wa.me/966575316741?text=")).toBe(true);
+  });
+
+  it("give download links instead of attachments once every book's PDF is on the site", () => {
+    const one = byId(orderMessages({ ...base, picked: pick("b4"), code: "B4-ABCD-EFGH", pdfs: ["b4"] }));
+    expect(one.delivery.text).not.toContain("مرفق");
+    expect(one.delivery.text).toContain(`${SITE}/download/b4`);
+    const two = byId(orderMessages({ ...base, picked: pick("b1", "b2"), code: "BB-ABCD-EFGH", pdfs: ["b1", "b2"] }));
+    expect(two.delivery.text).toContain(`- كتاب 2: ${SITE}/download/b2`);
+    const partly = byId(orderMessages({ ...base, picked: pick("b1", "b2"), code: "BB-ABCD-EFGH", pdfs: ["b1"] }));
+    expect(partly.delivery.text).toContain("مرفق لك الكتب (PDF)");
+    expect(partly.delivery.text).not.toContain("/download/");
+  });
+
+  it("keep each book's PDF under its own name", () => {
+    expect(pdfPath("a0")).toBe("books/Balbal-A0.pdf");
+    expect(pdfPath("b4")).toBe("books/Balbal-Book-4.pdf");
   });
 });
