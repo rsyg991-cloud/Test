@@ -30,46 +30,47 @@
   --success: #0f7a43;
   --danger: #c8213a;
   --shadow: 0 1px 0 rgba(10, 37, 64, 0.06), 0 6px 18px rgba(10, 37, 64, 0.08);
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not(.light) {
-    --bg: #08131d;
-    --surface: #0f1f2d;
-    --surface-2: #172a3a;
-    --ink: #eaf5fd;
-    --muted: #9bb2c6;
-    --line: #23384a;
-    --brand: #4cc3f5;
-    --brand-ink: #08131d;
-    --brand-soft: #123a55;
-    --on-skill: #08131d;
-    --rule: rgba(76, 195, 245, 0.14);
-    --navy: #16324d;
-    --gold: #f5b544;
-    --reading: #4fd1bf;
-    --listening: #a99cff;
-    --writing: #f5b544;
-    --speaking: #ff8fa8;
-    --success: #3ccb7f;
-    --danger: #ff6b7d;
-    --shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
-  }
-  :root:not(.light) .brand-logo .logo-box {
-    display: inline;
-  }
-  :root:not(.light) .brand-logo .logo-swipe {
-    display: none;
-  }
-  :root:not(.light) .brand-logo .logo-marked {
-    fill: var(--on-highlighter);
-  }
-  /* In dark, the marker word is set in ink on a full-height band so it stays readable. */
-  :root:not(.light) .hl {
-    background: var(--highlighter);
-    color: var(--on-highlighter);
-    border-radius: 4px;
-  }
+/* The site is light by default, whatever the device's setting (the owner's choice, December 2026).
+   Dark tokens stay available behind a `dark` class on <html>, which nothing sets for now. */
+:root.dark {
+  --bg: #08131d;
+  --surface: #0f1f2d;
+  --surface-2: #172a3a;
+  --ink: #eaf5fd;
+  --muted: #9bb2c6;
+  --line: #23384a;
+  --brand: #4cc3f5;
+  --brand-ink: #08131d;
+  --brand-soft: #123a55;
+  --on-skill: #08131d;
+  --rule: rgba(76, 195, 245, 0.14);
+  --navy: #16324d;
+  --gold: #f5b544;
+  --reading: #4fd1bf;
+  --listening: #a99cff;
+  --writing: #f5b544;
+  --speaking: #ff8fa8;
+  --success: #3ccb7f;
+  --danger: #ff6b7d;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
+}
+:root.dark .brand-logo .logo-box {
+  display: inline;
+}
+:root.dark .brand-logo .logo-swipe {
+  display: none;
+}
+:root.dark .brand-logo .logo-marked {
+  fill: var(--on-highlighter);
+}
+/* In dark, the marker word is set in ink on a full-height band so it stays readable. */
+:root.dark .hl {
+  background: var(--highlighter);
+  color: var(--on-highlighter);
+  border-radius: 4px;
 }
 
 @theme inline {
