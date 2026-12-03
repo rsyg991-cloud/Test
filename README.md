@@ -81,6 +81,14 @@ sensitive Vercel variable, 10+ characters), because sign-up does not verify phon
 it the dashboard stays shut. Sending to everyone at once needs the WhatsApp Business API (Meta) and
 n8n on the internet: not built yet.
 
+`/admin/order` is for one WhatsApp order: tick the customer's books (the price follows) and copy or
+send ready Arabic messages, from the welcome and prices, the order with payment details and a
+reminder, to the book and its code, how to study, a follow-up, help when a code fails and the next
+book (texts in `lib/order-messages.ts`). Once the transfer has arrived, "Make the code" saves a new
+code for the ticked books in the database (one book: `B4-…`, several: `BB-…`, batch `admin-<month>`),
+so the site accepts it at once. The payment details are typed on that page and kept in the database
+(`Setting`), never in the code.
+
 ## Pages
 
 ```
@@ -93,6 +101,7 @@ n8n on the internet: not built yet.
 /review                 flashcards due today; ?book=&unit= for one unit
 /buy                    pick books and order on WhatsApp (public)
 /admin                  the owner's dashboard (ADMIN_PASSWORD)
+/admin/order            ready Arabic messages and a code for one order
 ```
 
 ## Code

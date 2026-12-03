@@ -181,3 +181,10 @@ model A1Lead {
   createdAt DateTime  @default(now())
   updatedAt DateTime  @updatedAt
 }
+
+// The owner's settings for the dashboard, e.g. "payment": how customers pay (shown in order messages).
+model Setting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}

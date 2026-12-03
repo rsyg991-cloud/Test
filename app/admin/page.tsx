@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { adminLogout } from "@/app/actions/admin";
 import { Icon } from "@/components/icons";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
@@ -66,6 +67,9 @@ export default async function AdminPage() {
       <header className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-5 sm:px-6">
         <Logo />
         <div className="flex items-center gap-2">
+          <Link href="/admin/order" className="btn btn-primary px-3 py-2 text-sm">
+            <Icon name="chat" size={16} /> {t("order.link")}
+          </Link>
           <LanguageSwitch />
           <form action={adminLogout}>
             <button className="btn btn-ghost px-3 py-2 text-sm" aria-label={t("common.logOut")}>
