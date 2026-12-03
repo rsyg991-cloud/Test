@@ -189,6 +189,8 @@ export const ar: Messages = {
   },
   listen: {
     script: "النص اللي تسمعه",
+
+    credit: "الأصوات مصنوعة بـ Pocket TTS من Kyutai، من متحدثين في مجموعة VCTK (جامعة إدنبرة). الاثنين برخصة CC BY 4.0.",
   },
   practice: {
     meaningTitle: "وش معناها؟",

@@ -1,8 +1,14 @@
-"""Kokoro text-to-speech for the books: British English voices and pronunciation, with fixes for names.
+"""Text-to-speech for the books: British English voices, with fixes for names.
 
-Setup: Python 3.12 with misaki[en], kokoro-onnx,
-soundfile and spaCy's en_core_web_sm, plus kokoro-v1.0.onnx and voices-v1.0.bin from
-https://huggingface.co/fastrtc/kokoro-onnx in one folder (--model DIR), and ffmpeg.
+Two engines, both 24 kHz:
+
+- Pocket TTS (Kyutai, default since December 2026): British voices from the VCTK corpus, clearer
+  on words said on their own. Setup: Python 3.10+ with `pip install pocket-tts soundfile`, ffmpeg,
+  and a Hugging Face account that accepted the terms of huggingface.co/kyutai/pocket-tts (its
+  token in HF_TOKEN, or `hf auth login`). Weights CC BY 4.0: the site credits Kyutai and VCTK.
+- Kokoro (the first recordings): Python 3.12 with misaki[en], kokoro-onnx, soundfile and spaCy's
+  en_core_web_sm, plus kokoro-v1.0.onnx and voices-v1.0.bin from
+  https://huggingface.co/fastrtc/kokoro-onnx in one folder (--model DIR).
 """
 import os
 import pathlib
@@ -31,23 +37,7 @@ SPELLED = re.compile(r"\b(?:[A-Z]-)+[A-Z]\b")
 GAP = re.compile(r"_{2,}")
 
 
-class Voice:
-    def __init__(self, model_dir, speed=0.9):
-        from kokoro_onnx import Kokoro
-        from misaki import en, espeak
-        self.kokoro = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
-        self.g2p = en.G2P(trf=False, british=True, fallback=espeak.EspeakFallback(british=True))  # British English
-        self.speed = speed
-
-    def phonemes(self, text):
-        text = SPELLED.sub(lambda m: ", ".join(m.group(0).split("-")), text)
-        return self.g2p(WORD.sub(lambda m: f"[{m.group(1)}](/{LEXICON[m.group(1)]}/)", text))[0]
-
-    def _say(self, text, voice):
-        audio, sr = self.kokoro.create(self.phonemes(text), voice=voice, speed=self.speed, is_phonemes=True)
-        assert sr == SR
-        return audio.astype(np.float32)
-
+class _Lines:
     def say(self, text, voice):
         """One line. A gap (___) becomes a pause the learner fills; a spelled name is said in parts."""
         pieces = [p.strip(" ,") for p in GAP.split(text)]
@@ -65,11 +55,67 @@ class Voice:
         return np.concatenate(out) if out else silence(0.5)
 
 
+# How Pocket TTS should read names it would say the English way (the page still prints the name).
+RESPELL = {
+    "Noura": "Noora", "Nouri": "Noori", "Joud": "Jood", "Huda": "Hooda", "Yousef": "Yoosef", "Mansour": "Mansoor",
+    "Saeed": "Sa-eed", "Saud": "Sa-ood", "Tabuk": "Tabook", "Mei": "May", "Majid": "Maajid", "Majed": "Maajid",
+    "Fahad": "Fa-had", "Khalid": "Khaalid", "Qasim": "Qaasim", "Yasir": "Yaasir", "Turki": "Toorki",
+    "Abha": "Ab-ha", "Taif": "Ta-eef", "Eid": "Eed", "Jazan": "Jaazan", "Dalal": "Dalaal",
+    "riyal": "ree-yaal", "riyals": "ree-yaals", "Riyadh": "Ree-yaad", "Mubarak": "Mubaarak", "Makkah": "Mekka",
+}
+RESPELL_RE = re.compile(r"(?<![\w'-])(" + "|".join(sorted(map(re.escape, RESPELL), key=len, reverse=True)) + r")(?![\w-])")
+
+
+class PocketVoice(_Lines):
+    """Pocket TTS. `voice` is one of its built-in voices (anna, vera, charles, paul: British, VCTK)."""
+
+    def __init__(self):
+        from pocket_tts.models.tts_model import TTSModel
+        self.model = TTSModel.load_model(language="english")
+        assert self.model.sample_rate == SR
+        self.states = {}
+
+    def _say(self, text, voice):
+        if voice not in self.states:
+            self.states[voice] = self.model.get_state_for_audio_prompt(voice)
+        text = SPELLED.sub(lambda m: ", ".join(m.group(0).split("-")), text)
+        text = RESPELL_RE.sub(lambda m: RESPELL[m.group(1)], text.replace("Al-", "Al "))
+        audio = self.model.generate_audio(self.states[voice], text).detach().cpu().numpy().reshape(-1).astype(np.float32)
+        return trim(audio)
+
+
+def trim(audio, threshold=0.01, keep=0.04):
+    """Silence at the ends of a line goes (the tracks put their own pauses in), all but a breath."""
+    loud = np.flatnonzero(np.abs(audio) > threshold)
+    if not len(loud):
+        return audio
+    k = int(SR * keep)
+    return audio[max(0, loud[0] - k): loud[-1] + k]
+
+
+class Voice(_Lines):
+    def __init__(self, model_dir, speed=0.9):
+        from kokoro_onnx import Kokoro
+        from misaki import en, espeak
+        self.kokoro = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
+        self.g2p = en.G2P(trf=False, british=True, fallback=espeak.EspeakFallback(british=True))  # British English
+        self.speed = speed
+
+    def phonemes(self, text):
+        text = SPELLED.sub(lambda m: ", ".join(m.group(0).split("-")), text)
+        return self.g2p(WORD.sub(lambda m: f"[{m.group(1)}](/{LEXICON[m.group(1)]}/)", text))[0]
+
+    def _say(self, text, voice):
+        audio, sr = self.kokoro.create(self.phonemes(text), voice=voice, speed=self.speed, is_phonemes=True)
+        assert sr == SR
+        return audio.astype(np.float32)
+
+
 def silence(seconds):
     return np.zeros(int(SR * seconds), dtype=np.float32)
 
 
-def write_mp3(audio, dest: pathlib.Path, bitrate="40k"):
+def write_mp3(audio, dest: pathlib.Path, bitrate="64k"):
     dest.parent.mkdir(parents=True, exist_ok=True)
     pcm = (audio.clip(-1, 1) * 32767).astype("<i2").tobytes()
     tmp = dest.with_suffix(".tmp.mp3")

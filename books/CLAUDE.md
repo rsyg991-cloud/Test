@@ -24,14 +24,18 @@ repository's `README.md`); the site sends them on to the unit that holds the tra
 
 ## Audio
 
-One recording per QR code, made with Kokoro in British English (British voices and pronunciation,
+One recording per QR code, made with Pocket TTS (Kyutai) in British English (British voices,
 like the books' spelling and the IELTS test), played on the book's companion pages (`/books/<slug>`):
 
 ```bash
-python audio.py --model DIR a0 b1          # records what changed; --force records everything
-python audio.py --model DIR b1 --only 3.2  # one track
+python audio.py a0 b1                      # records what changed; --force records everything
+python audio.py b1 --only 3.2              # one track
 python audio.py --json-only a0 b1          # page data only
 ```
+
+Recording all eight books takes about an hour and a quarter on four CPU cores: run four `audio.py`
+processes at once, each with `OMP_NUM_THREADS=1` and its own books (one thread each is as fast per
+line as all four on one process).
 
 `audio.py` reads the same content files as the builders, so a track says what its page prints:
 A0 has `0.1` (alphabet), `LA`, `LD` … (three letters each), `N` (numbers), `T1`–`T18` (topic:
@@ -40,10 +44,13 @@ four per unit: `<unit>.1` and `.2` (key words with examples), `.3` (word partner
 examples) and `.4` (say-it sentences and the conversation), plus `.5` from Book 3 on (IELTS speaking). A new book needs no code if it keeps
 `book1.py`'s format: run `audio.py` with its slug (`b2` …) and add its JSON to
 `content/books/index.ts` (`BOOK_SLUGS`); `tests/books-audio.test.ts` checks every QR code has its recording.
-Setup (Python 3.12, model files) is in `tts.py`. A gap (`___`) becomes a pause; names Kokoro gets
-wrong go in `scripts/audio/pronunciations.py` (US notation; `tts.py` adapts it). Voices: `bf_emma`
-narrates, `bm_george` is the IELTS examiner, and dialogue voices (`bf_isabella`, `bf_alice`,
-`bm_lewis`, `bm_daniel`) follow the names speakers give.
+Setup is in `tts.py` (the model is gated on Hugging Face: accept its terms once). A gap (`___`)
+becomes a pause; names it would say the English way are respelled in `RESPELL` in `tts.py` (the
+page still prints the name). Voices (VCTK speakers from England): `vera` narrates, `paul` is the
+IELTS examiner, and dialogue voices (`anna`, `vera`, `paul`, `charles`) follow the names speakers
+give. `vera` was chosen by test: a speech recogniser heard 34 of 40 single words exactly (Kokoro's
+`bf_emma`: 19, often hearing a sound before the word). The voices are CC BY 4.0: the listen page
+credits Kyutai and VCTK (`listen.credit`). `--engine kokoro --model DIR` still records the old way.
 
 `audio.py` also stores where each line starts and ends, so the site can play one word or sentence on
 its own. Recordings made before it did that get their timings from `python timings.py <slugs>`, which
@@ -101,7 +108,7 @@ The logo comes from the site (`public/brand/`).
 
 Arabic help: full in A0 and Books 1–2, strategy summaries only in Book 3, none from Book 4.
 
-**Status:** all eight books are written and recorded in British English (December 2026).
+**Status:** all eight books are written and recorded in British English, re-recorded with Pocket TTS for clearer words (December 2026).
 The site is live at https://balbalbook.vercel.app (`content/site.json`) and every book was rebuilt with live QR codes (December 2026). If the address changes (e.g. a custom domain), set it there and rebuild all eight books.
 Books 4–7 have `arabic="none"`: only word meanings stay in Arabic, so goals, say, dialog and talk
 carry "-" in the Arabic field and each grammar box has an English note in `en`. The review groups

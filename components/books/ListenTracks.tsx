@@ -10,7 +10,7 @@ import { AudioPlayer, type AudioPlayerHandle } from "./AudioPlayer";
  * line plays from there; the line being said is highlighted. A QR code's "#3.2" opens its track.
  */
 export function ListenTracks({ tracks }: { tracks: BookTrack[] }) {
-  const { locale } = useT();
+  const { t, locale } = useT();
   const [focus, setFocus] = useState<string | null>(null);
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
@@ -21,9 +21,12 @@ export function ListenTracks({ tracks }: { tracks: BookTrack[] }) {
   }, [tracks]);
   return (
     <div className="space-y-5">
-      {tracks.map((t) => (
-        <Track key={t.id} track={t} title={locale === "ar" ? t.titleAr : t.title} focused={focus === t.id} />
+      {tracks.map((tr) => (
+        <Track key={tr.id} track={tr} title={locale === "ar" ? tr.titleAr : tr.title} focused={focus === tr.id} />
       ))}
+      <p className="text-xs" style={{ color: "var(--muted)" }}>
+        {t("listen.credit")}
+      </p>
     </div>
   );
 }

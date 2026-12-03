@@ -1,9 +1,10 @@
 """
-Records the audio behind every QR code in the books, one file per code, with Kokoro (books/tts.py).
+Records the audio behind every QR code in the books, one file per code, with Pocket TTS (books/tts.py).
 
-  python audio.py --model DIR a0            # A0 · First words
-  python audio.py --model DIR b1            # Book 1 (b2 … b7 for the next books)
-  python audio.py --model DIR b1 --only 3.2 # one track
+  python audio.py a0                        # A0 · First words
+  python audio.py b1                        # Book 1 (b2 … b7 for the next books)
+  python audio.py b1 --only 3.2             # one track
+  python audio.py --engine kokoro --model DIR b1   # the first engine (Kokoro), kept for reference
   python audio.py --json-only a0 b1         # page data only, keeping the recordings
   python audio.py --json-only --accept a0   # …and take the recordings on disk as current
 
@@ -25,9 +26,16 @@ REPO = ROOT.parent
 sys.path.insert(0, str(ROOT))
 
 # British English throughout, like the books' spelling and the IELTS test (December 2026).
-NARRATOR = "bf_emma"
-EXAMINER = "bm_george"  # IELTS examiner on the speaking pages
-VOICES = {"female": ["bf_isabella", "bf_alice"], "male": ["bm_lewis", "bm_daniel"]}
+# Pocket TTS voices (VCTK speakers from England). vera narrates: of the four, a speech recogniser
+# understood her best on single words (34 of 40; Kokoro's bf_emma: 19).
+# Tracks name roles; each engine casts its own voices in them (record()).
+ENGINES = {
+    "pocket": dict(narrator="vera", examiner="paul", female1="anna", female2="vera", male1="paul", male2="charles"),
+    "kokoro": dict(narrator="bf_emma", examiner="bm_george", female1="bf_isabella", female2="bf_alice", male1="bm_lewis", male2="bm_daniel"),
+}
+NARRATOR = "narrator"
+EXAMINER = "examiner"  # IELTS examiner on the speaking pages
+VOICES = {"female": ["female1", "female2"], "male": ["male1", "male2"]}
 
 
 def load(name):
@@ -120,7 +128,7 @@ def script_hash(track):
     return hashlib.sha1(json.dumps(said, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 
 
-def record(voice, track):
+def record(voice, track, cast):
     """The track's audio, and where each line starts and ends (its first time, in seconds)."""
     import numpy as np
     from tts import silence
@@ -132,7 +140,7 @@ def record(voice, track):
             chunks.append(silence(1.2))
             pos += len(chunks[-1])
         for s in segs:
-            line = voice.say(s["text"], s["voice"])
+            line = voice.say(s["text"], cast[s["voice"]])
             dur = len(line) / 24000
             marks.append((round(pos / 24000, 2), round((pos + len(line)) / 24000, 2)))
             for r in range(s["repeat"]):
@@ -161,14 +169,15 @@ def sections(track, marks):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("books", nargs="+", help="a0, b1, b2 …")
-    ap.add_argument("--model")
+    ap.add_argument("--engine", choices=list(ENGINES), default="pocket")
+    ap.add_argument("--model", help="Kokoro's model folder (--engine kokoro)")
     ap.add_argument("--only")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--json-only", action="store_true")
     ap.add_argument("--accept", action="store_true", help="with --json-only: take the recordings on disk as up to date")
     args = ap.parse_args()
-    if not args.json_only and not args.model:
-        ap.error("--model DIR is required to record (or pass --json-only)")
+    if not args.json_only and args.engine == "kokoro" and not args.model:
+        ap.error("--model DIR is required to record with Kokoro (or pass --json-only)")
     voice = None
     for slug in args.books:
         mod = load(slug)
@@ -189,9 +198,9 @@ def main():
             marks = [(l.get("start"), l.get("end")) for l in old_lines] if prev.get("hash") == h else []
             if todo:
                 if voice is None:
-                    from tts import Voice
-                    voice = Voice(args.model, speed=0.9)
-                audio, marks = record(voice, t)
+                    from tts import PocketVoice, Voice
+                    voice = PocketVoice() if args.engine == "pocket" else Voice(args.model, speed=0.9)
+                audio, marks = record(voice, t, ENGINES[args.engine])
                 from tts import write_mp3
                 write_mp3(audio, dest)
                 duration = round(len(audio) / 24000, 1)

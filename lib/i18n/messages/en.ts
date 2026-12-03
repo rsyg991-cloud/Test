@@ -189,6 +189,8 @@ export const en = {
   },
   listen: {
     script: "What you hear",
+
+    credit: "Voices made with Pocket TTS by Kyutai, from speakers in the VCTK corpus (University of Edinburgh). Both CC BY 4.0.",
   },
   practice: {
     meaningTitle: "What does it mean?",
