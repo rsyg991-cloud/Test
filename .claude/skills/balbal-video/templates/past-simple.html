@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Past simple reel</title>
+<style>
+@font-face { font-family: "TSans"; src: url("file://{{REPO}}/app/fonts/thmanyah/thmanyahsans-Regular.woff2"); font-weight: 400; }
+@font-face { font-family: "TSans"; src: url("file://{{REPO}}/app/fonts/thmanyah/thmanyahsans-Medium.woff2"); font-weight: 500; }
+@font-face { font-family: "TSans"; src: url("file://{{REPO}}/app/fonts/thmanyah/thmanyahsans-Bold.woff2"); font-weight: 700; }
+@font-face { font-family: "TSans"; src: url("file://{{REPO}}/app/fonts/thmanyah/thmanyahsans-Black.woff2"); font-weight: 900; }
+@font-face { font-family: "TSerif"; src: url("file://{{REPO}}/app/fonts/thmanyah/thmanyahserifdisplay-Black.woff2"); font-weight: 900; }
+@font-face { font-family: "JBM"; src: url("file:///usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"); font-weight: 700; }
+:root {
+  --surface: #f2f9fe; --surface-2: #e3f1fb; --ink: #0a2540; --muted: #48627a; --line: #d2e7f5;
+  --brand: #0b5e8e; --soft: #e3f4fd; --hl: #bfe8fb; --tile: #4cc3f5; --ok: #0f7a43; --bad: #c8213a; --gold: #9a6a00;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; }
+body {
+  background: var(--surface);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 79px, rgba(76,195,245,.22) 79px 80px);
+  font-family: "TSans", "Noto Color Emoji", sans-serif; color: var(--ink);
+}
+.en { font-family: "TSans", "Noto Color Emoji", sans-serif; direction: ltr; unicode-bidi: isolate; }
+.mono { font-family: "JBM", monospace; direction: ltr; unicode-bidi: isolate; }
+.serif { font-family: "TSerif", "TSans", serif; font-weight: 900; }
+.scene { position: absolute; inset: 0; padding: 230px 90px 200px; display: flex; flex-direction: column; justify-content: center; gap: 44px; }
+.a { will-change: transform, opacity; }
+
+/* header */
+.brand { position: absolute; top: 80px; right: 90px; display: flex; align-items: center; gap: 22px; font-weight: 900; font-size: 52px; }
+.brand img { width: 86px; height: 86px; }
+.brand .lat { font-family: "TSans"; font-weight: 900; letter-spacing: -1px; }
+.tag { position: absolute; top: 96px; left: 90px; font-family: "JBM"; font-size: 34px; color: var(--brand); direction: ltr; background: var(--soft); border: 3px solid var(--line); padding: 12px 22px; border-radius: 18px; }
+
+/* progress */
+.bar { position: absolute; bottom: 90px; right: 90px; left: 90px; height: 14px; border-radius: 7px; background: var(--surface-2); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--tile); width: 0; margin-right: 0; margin-left: auto; }
+
+.eyebrow { font-family: "JBM"; font-size: 36px; color: var(--brand); letter-spacing: 2px; direction: ltr; text-align: right; }
+.h1 { font-size: 118px; line-height: 1.12; font-weight: 900; }
+.h2 { font-size: 84px; line-height: 1.18; font-weight: 900; }
+.p { font-size: 50px; line-height: 1.5; color: var(--muted); font-weight: 500; }
+.hl { background-image: linear-gradient(var(--hl), var(--hl)); background-repeat: no-repeat; background-position: 100% 82%; background-size: 0% 46%; padding: 0 8px; }
+.en.hl { background-position: 0 82%; }
+
+.card { background: #fff; border: 4px solid var(--line); border-radius: 36px; padding: 40px 48px; box-shadow: 0 2px 0 rgba(10,37,64,.05), 0 18px 40px rgba(10,37,64,.08); }
+.pair { display: flex; align-items: center; justify-content: space-between; gap: 18px; direction: ltr; font-size: 76px; font-weight: 700; }
+.pair span { white-space: nowrap; }
+.pair .from { color: var(--muted); font-weight: 500; }
+.pair .arrow { color: var(--tile); font-family: "JBM"; font-size: 64px; }
+.pair .to { color: var(--ink); }
+.pair .to b { color: var(--brand); background: var(--hl); border-radius: 12px; padding: 0 10px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.grid .card { padding: 34px 36px; }
+.grid .pair { font-size: 52px; }
+.ex { font-size: 64px; font-weight: 700; direction: ltr; text-align: left; }
+.ex small { display: block; direction: rtl; text-align: right; font-size: 44px; color: var(--muted); font-weight: 500; margin-top: 10px; }
+.row { display: flex; align-items: center; gap: 28px; font-size: 66px; font-weight: 700; }
+.row .mark { font-size: 70px; }
+.row .en { white-space: nowrap; }
+.row.bad { color: var(--bad); }
+.row.bad .en { position: relative; }
+.strike { position: absolute; left: -6px; top: 52%; height: 8px; background: var(--bad); border-radius: 4px; width: 0; }
+.row.ok { color: var(--ok); }
+.pill { display: inline-block; font-size: 46px; font-weight: 700; padding: 16px 32px; border-radius: 999px; background: var(--ink); color: #fff; }
+.pill.blue { background: var(--brand); }
+.formula { font-size: 60px; font-weight: 900; text-align: center; background: var(--ink); color: #fff; border-radius: 32px; padding: 32px; }
+.formula .en { color: var(--tile); }
+
+/* chat */
+.chat { display: flex; flex-direction: column; gap: 30px; direction: ltr; }
+.bub { max-width: 820px; font-size: 54px; line-height: 1.35; font-weight: 500; padding: 30px 40px; border-radius: 40px; }
+.bub.A { align-self: flex-start; background: #fff; border: 4px solid var(--line); border-bottom-left-radius: 10px; }
+.bub.B { align-self: flex-end; background: var(--brand); color: #fff; border-bottom-right-radius: 10px; }
+.bub .who { display: block; font-family: "JBM"; font-size: 30px; opacity: .6; margin-bottom: 6px; }
+.bub b { font-weight: 900; }
+.bub.A b { color: var(--brand); background: var(--hl); border-radius: 10px; padding: 0 8px; }
+.bub.B b { color: var(--ink); background: var(--hl); border-radius: 10px; padding: 0 8px; }
+.listen { display: flex; align-items: center; gap: 20px; font-size: 46px; font-weight: 700; color: var(--brand); }
+.wave { display: flex; gap: 8px; align-items: center; height: 60px; direction: ltr; }
+.wave i { width: 10px; border-radius: 5px; background: var(--tile); height: 20px; }
+
+.cover { width: 400px; border-radius: 20px; box-shadow: 0 30px 70px rgba(10,37,64,.25); border: 3px solid var(--line); align-self: center; }
+.facts { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+.facts span { font-size: 42px; font-weight: 700; background: #fff; border: 3px solid var(--line); border-radius: 999px; padding: 12px 30px; }
+.cta { text-align: center; }
+.price { font-size: 150px; font-weight: 900; color: var(--brand); line-height: 1; }
+.price small { font-size: 64px; }
+.bio { font-size: 72px; font-weight: 900; background: var(--tile); color: var(--ink); border-radius: 40px; padding: 30px 40px; text-align: center; }
+.center { text-align: center; }
+</style>
+</head>
+<body>
+<div class="brand"><img src="balbal-mark.svg" alt=""><span>بلبل</span><span class="lat">Balbal</span></div>
+<div class="tag">Past simple</div>
+
+<!-- 1. Hook 0–4.6 -->
+<div class="scene" data-in="0" data-out="4.6">
+  <div class="h1 a" data-in="0.15" data-fx="up">رحت 🚗<br>أكلت 🍽️<br>شفت 👀</div>
+  <div class="h2 a" data-in="1.3" data-fx="up">كيف تقولها <span class="hl" data-in="2.0">بالإنجليزي</span>؟</div>
+  <div class="a" data-in="2.4" data-fx="pop"><span class="pill blue">⏱️ الماضي البسيط في دقيقة</span></div>
+</div>
+
+<!-- 2. +ed 4.6–13.4 -->
+<div class="scene" data-in="4.6" data-out="13.4">
+  <div class="eyebrow a" data-in="4.8" data-fx="up">RULE 1</div>
+  <div class="h2 a" data-in="4.9" data-fx="up">أغلب الأفعال تضيف لها <span class="mono hl" data-in="5.6">ed</span> وخلاص ✨</div>
+  <div class="card a" data-in="6.2" data-fx="right"><div class="pair"><span class="from">watch</span><span class="arrow">→</span><span class="to">watch<b>ed</b></span></div></div>
+  <div class="card a" data-in="6.9" data-fx="right"><div class="pair"><span class="from">stay</span><span class="arrow">→</span><span class="to">stay<b>ed</b></span></div></div>
+  <div class="card a" data-in="7.6" data-fx="right"><div class="pair"><span class="from">play</span><span class="arrow">→</span><span class="to">play<b>ed</b></span></div></div>
+  <div class="ex a" data-in="9.2" data-fx="up">I <span class="en hl" data-in="9.8">watched</span> the match. ⚽<small>شفت المباراة.</small></div>
+</div>
+
+<!-- 3. irregular 13.4–23.4 -->
+<div class="scene" data-in="13.4" data-out="23.4">
+  <div class="eyebrow a" data-in="13.6" data-fx="up">RULE 2</div>
+  <div class="h2 a" data-in="13.7" data-fx="up">بس فيه أفعال <span class="hl" data-in="14.4">شاذة</span> تتغيّر كلها 🧠</div>
+  <div class="grid">
+    <div class="card a" data-in="15.0" data-fx="pop"><div class="pair"><span class="from">go</span><span class="arrow">→</span><span class="to"><b>went</b></span></div></div>
+    <div class="card a" data-in="15.5" data-fx="pop"><div class="pair"><span class="from">eat</span><span class="arrow">→</span><span class="to"><b>ate</b></span></div></div>
+    <div class="card a" data-in="16.0" data-fx="pop"><div class="pair"><span class="from">have</span><span class="arrow">→</span><span class="to"><b>had</b></span></div></div>
+    <div class="card a" data-in="16.5" data-fx="pop"><div class="pair"><span class="from">buy</span><span class="arrow">→</span><span class="to"><b>bought</b></span></div></div>
+  </div>
+  <div class="row bad a" data-in="18.2" data-fx="up"><span class="mark">❌</span><span class="en">We goed to Taif.<i class="strike" data-in="19.0"></i></span></div>
+  <div class="row ok a" data-in="19.8" data-fx="up"><span class="mark">✅</span><span class="en">We <span class="hl" data-in="20.4">went</span> to Taif.</span></div>
+</div>
+
+<!-- 4. negative / question 23.4–32.2 -->
+<div class="scene" data-in="23.4" data-out="32.2">
+  <div class="eyebrow a" data-in="23.6" data-fx="up">RULE 3</div>
+  <div class="h2 a" data-in="23.7" data-fx="up">النفي؟ حط <span class="mono hl" data-in="24.4">didn't</span> ورجّع الفعل لأصله</div>
+  <div class="formula a" data-in="25.0" data-fx="pop"><span class="en">didn't + go</span>&nbsp; = &nbsp;ما رحت</div>
+  <div class="row ok a" data-in="26.0" data-fx="up"><span class="mark">✅</span><span class="en">I didn't <span class="hl" data-in="26.6">go</span> out.</span></div>
+  <div class="row bad a" data-in="26.9" data-fx="up"><span class="mark">❌</span><span class="en">I didn't went out.<i class="strike" data-in="27.6"></i></span></div>
+  <div class="h2 a" data-in="28.6" data-fx="up" style="font-size:66px">والسؤال تبدأه بـ <span class="mono hl" data-in="29.1">Did</span></div>
+  <div class="row a" data-in="29.5" data-fx="pop"><span class="mark">❓</span><span class="en"><span style="color:var(--brand)">Did</span> you go out?</span></div>
+</div>
+
+<!-- 5. from the book 32.2–44.2 (audio starts 32.5) -->
+<div class="scene" data-in="32.2" data-out="44.2" style="gap:34px">
+  <div class="eyebrow a" data-in="32.3" data-fx="up">BOOK 1 · UNIT 12</div>
+  <div class="h2 a" data-in="32.4" data-fx="up" style="font-size:72px">📖 من كتاب بلبل 1، اسمع:</div>
+  <div class="chat">
+    <div class="bub A a" data-in="32.75" data-fx="left"><span class="who">A</span>How was your weekend?</div>
+    <div class="bub B a" data-in="34.4" data-fx="right"><span class="who">B</span>Amazing! We <b>went</b> camping in the desert. 🏕️</div>
+    <div class="bub A a" data-in="37.65" data-fx="left"><span class="who">A</span>Really? What <b>did</b> you <b>do</b> there?</div>
+    <div class="bub B a" data-in="39.8" data-fx="right"><span class="who">B</span>We <b>had</b> a barbecue and <b>watched</b> the sunset. 🌅</div>
+  </div>
+  <div class="listen a" data-in="33.2" data-fx="up"><span class="wave" id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>🎧 امسح الـ QR في الكتاب وتسمعها</div>
+</div>
+
+<!-- 6. CTA 44.2–52 -->
+<div class="scene" data-in="44.2" data-out="99" style="gap:40px">
+  <img class="cover a" src="cover-hi-01.png" data-in="44.3" data-fx="pop" alt="">
+  <div class="h2 center a" data-in="45.0" data-fx="up" style="font-size:74px">كتاب بلبل 1 · خطواتك الأولى</div>
+  <div class="facts a" data-in="45.6" data-fx="up"><span>12 وحدة</span><span>480 كلمة بنطقها 🔊</span><span>محادثة في كل وحدة</span></div>
+  <div class="price center a" data-in="46.6" data-fx="pop">24 <small>ريال</small></div>
+  <div class="bio a" data-in="47.6" data-fx="pop">🔗 الرابط في البايو<br><span style="font-size:52px;font-weight:700">أو راسلنا وتوصلك الكتب والكود</span></div>
+</div>
+
+<div class="bar"><i id="bar"></i></div>
+
+<script>
+const T = 52;
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const out3 = (x) => 1 - Math.pow(1 - x, 3);
+const back = (x) => { const c1 = 1.7, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const scenes = [...document.querySelectorAll(".scene")];
+const els = [...document.querySelectorAll(".a")];
+const hls = [...document.querySelectorAll(".hl[data-in]")];
+const strikes = [...document.querySelectorAll(".strike")];
+const types = [...document.querySelectorAll(".type[data-in]")]; types.forEach((e) => (e.dataset.full = e.textContent));
+const ranges = [...document.querySelectorAll("[data-dur]")];
+const waves = [...document.querySelectorAll("#wave i")];
+window.seek = (t) => {
+  for (const s of scenes) {
+    const a = +s.dataset.in, b = +s.dataset.out;
+    const o = clamp((b - t) / 0.35);
+    s.style.display = t >= a && t < b ? "flex" : "none";
+    s.style.opacity = o;
+    s.style.transform = `translateY(${(1 - o) * -40}px)`;
+  }
+  for (const e of els) {
+    const p = clamp((t - +e.dataset.in) / 0.55);
+    const fx = e.dataset.fx;
+    if (fx === "tap") { const q = clamp((t - +e.dataset.in) / 0.6); e.style.opacity = q > 0 && q < 1 ? 1 - q : 0; e.style.transform = `scale(${0.4 + q})`; continue; }
+    let tr = "";
+    if (fx === "up") tr = `translateY(${(1 - out3(p)) * 70}px)`;
+    else if (fx === "pop") tr = `scale(${0.5 + 0.5 * back(p)})`;
+    else if (fx === "right") tr = `translateX(${(1 - out3(p)) * 160}px)`;
+    else if (fx === "left") tr = `translateX(${(1 - out3(p)) * -160}px)`;
+    e.style.opacity = out3(p);
+    e.style.transform = tr;
+  }
+  for (const h of hls) h.style.backgroundSize = `${out3(clamp((t - +h.dataset.in) / 0.5)) * 100}% 46%`;
+  for (const e of types) { const f = e.dataset.full; e.textContent = f.slice(0, Math.round(clamp((t - +e.dataset.in) / (+e.dataset.tdur || 1.2)) * f.length)); }
+  for (const e of ranges) e.classList.toggle("on", t >= +e.dataset.in && t < +e.dataset.in + +e.dataset.dur);
+  for (const s of strikes) s.style.width = `calc(${out3(clamp((t - +s.dataset.in) / 0.45)) * 100}% + 12px)`;
+  const talking = t > 32.6 && t < 43.4;
+  waves.forEach((w, i) => { w.style.height = talking ? `${16 + 40 * Math.abs(Math.sin(t * 9 + i * 1.3))}px` : "16px"; });
+  document.getElementById("bar").style.width = `${clamp(t / T) * 100}%`;
+};
+window.seek(0);
+// one line per row: shrink a row's text until it fits (scenes shown briefly so they can be measured)
+document.fonts.ready.then(() => {
+  for (const s of scenes) s.style.display = "flex";
+  for (const r of document.querySelectorAll(".row, .pair")) {
+    let size = parseFloat(getComputedStyle(r).fontSize);
+    while (r.scrollWidth > r.clientWidth + 1 && size > 36) { size -= 2; r.style.fontSize = size + "px"; }
+  }
+  window.seek(0);
+});
+</script>
+</body>
+</html>
