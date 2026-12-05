@@ -548,20 +548,18 @@ body {
   border-radius: 46px;
   background: linear-gradient(160deg, #24435f, #0b1b2b 40%, #0b1b2b 70%, #1c3a55);
   box-shadow: 0 50px 90px -30px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(191, 232, 251, 0.18), 0 0 140px -30px rgba(76, 195, 245, 0.55);
-  transform: perspective(1400px) rotateY(var(--tilt, -8deg)) rotateX(4deg);
-  transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
-  animation: phone-in 1.2s 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-}
-[dir="rtl"] .phone-frame {
-  --tilt: 8deg;
-}
-.phone-frame:hover {
-  transform: perspective(1400px) rotateY(0) rotateX(0);
+  /* Flat (2D) motion only: phone browsers can draw a <video> mirrored inside a 3D transform. */
+  animation: phone-in 1.2s 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) both, bob 7s 1.4s ease-in-out infinite;
 }
 @keyframes phone-in {
   from {
     opacity: 0;
-    transform: perspective(1400px) rotateY(0) rotateX(18deg) translateY(60px) scale(0.92);
+    transform: translateY(60px) scale(0.92);
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-10px);
   }
 }
 .phone-frame video {
@@ -1027,4 +1025,10 @@ html.reveal-on .reveal:not(.in) {
 html.reveal-on .reveal {
   transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
   transition-delay: var(--d, 0s);
+}
+/* On phones the floating chips would cover the video itself. */
+@media (max-width: 639px) {
+  .float-chip {
+    display: none;
+  }
 }
