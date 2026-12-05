@@ -16,6 +16,7 @@ audio track with ffmpeg. The words decide the timing: each element appears on th
   - `("book", "/books/b2/12.4.mp3", start, end)`: a cut from a book recording in `public/`. Find a word's cut in `content/books/<book>.audio.json` (each line has `start`/`end`).
   - `("pause", 2.1)`: silence, e.g. for a countdown.
   - `scripts/say.py`: the TikTok series «كلمات أغلبنا ينطقها غلط 👀» (`say1`, `say2`, …). Each episode: three words from the books, a countdown, the wrong way struck out, then the right way from the book's own recording, with silent letters greyed, and a «كم وحدة جبتها صح؟» comment call. About 30 s. A new episode is one entry in `EPISODES` (three word dicts, documented in `episode()`) and three new narrator lines: the hook, «وهذي؟» and the closing line are reused from the cache.
+  - Same file, second format «إيديومز: لا تترجمها حرفيًا 😂» (`idioms1`, …): the literal translation struck out, the real meaning, then the book's example sentence with the idiom highlighted. An episode is one entry in `IDIOM_EPISODES`; find idioms in the recordings with a search of `content/books/*.audio.json`.
   - `REELS["brand"]` holds the owner's ad script. `REELS["ad"]` is built from it by `scripts/ad.py`, the premium ad on the homepage.
 - `scripts/build.py`:
   - `jobs [slug…]` lists the voice lines still missing.

@@ -47,12 +47,20 @@ CSS = """<style>
 .recap { display: flex; flex-direction: column; gap: 18px; align-items: center; }
 .recap .chip { font-size: 44px; direction: ltr; }
 .recap .chip .rs { font-family: "JBM"; color: var(--sky); font-size: 40px; }
+.idiom .pic { font-size: 90px; }
+.idiom .word { font-size: 96px; white-space: nowrap; letter-spacing: -1px; }
+.mean-row { display: inline-flex; align-items: center; gap: 22px; padding: 24px 40px; border-radius: 34px; font-size: 58px; font-weight: 900; background: rgba(31,157,90,.2); border: 3px solid #2bd36f; box-shadow: 0 24px 60px rgba(31,157,90,.3); }
+.exbox { margin: 0 70px; padding: 30px 40px; text-align: center; }
+.exbox .s { font-size: 52px; font-weight: 700; direction: ltr; line-height: 1.35; }
+.exbox .hl { padding: 0 2px; }
+.exbox .t { font-size: 40px; color: var(--fog); font-weight: 500; margin-top: 10px; }
+.chip .m { font-size: 40px; color: var(--sky); }
 </style>"""
 
 
 
-def top(i, n=3):
-    return lay(110, 0, f'<div class="series"><span class="chip">{SERIES}</span><span class="n">{i}/{n}</span></div>', 1080)
+def top(i, n=3, series=SERIES):
+    return lay(110, 0, f'<div class="series"><span class="chip">{series}</span><span class="n">{i}/{n}</span></div>', 1080)
 
 
 def card(w, pic, mean, at="0", d=0.0):
@@ -210,3 +218,76 @@ EPISODES = {
 }
 
 SAY = {slug: episode(words) for slug, words in EPISODES.items()}
+
+
+# ---------------------------------------------------------------- idioms: «لا تترجمها حرفيًا 😂»
+IDIOMS = "إيديومز: لا تترجمها حرفيًا 😂"
+IDIOM_HOOK = "ثلاث إيديومز، لا تترجمها حرفيًا! خمّن معناها… الحين!"
+
+
+def idiom_card(w, anim=True):
+    a = ' a" data-c="0" data-fx="pop' if anim else ""
+    return f'<div class="wcard glass idiom{a}"><span class="pic">{w["pic"]}</span><span class="word">{w["en"]}</span></div>'
+
+
+def idiom_scene(i, w):
+    """The literal translation struck out (on «لا»), the real meaning (on «معناها/يعني»), then the book's example."""
+    segs, cl = [("ar", w["line"]), ("pause", 0.05)], 0  # the joke itself is the guessing moment, so no «وهذي؟» pause
+    cb = len(segs)
+    path, a, b = w["cut"]
+    segs.append(("book", path, a, b))
+    y = 0
+    ex = re.sub(re.escape(w["en"]), lambda m: f'<span class="hl" data-c="{cb}" data-d="{w.get("hl_d", 0.4)}">{m.group(0)}</span>', w["ex"], count=1, flags=re.I)
+    parts = [top(i + 1, series=IDIOMS),
+             lay(260, 0, f'<div class="eyebrow">IDIOM {i + 1} · {w["book"]}</div>', 1080),
+             lay(340, 50, idiom_card(w, i > 0), 980)]
+    parts += [
+        lay(700 + y, 0, '<div class="center">' + bad(w["literal"], str(cl), 0.0, w["strike"]) + "</div>", 1080),
+        lay(880 + y, 0, f'<div class="center"><div class="mean-row a" data-c="{cl}" data-d="{w["mean_at"]}" data-fx="pop" data-sfx="ding"><span>✅</span><span>{w["mean"]}</span></div></div>', 1080),
+        lay(1070 + y, 0, f'<div class="exbox glass a" data-c="{cb}" data-fx="up"><div class="s">{ex}</div><div class="t">{w["ex_ar"]}</div></div>', 1080),
+        lay(1340 + y, 0, src("من تسجيلات " + w["label"], str(cb), round(b - a, 2)), 1080),
+    ]
+    return dict(cls="dark", segs=segs, html=CSS + '<div class="cam">\n  ' + "\n  ".join(parts) + "\n</div>" + FILM)
+
+
+def idioms_episode(words):
+    """Three idioms from the books. Each: en, pic, book, label, cut (src, start, end) of the book's example sentence,
+    ex / ex_ar (the example and its Arabic), line (the narrator: «<literal>؟ لا! معناها: …»), literal (on screen, struck
+    at strike seconds), mean (shown at mean_at seconds into the line). The closing voice is reused."""
+    first = words[0]
+    hook = dict(cls="dark", segs=[("ar", IDIOM_HOOK), ("pause", 2.1)], html=CSS + f"""<div class="cam">
+  {top(1, series=IDIOMS)}
+  {lay(330, 0, '<div class="h2 a" data-c="0" data-fx="blur" style="font-size:88px">لا تترجمها <span class="hl" data-c="0" data-d="2.15">حرفيًا</span>!<br>وش معناها؟ 🤔</div>', 1080)}
+  {lay(640, 50, idiom_card(first).replace('data-fx="pop', 'data-d="0.9" data-fx="pop'), 980)}
+  {lay(1000, 0, '<div class="sub a" data-c="0" data-d="3.1" data-fx="up" style="color:#fff;font-weight:900;font-size:58px">🤔 خمّن معناها… الحين!</div>', 1080)}
+  {lay(1160, 350, COUNTDOWN)}
+</div>{FILM}""")
+    chips = "".join(f'<span class="chip a" data-c="0" data-d="{0.3 + 0.2 * i:.1f}" data-fx="right" data-sfx="tap"><span class="en">{w["en"]}</span><span class="m">= {w["short"]}</span></span>'
+                    for i, w in enumerate(words))
+    cta = dict(cls="dark", segs=[("ar", CTA)], html=CSS + f"""<div class="cam">
+  {top(3, series=IDIOMS)}
+  {lay(270, 0, '<div class="h2 a" data-c="0" data-fx="blur">كم وحدة <span class="hl" data-c="0" data-d="0.6">جبتها</span> صح؟</div>', 1080)}
+  {lay(520, 0, '<div class="recap">' + chips + '</div>', 1080)}
+  {lay(960, 0, '<div class="score a" data-c="0" data-d="1.4" data-fx="up"><span>0</span><span>1</span><span>2</span><span class="top">3</span></div>', 1080)}
+  {lay(1150, 0, '<div class="sub a" data-c="0" data-d="1.55" data-fx="up" style="color:#fff;font-weight:900;font-size:60px">اكتب الرقم في التعليقات 👇</div>', 1080)}
+  {lay(1400, 0, '<div class="wordmark a" data-c="0" data-d="2.4" data-fx="pop" data-sfx="pop"><img src="balbal-mark.svg" alt="" style="width:96px;height:96px"><span style="font-size:80px">بُلبُل</span></div>', 1080)}
+  {lay(1570, 0, '<div class="sub a" data-c="0" data-d="2.8" data-fx="up" style="font-family:TSerif;font-size:58px;color:#fff">كل جملة في كتب بلبل <span class="sky">تنطق</span> 🔊</div>', 1080)}
+  {lay(1690, 0, '<div class="sub a" data-c="0" data-d="3.2" data-fx="up" style="font-size:42px">🔗 الرابط في البايو</div>', 1080)}
+</div>{FILM}""")
+    return dict(tag="Balbal", template="brand.html", sfx=True, scenes=[hook] + [idiom_scene(i, w) for i, w in enumerate(words)] + [cta])
+
+
+IDIOM_EPISODES = {
+    "idioms1": [
+        dict(en="out of the blue", pic="⏱️", book="BOOK 4 · UNIT 1", label="كتاب بلبل 4", cut=("/books/b4/1.2.mp3", 56.35, 57.9),
+             ex="The offer came out of the blue.", ex_ar="جاني العرض فجأة.", line="من الأزرق؟ لا! معناها: فجأة، بدون مقدمات.",
+             literal="«من الأزرق» 😂", strike=1.15, mean="فجأة، بدون مقدمات", mean_at=1.9, short="فجأة", hl_d=0.7),
+        dict(en="sleep on it", pic="😴", book="BOOK 5 · UNIT 4", label="كتاب بلبل 5", cut=("/books/b5/4.2.mp3", 172.3, 174.2),
+             ex="Sleep on it and decide tomorrow.", ex_ar="خذ وقتك، وقرّر بكرة.", line="تنام عليها؟ لا! يعني: خذ وقتك، وقرّر بكرة.",
+             literal="«نام عليها» 😴", strike=1.25, mean="خذ وقتك، وقرّر بكرة", mean_at=1.95, short="خذ وقتك", hl_d=0.1),
+        dict(en="food for thought", pic="🧠", book="BOOK 5 · UNIT 5", label="كتاب بلبل 5", cut=("/books/b5/5.2.mp3", 350.0, 352.1),
+             ex="The documentary gave me food for thought.", ex_ar="الوثائقي خلّاني أفكّر.", line="أكل للتفكير؟ لا! يعني: شي يخليك تفكّر.",
+             literal="«أكل للتفكير» 🍔", strike=1.5, mean="شي يخلّيك تفكّر", mean_at=2.2, short="شي يخلّيك تفكّر", hl_d=1.1),
+    ],
+}
+SAY.update({slug: idioms_episode(words) for slug, words in IDIOM_EPISODES.items()})
