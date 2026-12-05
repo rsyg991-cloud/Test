@@ -430,3 +430,4 @@ REELS["ad"] = ad(REELS["brand"])
 
 from say import SAY  # noqa: E402  (TikTok series: words most of us say wrong)
 REELS.update(SAY)
+from rules import RULES; REELS.update(RULES)
