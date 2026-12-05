@@ -427,3 +427,6 @@ REELS["brand"] = dict(tag="balbalbook.vercel.app", sfx=True, scenes=[
 
 from ad import ad  # noqa: E402
 REELS["ad"] = ad(REELS["brand"])
+
+from say import SAY  # noqa: E402  (TikTok series: words most of us say wrong)
+REELS.update(SAY)

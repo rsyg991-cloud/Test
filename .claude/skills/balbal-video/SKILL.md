@@ -13,7 +13,9 @@ audio track with ffmpeg. The words decide the timing: each element appears on th
 - `scripts/spec.py`: the reels. Each scene is a list of **segments** said in order, plus its HTML:
   - `("ar", text)`: the Arabic narrator.
   - `("en", "go | went || eat | ate")`: the books' English voice. `|` is a 0.4 s pause and `||` is 0.8 s, for slow word lists.
-  - `("book", "/books/b2/12.4.mp3", start, end)`: a cut from a book recording in `public/`.
+  - `("book", "/books/b2/12.4.mp3", start, end)`: a cut from a book recording in `public/`. Find a word's cut in `content/books/<book>.audio.json` (each line has `start`/`end`).
+  - `("pause", 2.1)`: silence, e.g. for a countdown.
+  - `scripts/say.py`: the TikTok series «كلمات أغلبنا ينطقها غلط 👀» (`say1`, …). Each episode: three words from the books, a countdown, the wrong way struck out, then the right way from the book's own recording, with silent letters greyed (`sil()`), and a «كم وحدة جبتها صح؟» comment call. About 30 s.
   - `REELS["brand"]` holds the owner's ad script. `REELS["ad"]` is built from it by `scripts/ad.py`, the premium ad on the homepage.
 - `scripts/build.py`:
   - `jobs [slug…]` lists the voice lines still missing.
@@ -55,14 +57,15 @@ sessions. JetBrains Mono comes from `/usr/share/fonts/truetype/jetbrains-mono/`;
 2. **Scenes.** Add the reel to `spec.py`, or to `ad.py` for brand work. In the HTML:
    - `data-c="i"` shows an element when segment *i* of its scene starts; `data-c="i:k"` uses chunk *k* of an English segment.
    - `data-d="1.2"` adds seconds and may be negative.
-   - Effects: `data-fx` (up, pop, blur, left, right, zoom, tap), `data-sfx` (tap, pop, ding; a whoosh plays at every scene change), `data-count`, `data-flip`, `data-draw`, `data-fill`/`data-to`, `data-dur` (toggles `.on`), and `.type` with `data-tdur` (typing).
+   - Effects: `data-fx` (up, pop, blur, left, right, zoom, tap), `data-sfx` (tap, pop, ding, tick, wrong; a whoosh plays at every scene change), `data-count`, `data-flip`, `data-draw`, `data-fill`/`data-to`, `data-dur` (toggles `.on`), and `.type` with `data-tdur` (typing).
 3. **Voices.** Run `$W/artts/bin/python scripts/build.py jobs <slug>`. It writes `$W/cache/jobs-ar.json` and `jobs-en.json`, then use one of:
    - **ElevenLabs** (the owner's choice for the ad). Use the ElevenLabs connector's `creative_generate_speech`:
      - Voice `KfYUTAF49N2CPU3iKuMi` ("Abdulrahman", energetic Najdi ads), model `eleven_v4`, one or two takes per line.
      - Check credits first with `account_get_usage`. The ad cost about 1,250.
      - The free plan allows only a few generations a minute: send at most six calls, then wait a minute.
      - Download each finished take from its `url`. The download host needs the owner's OK the first time.
-     - Convert it into place with `ffmpeg -i take.mp3 -ac 1 -ar 48000 <path from jobs-ar.json>`, then run `qa_ar.py`.
+     - Convert it into place with `ffmpeg -i take.mp3 -ac 1 -ar 48000 <path from jobs-ar.json>`, then run `qa_ar.py`. For TikTok pace add `-af atempo=1.1` and divide that line's `data-d` values by 1.1.
+     - Short lines cost little: episode 1 of the TikTok series was six lines, 160 credits.
    - **Free (VoxCPM2):** `HF_TOKEN=proxy-injected OMP_NUM_THREADS=4 $W/artts/bin/python voice_ar.py $W/cache/jobs-ar.json`. Takes about 30 s a line. `PASS=0.97` makes the check stricter.
    - **English:** `$W/ptts/bin/python voice_en.py $W/cache/jobs-en.json`. Respell words the voice gets wrong in `say()`, e.g. ate→eight.
 4. **Sync.** Run `words.py <slug>`, or use the `words` timings ElevenLabs returns. Move each `data-d` so the visual lands on its word.

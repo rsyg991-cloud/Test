@@ -121,7 +121,9 @@ def _tone(freqs, dur, decay, db):
 SFX = {"whoosh": _whoosh,
        "tap": lambda: _tone([1800], 0.06, 0.015, -24),
        "pop": lambda: _tone([660, 990], 0.18, 0.05, -26),
-       "ding": lambda: _tone([1047, 1568], 0.7, 0.18, -22)}
+       "ding": lambda: _tone([1047, 1568], 0.7, 0.18, -22),
+       "tick": lambda: _tone([1250, 2500], 0.09, 0.02, -19),
+       "wrong": lambda: _tone([196, 208], 0.35, 0.12, -22)}
 
 def music(n, voice):
     """A soft bed: warm four-chord pad with a gentle plucked pulse, ducked under the voice, faded at both ends."""
@@ -155,7 +157,7 @@ def music(n, voice):
     return (pad * duck * fade * 10 ** (-27 / 20)).astype(np.float32)
 
 
-GAP = {("ar", "en"): 0.3, ("en", "ar"): 0.4, ("ar", "ar"): 0.3, ("en", "en"): 0.3, ("ar", "book"): 0.45, ("book", "ar"): 0.5}
+GAP = {("ar", "pause"): 0.15, ("pause", "ar"): 0.15, ("pause", "book"): 0.0, ("book", "pause"): 0.0, ("ar", "en"): 0.3, ("en", "ar"): 0.4, ("ar", "ar"): 0.3, ("en", "en"): 0.3, ("ar", "book"): 0.45, ("book", "ar"): 0.5}
 
 
 def make(slug):
@@ -170,7 +172,9 @@ def make(slug):
             if j and prev:
                 t += GAP.get((prev, kind), 0.3)
             subs = [0.0]
-            if kind == "book":
+            if kind == "pause":  # silence, e.g. a countdown: ("pause", seconds)
+                a = np.zeros(int(s[1] * SR), np.float32)
+            elif kind == "book":
                 a = level(load(PUBLIC / s[1].lstrip("/"), s[2], s[3]), -21)
             elif kind == "en":
                 parts, subs = [], []
