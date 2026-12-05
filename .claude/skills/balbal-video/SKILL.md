@@ -15,7 +15,7 @@ audio track with ffmpeg. The words decide the timing: each element appears on th
   - `("en", "go | went || eat | ate")`: the books' English voice. `|` is a 0.4 s pause and `||` is 0.8 s, for slow word lists.
   - `("book", "/books/b2/12.4.mp3", start, end)`: a cut from a book recording in `public/`. Find a word's cut in `content/books/<book>.audio.json` (each line has `start`/`end`).
   - `("pause", 2.1)`: silence, e.g. for a countdown.
-  - `scripts/say.py`: the TikTok series «كلمات أغلبنا ينطقها غلط 👀» (`say1`, …). Each episode: three words from the books, a countdown, the wrong way struck out, then the right way from the book's own recording, with silent letters greyed (`sil()`), and a «كم وحدة جبتها صح؟» comment call. About 30 s.
+  - `scripts/say.py`: the TikTok series «كلمات أغلبنا ينطقها غلط 👀» (`say1`, `say2`, …). Each episode: three words from the books, a countdown, the wrong way struck out, then the right way from the book's own recording, with silent letters greyed, and a «كم وحدة جبتها صح؟» comment call. About 30 s. A new episode is one entry in `EPISODES` (three word dicts, documented in `episode()`) and three new narrator lines: the hook, «وهذي؟» and the closing line are reused from the cache.
   - `REELS["brand"]` holds the owner's ad script. `REELS["ad"]` is built from it by `scripts/ad.py`, the premium ad on the homepage.
 - `scripts/build.py`:
   - `jobs [slug…]` lists the voice lines still missing.
