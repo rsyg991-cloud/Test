@@ -92,7 +92,7 @@ def episode1():
     s2 = f"""{CSS}<div class="cam">
   {top(1)}
   {lay(260, 0, '<div class="eyebrow">WORD 1 · BOOK A0 · UNIT 14</div>', 1080)}
-  {lay(340, 140, '<div class="wcard glass" style="width:980px;margin-left:-90px"><span class="pic">📅</span><span class="word">' + wed + '</span><span class="mean">الأربعاء</span></div>', 800)}
+  {lay(340, 50, '<div class="wcard glass"><span class="pic">📅</span><span class="word">' + wed + '</span><span class="mean">الأربعاء</span></div>', 980)}
   {lay(820, 0, '<div class="center">' + bad("ويد-نِس-داي", "0", 0.0, 1.3) + '</div>', 1080)}
   {lay(1020, 0, '<div class="center">' + good("<b>WENZ</b>-day", "«وِنْزْ-دَي»", "2") + '</div>', 1080)}
   {lay(1230, 0, '<div class="sub a" data-c="2" data-d="0.5" data-fx="up">الـ <span class="en sky" style="font-weight:900">d</span> والـ <span class="en sky" style="font-weight:900">e</span> الأولى ما تنطق 🤫</div>', 1080)}
