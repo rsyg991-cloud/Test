@@ -17,6 +17,8 @@ audio track with ffmpeg. The words decide the timing: each element appears on th
   - `("pause", 2.1)`: silence, e.g. for a countdown.
   - `scripts/say.py`: the TikTok series «كلمات أغلبنا ينطقها غلط 👀» (`say1`, `say2`, …). Each episode: three words from the books, a countdown, the wrong way struck out, then the right way from the book's own recording, with silent letters greyed, and a «كم وحدة جبتها صح؟» comment call. About 30 s. A new episode is one entry in `EPISODES` (three word dicts, documented in `episode()`) and three new narrator lines: the hook, «وهذي؟» and the closing line are reused from the cache.
   - Same file, second format «إيديومز: لا تترجمها حرفيًا 😂» (`idioms1`, …): the literal translation struck out, the real meaning, then the book's example sentence with the idiom highlighted. An episode is one entry in `IDIOM_EPISODES`; find idioms in the recordings with a search of `content/books/*.audio.json`.
+  - Third format «لا تقولها كذا! 🚫» (`mistakes1`, …): three sentences Arabic speakers get wrong ("I am agree"), struck on the narrator's reason, then the right sentence in the book's voice, and «كم وحدة كنت تقولها؟». An episode is one entry in `MISTAKE_EPISODES`; the first item also carries the hook timings (`hook_hl`, `hook_card`, `hook_think`) and the last the closing ones (`cta_hl`, `cta_sub`).
+  - If Whisper keeps mishearing one word across retakes (it heard «غلط» as «رلط» after «كويو»), splice that word from another take of the same voice instead of paying for more retakes.
   - `REELS["brand"]` holds the owner's ad script. `REELS["ad"]` is built from it by `scripts/ad.py`, the premium ad on the homepage.
 - `scripts/build.py`:
   - `jobs [slug…]` lists the voice lines still missing.

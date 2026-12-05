@@ -151,7 +151,7 @@ def word_scene(i, w):
         y += 120
     if w.get("note"):
         parts.append(lay(1230 + y, 0, f'<div class="sub a" data-c="{cb}" data-d="0.5" data-fx="up">{w["note"]}</div>', 1080))
-    parts.append(lay(min(1420 + y, 1500), 0, src("من تسجيلات " + w["label"], str(cb), round(dur, 2)), 1080))
+    parts.append(lay(1230 + y + 160 if w.get("note") else min(1420 + y, 1500), 0, src("من تسجيلات " + w["label"], str(cb), round(dur, 2)), 1080))
     return dict(cls="dark", segs=segs, html=CSS + '<div class="cam">\n  ' + "\n  ".join(parts) + "\n</div>" + FILM)
 
 
@@ -214,6 +214,32 @@ EPISODES = {
         dict(text="wa[l]k", pic="🚶", mean="يمشي", book="BOOK A0 · UNIT 11", label="كتاب بلبل A0",
              cuts=[("/books/a0/T11.mp3", 33.55, 34.05), ("/books/a0/T11.mp3", 34.85, 35.35)], line="وحتى هذي! اللام فيها ما تنطق:",
              wrong="وولْك", bad_in=0.55, strike=1.95, sil_on_line=True, sil_d=1.25, resp="<b>WAWK</b>", resp_ar="«ووك»", note=f"الـ {en('l')} ساكتة، ونفسها في {en('talk')} 😉"),
+    ],
+    # Episode 3: more silent letters.
+    "say3": [
+        dict(text="[k]nife", pic="🔪", mean="سكين", book="BOOK 1 · UNIT 5", label="كتاب بلبل 1",
+             cuts=[("/books/b1/5.1.mp3", 34.84, 35.63)], line="كْنايف؟ غلط!", wrong="كْنايف", strike=1.0,
+             resp="<b>NIFE</b>", resp_ar="«نايف»", note=f"الـ {en('k')} في أولها ساكتة 🤫"),
+        dict(text="ans[w]er", pic="✍️", mean="إجابة", book="BOOK 1 · UNIT 9", label="كتاب بلبل 1",
+             cuts=[("/books/b1/9.2.mp3", 58.07, 58.82)], line="حرف الدبليو… ما ينطق!", wrong="أنْسْوَر", strike=1.45,
+             sil_on_line=True, sil_d=0.36, resp="<b>AHN</b>-suh", resp_ar="«آنسَر»"),
+        dict(text="[h]onest", pic="🤝", mean="صادق", book="BOOK 2 · UNIT 1", label="كتاب بلبل 2",
+             cuts=[("/books/b2/1.2.mp3", 120.02, 120.75)], line="وهذي تطيّح الأغلبية! الهاء ما تنطق:", wrong="هونِست",
+             bad_in=0.65, strike=2.9, sil_on_line=True, sil_d=2.25, resp="<b>ON</b>-ist", resp_ar="«أونِست»",
+             note=f"ونفسها في {en('hour')} ⏰"),
+    ],
+    # Episode 4: words that trip up even good speakers.
+    "say4": [
+        dict(text="qu[eue]", pic="🧍‍♂️🧍🧍‍♀️", mean="طابور", book="BOOK 1 · UNIT 6", label="كتاب بلبل 1",
+             cuts=[("/books/b1/6.2.mp3", 73.64, 74.37)], line="كويو؟ غلط!", wrong="كويو", strike=1.0,
+             resp="<b>KYOO</b>", resp_ar="«كيو»", note="آخر ثلاث حروف ساكتة 😅"),
+        dict(text="colleag[ue]", pic="👔", mean="زميل", book="BOOK 1 · UNIT 1", label="كتاب بلبل 1",
+             cuts=[("/books/b1/1.2.mp3", 42.13, 42.87)], line="آخرها مو جيم… آخرها قاف!", wrong="كولِيج", strike=1.0,
+             resp="<b>KOL</b>-eeg", resp_ar="«كولِيق»", note=f"والـ {en('ue')} في آخرها ساكتة 🤫"),
+        dict(text="recipe", pic="📝", mean="وصفة", book="BOOK 2 · UNIT 6", label="كتاب بلبل 2",
+             cuts=[("/books/b2/6.1.mp3", 4.71, 5.49)], line="وهذي تطيّح الأغلبية! مو ريسايب، ثلاث مقاطع:", wrong="ريسايب",
+             bad_in=0.7, strike=2.25, resp="<b>RES</b>-uh-pee", resp_ar="«ريسِبي»", syl=["RES", "uh", "pee"],
+             note=f"الـ {en('e')} الأخيرة تنطق «ي» 😮"),
     ],
 }
 
@@ -289,5 +315,102 @@ IDIOM_EPISODES = {
              ex="The documentary gave me food for thought.", ex_ar="الوثائقي خلّاني أفكّر.", line="أكل للتفكير؟ لا! يعني: شي يخليك تفكّر.",
              literal="«أكل للتفكير» 🍔", strike=1.5, mean="شي يخلّيك تفكّر", mean_at=2.2, short="شي يخلّيك تفكّر", hl_d=1.1),
     ],
+    "idioms2": [
+        dict(en="from scratch", pic="👩‍🍳", book="BOOK 3 · UNIT 8", label="كتاب بلبل 3", cut=("/books/b3/8.2.mp3", 43.11, 45.29),
+             ex="My mother cooks everything from scratch.", ex_ar="أمي تطبخ كل شي من الصفر.", line="من الخدش؟ لا! معناها: من الصفر.",
+             literal="«من الخدش» 😂", strike=1.09, mean="من الصفر", mean_at=1.75, short="من الصفر", hl_d=1.2),
+        dict(en="word of mouth", pic="🗣️", book="BOOK 5 · UNIT 7", label="كتاب بلبل 5", cut=("/books/b5/7.2.mp3", 314.48, 316.7),
+             ex="Word of mouth is the best advertising.", ex_ar="كلام الناس أفضل دعاية.", line="كلمة الفم؟ لا! يعني: الناس تتناقل الكلام.",
+             literal="«كلمة الفم» 👄", strike=1.31, mean="الناس تتناقل الكلام", mean_at=2.04, short="كلام الناس", hl_d=0.1),
+        dict(en="make up your mind", pic="🤔", book="BOOK 3 · UNIT 12", label="كتاب بلبل 3", cut=("/books/b3/12.2.mp3", 252.97, 254.58),
+             ex="Please make up your mind!", ex_ar="تكفى قرّر!", line="ركّب عقلك؟ لا! يعني: قرّر!",
+             literal="«ركّب عقلك» 🔧🧠", strike=1.31, mean="قرّر، حدّد رأيك", mean_at=2.04, short="قرّر", hl_d=0.3),
+    ],
 }
 SAY.update({slug: idioms_episode(words) for slug, words in IDIOM_EPISODES.items()})
+
+
+# ---------------------------------------------------------------- «لا تقولها كذا! 🚫»: mistakes most Arabic speakers make
+MISTAKES = "لا تقولها كذا! 🚫"
+MISTAKE_HOOK = "ثلاث جمل تفضحك بالإنجليزي! وش الغلط فيها؟ فكّر… الحين!"
+MISTAKE_CTA = "كم وحدة كنت تقولها؟ اعترف بالتعليقات!"
+
+
+def mistake_card(w, c="0", strike=None, anim=True):
+    a = f' a" data-c="{c}" data-fx="pop' if anim else ""
+    cut = f'<i class="cut" data-c="{c}" data-d="{strike}" data-grow="0.4" data-to="104" data-sfx="wrong"></i>' if strike is not None else ""
+    return (f'<div class="wcard glass mcard{a}"><span class="pic">{w["pic"]}</span>'
+            f'<span class="wrong"><span class="mk">❌</span><span class="en t">{w["wrong"]}{cut}</span></span></div>')
+
+
+def mistake_scene(i, w):
+    """The wrong sentence struck (on «غلط»/the reason), the reason in Arabic, then the right one from the book."""
+    segs = [("ar", w["line"]), ("pause", 0.05)]
+    cb, dur = len(segs), 0.0
+    for k, (path, a, b) in enumerate(w["cuts"]):
+        if k:
+            segs.append(("pause", 0.25)); dur += 0.25
+        segs.append(("book", path, a, b)); dur += b - a
+    parts = [top(i + 1, series=MISTAKES),
+             lay(260, 0, f'<div class="eyebrow">MISTAKE {i + 1} · {w["book"]}</div>', 1080),
+             lay(340, 50, mistake_card(w, "0", w["strike"], anim=i > 0), 980),
+             lay(720, 0, f'<div class="sub a" data-c="0" data-d="{w["why_at"]}" data-fx="up" style="color:#fff;font-weight:900;font-size:54px">{w["why"]}</div>', 1080),
+             lay(880, 50, f'<div class="wcard glass gcard a" data-c="{cb}" data-fx="pop" data-sfx="ding"><span class="right"><span class="mk">✅</span><span class="en">{w["right"]}</span></span><span class="mean">{w["mean"]}</span></div>', 980),
+             lay(1220, 0, src("من تسجيلات " + w["label"], str(cb), round(dur, 2)), 1080)]
+    return dict(cls="dark", segs=segs, html=CSS + MCSS + '<div class="cam">\n  ' + "\n  ".join(parts) + "\n</div>" + FILM)
+
+
+MCSS = """<style>
+.mcard { padding: 40px 40px 46px; gap: 14px; background: linear-gradient(160deg, rgba(255,138,92,.16), rgba(255,138,92,.04)); border-color: rgba(255,138,92,.45); }
+.mcard .wrong { display: flex; align-items: center; gap: 24px; direction: ltr; }
+.mcard .wrong .mk { font-size: 64px; }
+.mcard .wrong .t { position: relative; font-weight: 900; font-size: 96px; color: #ffd2c0; white-space: nowrap; }
+.mcard .cut { right: auto; left: -8px; top: 54%; height: 10px; }
+.gcard { padding: 40px; gap: 14px; background: linear-gradient(160deg, rgba(43,211,111,.2), rgba(31,157,90,.06)); border-color: #2bd36f; box-shadow: 0 24px 60px rgba(31,157,90,.3); }
+.gcard .right { display: flex; align-items: center; gap: 24px; direction: ltr; font-weight: 900; font-size: 84px; white-space: nowrap; }
+.gcard .right .mk { font-size: 60px; }
+.gcard .mean { font-size: 48px; color: #bff3d4; }
+.recap .chip .x { text-decoration: line-through; text-decoration-color: var(--warm); text-decoration-thickness: 4px; color: var(--fog); }
+</style>"""
+
+
+def mistakes_episode(items):
+    """Three sentences. Each: wrong, right (English), mean (Arabic of the right one), pic, why (on screen, at why_at s),
+    line (the narrator), strike (s into the line), book, label, cuts from the book recording."""
+    first = items[0]
+    hook = dict(cls="dark", segs=[("ar", MISTAKE_HOOK), ("pause", 2.1)], html=CSS + MCSS + f"""<div class="cam">
+  {top(1, series=MISTAKES)}
+  {lay(330, 0, f'<div class="h2 a" data-c="0" data-fx="blur" style="font-size:88px">ثلاث جمل <span class="hl" data-c="0" data-d="{first.get("hook_hl", 0.6)}">تفضحك</span><br>بالإنجليزي 😬</div>', 1080)}
+  {lay(640, 50, mistake_card(first).replace('<span class="mk">❌</span>', '<span class="mk">🤔</span>').replace('data-fx="pop', f'data-d="{first.get("hook_card", 1.2)}" data-fx="pop'), 980)}
+  {lay(980, 0, f'<div class="sub a" data-c="0" data-d="{first.get("hook_think", 2.6)}" data-fx="up" style="color:#fff;font-weight:900;font-size:58px">🤔 وش الغلط؟ فكّر… الحين!</div>', 1080)}
+  {lay(1140, 350, COUNTDOWN)}
+</div>{FILM}""")
+    chips = "".join(f'<span class="chip a" data-c="0" data-d="{0.3 + 0.2 * i:.1f}" data-fx="right" data-sfx="tap"><span class="en x">{w["wrong"]}</span><span>→</span><span class="en m">{w["right"]}</span></span>'
+                    for i, w in enumerate(items))
+    cta = dict(cls="dark", segs=[("ar", MISTAKE_CTA)], html=CSS + MCSS + f"""<div class="cam">
+  {top(3, series=MISTAKES)}
+  {lay(270, 0, f'<div class="h2 a" data-c="0" data-fx="blur">كم وحدة <span class="hl" data-c="0" data-d="{items[2].get("cta_hl", 0.4)}">كنت</span> تقولها؟ 😅</div>', 1080)}
+  {lay(520, 0, '<div class="recap">' + chips + '</div>', 1080)}
+  {lay(960, 0, '<div class="score a" data-c="0" data-d="1.2" data-fx="up"><span>0</span><span>1</span><span>2</span><span class="top">3</span></div>', 1080)}
+  {lay(1150, 0, f'<div class="sub a" data-c="0" data-d="{items[2].get("cta_sub", 1.4)}" data-fx="up" style="color:#fff;font-weight:900;font-size:60px">اعترف في التعليقات 👇</div>', 1080)}
+  {lay(1400, 0, '<div class="wordmark a" data-c="0" data-d="2.4" data-fx="pop" data-sfx="pop"><img src="balbal-mark.svg" alt="" style="width:96px;height:96px"><span style="font-size:80px">بُلبُل</span></div>', 1080)}
+  {lay(1570, 0, '<div class="sub a" data-c="0" data-d="2.8" data-fx="up" style="font-family:TSerif;font-size:58px;color:#fff">كل جملة في كتب بلبل <span class="sky">تنطق</span> 🔊</div>', 1080)}
+  {lay(1690, 0, '<div class="sub a" data-c="0" data-d="3.2" data-fx="up" style="font-size:42px">🔗 الرابط في البايو</div>', 1080)}
+</div>{FILM}""")
+    return dict(tag="Balbal", template="brand.html", sfx=True, scenes=[hook] + [mistake_scene(i, w) for i, w in enumerate(items)] + [cta])
+
+
+MISTAKE_EPISODES = {
+    "mistakes1": [
+        dict(wrong="Open the light", right="Turn on the light", mean="شغّل النور", pic="💡", why="النور ما «ينفتح» 😅", why_at=0.4,
+             line="النور ما ينفتح! الصح:", strike=0.73, hook_hl=0.8, hook_card=1.45, hook_think=2.4, book="BOOK A0 · UNIT 7", label="كتاب بلبل A0",
+             cuts=[("/books/a0/T7.mp3", 51.8, 52.9)]),
+        dict(wrong="I am agree", right="I agree with you.", mean="أنا معك، موافقك", pic="🤝", why="agree فعل… ما يحتاج am", why_at=0.0,
+             line="أقري فعل، ما يحتاج آم! الصح:", strike=1.1, book="BOOK 3 · UNIT 7", label="كتاب بلبل 3",
+             cuts=[("/books/b3/7.1.mp3", 68.83, 69.85)]),
+        dict(wrong="I'm boring", right="I'm bored", mean="أنا طفشان", pic="🥱", why="معناها: «أنا شخص ممل»! 😂", why_at=3.2,
+             line="وهذي أخطر وحدة! آيم بورينق، معناها: أنا شخص ممل! الصح:", strike=2.25, cta_hl=0.55, cta_sub=1.6, book="BOOK A0 · UNIT 17", label="كتاب بلبل A0",
+             cuts=[("/books/a0/T17.mp3", 26.78, 27.25), ("/books/a0/T17.mp3", 28.0, 28.45)]),
+    ],
+}
+SAY.update({slug: mistakes_episode(items) for slug, items in MISTAKE_EPISODES.items()})
