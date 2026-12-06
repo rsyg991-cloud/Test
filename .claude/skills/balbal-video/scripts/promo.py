@@ -1,8 +1,11 @@
 """Promo «مو لازم تبتعث»: Balbal's offer in the notebook style (white lined paper, pale-blue bubbles, a caption box
 under every line, one full-bleed sky scene with the bird). Short scenes, one narrator line each.
 
-Only real features and prices (content/site.json). data-d values are seconds into the scene's narrator line
-(takes sped 1.1x: ElevenLabs word start / 1.1)."""
+Only real features and prices (content/site.json). data-d values are seconds into the scene's narrator line.
+
+Voice: ElevenLabs "Mansour" (5HAezIQAaoSgJypcI0NP), the closest match to the notebook-style reference video,
+eleven_v4, not sped up (TEMPO=1.0), so word starts go into T as ElevenLabs gives them. Normal lines are plain;
+the high points (جاك بلبل, the prices, the order line) start with the [excited] tag, as the reference rises there."""
 import random
 
 from ad import WA_ICON, lay, qr, sbar
@@ -104,16 +107,16 @@ L = dict(
     order="اطلبه الحين من الواتساب… الرابط في البايو!",
 )
 
-# Word starts inside each narrator line (seconds after the 1.1x speed-up); set from the ElevenLabs timings.
+# Word starts inside each narrator line, from the ElevenLabs timings.
 T = dict(
-    hook=dict(q=[0.0, 0.22, 0.62], no=1.75, travel=2.1, travel_x=2.75, inst=3.45, money=4.07, inst_x=4.6),
-    home=dict(w=[0.0, 0.36, 0.95], meal=1.93),
-    jak=dict(mark=0.0, name=1.31),
-    books=dict(eight=0.0, zero=1.31, ielts=2.4),
-    scan=dict(scan=0.0, hear=1.45),
-    code=dict(w=[0.0, 0.4, 0.62], code=0.87, site=1.38, cards=2.8, practice=3.42, recs=4.69),
-    price=dict(one=0.58, three=2.51, was=4.3),
-    order=dict(wa=0.84, bio=1.75),
+    hook=dict(q=[0.0, 0.24, 0.68], no=1.92, travel=2.35, travel_x=3.0, inst=3.6, money=4.3, inst_x=4.9),
+    home=dict(w=[0.0, 0.48, 1.04], meal=2.16),
+    jak=dict(mark=0.0, name=1.28),
+    books=dict(eight=0.0, zero=1.44, ielts=2.72),
+    scan=dict(scan=0.0, hear=1.6),
+    code=dict(w=[0.0, 0.44, 0.68], code=0.96, site=1.52, cards=3.0, practice=3.76, recs=5.16),
+    price=dict(one=0.76, three=2.48, was=4.1),
+    order=dict(wa=0.84, bio=1.68),
 )
 TAP = ' data-sfx="tap"'
 LEVELS = ["A0", "A1", "A2", "B1", "B1+", "B2", "C1", "IELTS"]
