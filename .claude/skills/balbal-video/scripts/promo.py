@@ -5,7 +5,7 @@ Only real features and prices (content/site.json). data-d values are seconds int
 
 Voice: ElevenLabs "Mansour" (5HAezIQAaoSgJypcI0NP), the closest match to the notebook-style reference video,
 eleven_v4, not sped up (TEMPO=1.0), so word starts go into T as ElevenLabs gives them. Normal lines are plain;
-the high points (جاك بلبل, the prices, the order line) start with the [excited] tag, as the reference rises there."""
+the hook, the prices and the order line start with the [excited] tag (the owner's pick; «جاك بلبل» stays plain)."""
 import random
 
 from ad import WA_ICON, lay, qr, sbar
@@ -109,9 +109,9 @@ L = dict(
 
 # Word starts inside each narrator line, from the ElevenLabs timings.
 T = dict(
-    hook=dict(q=[0.0, 0.24, 0.68], no=1.92, travel=2.35, travel_x=3.0, inst=3.6, money=4.3, inst_x=4.9),
+    hook=dict(q=[0.1, 0.32, 0.72], no=1.92, travel=2.35, travel_x=3.0, inst=3.6, money=4.3, inst_x=4.9),
     home=dict(w=[0.0, 0.48, 1.04], meal=2.16),
-    jak=dict(mark=0.0, name=1.28),
+    jak=dict(mark=0.0, name=1.56),
     books=dict(eight=0.0, zero=1.44, ielts=2.72),
     scan=dict(scan=0.0, hear=1.6),
     code=dict(w=[0.0, 0.44, 0.68], code=0.96, site=1.52, cards=3.0, practice=3.76, recs=5.16),
