@@ -1,6 +1,10 @@
+import type { Metadata } from "next";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { Logo } from "@/components/ui";
 import { getT } from "@/lib/i18n/server";
+
+/** Private and account pages stay out of search results; their links can still be followed. */
+export const metadata: Metadata = { robots: { index: false, follow: true } };
 
 export default async function AuthLayout({ children }: { children: React.ReactNode }) {
   const { t, rich } = await getT();

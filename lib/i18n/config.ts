@@ -7,9 +7,12 @@ export const LOCALE_COOKIE = "balbal_lang";
 export const isLocale = (v: unknown): v is Locale => v === "en" || v === "ar";
 export const dirOf = (l: Locale) => (l === "ar" ? "rtl" : "ltr");
 
-/** First-visit language from an Accept-Language header: Arabic if Arabic is preferred, else English. */
+/**
+ * First-visit language from an Accept-Language header: Arabic if Arabic is preferred, else English.
+ * No header at all means Arabic: search engine crawlers send none, and Balbal is found in Arabic.
+ */
 export function localeFromAcceptLanguage(header: string | null | undefined): Locale {
-  if (!header) return DEFAULT_LOCALE;
+  if (!header) return "ar";
   const ranked = header
     .split(",")
     .map((part) => {

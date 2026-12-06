@@ -5,6 +5,7 @@ import localFont from "next/font/local";
 import { dirOf } from "@/lib/i18n/config";
 import { I18nProvider } from "@/lib/i18n/client";
 import { getT, MESSAGES } from "@/lib/i18n/server";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 // Thmanyah (font.thmanyah.com): free for personal and commercial use, including website interfaces.
@@ -28,14 +29,24 @@ const thmanyahDisplay = localFont({
 });
 const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap", weight: ["500", "700"] });
 
-const siteHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
-
 export async function generateMetadata(): Promise<Metadata> {
-  const { t } = await getT();
+  const { t, locale } = await getT();
+  const name = locale === "ar" ? "بلبل" : "Balbal";
   return {
-    metadataBase: new URL(siteHost ? `https://${siteHost}` : "http://localhost:3000"),
+    metadataBase: new URL(SITE_URL),
     title: { default: t("meta.title"), template: t("meta.template") },
     description: t("meta.description"),
+    applicationName: name,
+    openGraph: {
+      type: "website",
+      siteName: name,
+      locale: locale === "ar" ? "ar_SA" : "en_US",
+      title: t("meta.title"),
+      description: t("meta.description"),
+    },
+    twitter: { card: "summary_large_image", title: t("meta.title"), description: t("meta.description") },
+    formatDetection: { telephone: false },
+    verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
   };
 }
 

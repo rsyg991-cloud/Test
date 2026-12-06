@@ -6,8 +6,11 @@ import { CountUp, HeroVideo, RevealRoot } from "@/components/landing/Motion";
 import { Logo } from "@/components/ui";
 import { BOOK_CONTENT, BOOK_SLUGS, LIVE_BOOKS } from "@/content/books";
 import { getCurrentUser } from "@/lib/auth";
-import { PRICES, WHATSAPP_DISPLAY, buyLink } from "@/lib/buy";
+import { PRICES, WHATSAPP_DISPLAY, WHATSAPP_INTL, buyLink } from "@/lib/buy";
+import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
 import { getT } from "@/lib/i18n/server";
+import { SITE_URL, absolute, openGraph } from "@/lib/site";
 
 const STEPS = ["buy", "account", "code"] as const;
 
@@ -20,6 +23,11 @@ const FLIP = word("castle");
 const QUIZ = [word("guide"), HEAR, word("local")];
 const DIALOG = (B2.units.find((u) => u.dialog?.some((l) => l.en.includes("Nawaf")))?.dialog ?? []).slice(0, 3);
 
+export async function generateMetadata(): Promise<Metadata> {
+  const { t, locale } = await getT();
+  return { alternates: { canonical: "/" }, openGraph: openGraph({ locale, url: "/", title: t("meta.title"), description: t("meta.description") }) };
+}
+
 export default async function Home() {
   const user = await getCurrentUser();
   const { t, rich, locale, number } = await getT();
@@ -30,6 +38,41 @@ export default async function Home() {
 
   return (
     <div className="overflow-x-clip">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#org`,
+              name: "Balbal",
+              alternateName: "بلبل",
+              url: SITE_URL,
+              logo: absolute("/icon.svg"),
+              contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: `+${WHATSAPP_INTL}`, availableLanguage: ["ar", "en"] },
+            },
+            { "@type": "WebSite", "@id": `${SITE_URL}/#site`, name: "بلبل", alternateName: "Balbal", url: SITE_URL, inLanguage: ["ar", "en"], publisher: { "@id": `${SITE_URL}/#org` } },
+            {
+              "@type": "ItemList",
+              name: t("meta.title"),
+              itemListElement: BOOK_SLUGS.map((slug, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                item: {
+                  "@type": "Book",
+                  name: `${BOOK_CONTENT[slug].book.titleAr} — ${BOOK_CONTENT[slug].book.title}`,
+                  inLanguage: ["en", "ar"],
+                  educationalLevel: BOOK_CONTENT[slug].book.level,
+                  image: absolute(`/media/covers/${slug}.webp`),
+                  url: absolute(`/buy?book=${slug}`),
+                  publisher: { "@id": `${SITE_URL}/#org` },
+                  offers: { "@type": "Offer", price: PRICES.level, priceCurrency: "SAR", availability: "https://schema.org/InStock", url: absolute(`/buy?book=${slug}`) },
+                },
+              })),
+            },
+          ],
+        }}
+      />
       <RevealRoot />
 
       {/* ───── Hero: the night-sky scene with the brand video ───── */}
@@ -46,6 +89,9 @@ export default async function Home() {
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
             <Logo />
             <nav className="flex items-center gap-2 sm:gap-3">
+              <Link href="/learn" className="hidden px-2 text-sm font-bold sm:inline">
+                {t("learn.nav")}
+              </Link>
               <LanguageSwitch />
               {user ? (
                 <Link href="/library" className="btn btn-glow px-4">
@@ -260,7 +306,7 @@ export default async function Home() {
       </section>
 
       {/* ───── Eight books ───── */}
-      <section className="border-y py-24" style={{ borderColor: "var(--line)", background: "var(--surface)" }}>
+      <section id="books" className="border-y py-24" style={{ borderColor: "var(--line)", background: "var(--surface)" }}>
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="reveal max-w-2xl">
             <h2 className="font-display text-4xl sm:text-5xl">{rich("landing.booksTitle")}</h2>
@@ -375,6 +421,9 @@ export default async function Home() {
         <footer className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 border-t px-4 py-8 text-sm sm:px-6" style={{ color: "var(--muted)", borderColor: "var(--line)" }}>
           <Logo small />
           <span>{t("landing.footer")}</span>
+          <Link href="/learn" className="font-bold" style={{ color: "var(--brand)" }}>
+            {t("learn.nav")}
+          </Link>
           <a href={buyAny} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-bold" style={{ color: "var(--brand)" }}>
             <Icon name="chat" size={16} /> {t("landing.contact")} <span className="num" dir="ltr">{WHATSAPP_DISPLAY}</span>
           </a>

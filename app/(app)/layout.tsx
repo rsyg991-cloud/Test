@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { logout } from "@/app/actions/auth";
 import { Icon } from "@/components/icons";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
@@ -8,6 +9,9 @@ import { prisma } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 
 /** The learner's side of the site: their books, flashcards and the code activation. */
+/** Private and account pages stay out of search results; their links can still be followed. */
+export const metadata: Metadata = { robots: { index: false, follow: true } };
+
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const user = await requireUser();
   const { t } = await getT();

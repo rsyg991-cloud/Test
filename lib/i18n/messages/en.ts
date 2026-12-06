@@ -6,10 +6,10 @@
  */
 export const en = {
   meta: {
-    title: "Balbal — English books that talk",
+    title: "Balbal | Learn English from zero to IELTS, in Arabic, with audio",
     template: "%s · Balbal",
     description:
-      "Eight English workbooks for Arabic speakers, from zero to C1 and IELTS. Every book comes with a code that opens its pages on the site: hear every word, review with flashcards and practise.",
+      "Learn English from zero, explained in Arabic: eight workbooks from A0 to C1 and IELTS. Every book's code opens its pages on the site: hear every word, the recordings, flashcards and practice. Try free lessons.",
     login: "Log in",
     register: "Create your account",
     library: "My books",
@@ -71,6 +71,39 @@ export const en = {
     invalid: "Invalid details.",
     emailTaken: "An account with this email already exists. Try logging in.",
     badLogin: "Mobile number or password is incorrect.",
+  },
+  learn: {
+    nav: "Free lessons",
+    home: "Home",
+    hubEyebrow: "Free lessons",
+    hubTitle: "Learn English <hl>in Arabic</hl>, with audio",
+    hubMetaTitle: "Free English lessons in Arabic, with audio",
+    hubDescription:
+      "Free lessons for learning English from zero: the alphabet and its sounds, beginner words with audio, daily conversation, grammar, A1 and A2, IELTS, and a quick level test.",
+    hubIntro:
+      "Pages taken from the Balbal books themselves: the words, sentences and recordings in the books, to hear and practise here without an account.",
+    read: "Read the lesson",
+    related: "Keep learning",
+    faq: "Common questions",
+    onlyArabic: "This lesson is written in Arabic.",
+    updated: "Last updated: {date}",
+    ctaTitle: "The full book for this level",
+    ctaBody: "{title}: {units} units and {words} words, and the book's code opens all its recordings, flashcards and practice here.",
+    ctaBuy: "Order the book",
+    ctaAll: "See all the books",
+    listen: "Listen: {text}",
+    test: {
+      start: "Start the test",
+      intro: "{n} levels, four words each. Pick each word's meaning. The test stops when a level gets hard.",
+      level: "Level {level}",
+      question: "Word {n} of {total}",
+      result: "Your estimated level",
+      resultBody: "You knew {score} of {total} words. We suggest you start with: {book}.",
+      resultZero: "Start from zero with confidence: {book}.",
+      note: "A quick estimate from the books' words, not an official test.",
+      again: "Take it again",
+      seeBook: "See the book",
+    },
   },
   notFound: {
     title: "Off the page",

@@ -93,7 +93,7 @@ describe("first-visit language", () => {
     expect(localeFromAcceptLanguage("en-US,en;q=0.9,ar;q=0.5")).toBe("en");
     expect(localeFromAcceptLanguage("fr-FR,ar;q=0.8")).toBe("ar");
     expect(localeFromAcceptLanguage("fr-FR")).toBe("en");
-    expect(localeFromAcceptLanguage(null)).toBe("en");
+    expect(localeFromAcceptLanguage(null)).toBe("ar"); // crawlers send no header
   });
 
   it("sets the text direction", () => {

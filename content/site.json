@@ -1,6 +1,8 @@
 {
   "url": "https://balbalbook.vercel.app",
   "note": "The site address printed in every book's QR codes (books/). Set it to the real domain, e.g. \"https://balbal.co\", then rebuild the PDFs. null = draft books with placeholder links.",
+  "canonical": null,
+  "canonicalNote": "The address search engines should show (canonical links, sitemap, Open Graph). null = use \"url\". Set it to \"https://www.balbaleng.com\" once that domain's DNS points at Vercel; the books' QR codes keep \"url\".",
   "whatsapp": "966575316741",
   "whatsappDisplay": "057 531 6741",
   "prices": {

@@ -4,11 +4,17 @@ import { Logo } from "@/components/ui";
 import { BOOK_CONTENT, BOOK_SLUGS } from "@/content/books";
 import { PRICES } from "@/lib/buy";
 import { getT } from "@/lib/i18n/server";
+import { openGraph } from "@/lib/site";
 import { BuyForm, type BuyBook } from "./BuyForm";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const { t } = await getT();
-  return { title: t("meta.buy") };
+  const { t, locale } = await getT();
+  return {
+    title: t("meta.buy"),
+    description: t("buy.subtitle"),
+    alternates: { canonical: "/buy" },
+    openGraph: openGraph({ locale, url: "/buy", title: t("meta.buy"), description: t("buy.subtitle") }),
+  };
 }
 
 /** The order page: anyone can pick books here, no account needed. `?book=b3` ticks that book. */

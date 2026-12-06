@@ -107,10 +107,26 @@ is uploaded, the "Book and code" message gives download links instead of asking 
 /books/<slug>/<unit>    ?tab=words | listen | practice | cards
 /review                 flashcards due today; ?book=&unit= for one unit
 /buy                    pick books and order on WhatsApp (public)
+/learn                  free lessons in Arabic, with the books' words and audio (public)
+/learn/<slug>           one lesson; the level test is /learn/level-test
 /admin                  the owner's dashboard (ADMIN_PASSWORD)
 /admin/order            ready Arabic messages and a code for one order; the books' PDFs
 /download/<book>        the book's PDF, for learners who opened it
 ```
+
+## Search engines
+
+- **Address.** Canonical links, the sitemap and Open Graph use `content/site.json` → `canonical`, else `url` (`lib/site.ts`).
+  Set `canonical` to `https://www.balbaleng.com` once that domain's DNS points at Vercel.
+- **Language.** Crawlers send no Accept-Language, so they get Arabic (`lib/i18n/config.ts`). Everyone keeps the same URLs.
+- **What is indexed.** `/`, `/buy` and `/learn/*` (`app/sitemap.ts`, `app/robots.ts`).
+  - The learner's pages and login/register are `noindex` (their route-group layouts).
+  - `/admin` is `noindex` and disallowed.
+- **Free lessons.** The text is in `content/learn/guides.tsx`, built only from the books' material.
+  - Their audio plays signed out only for the recordings listed in `content/free-audio.ts`. The middleware lets those through; every other recording still needs an account.
+  - When a lesson changes, update `LEARN_UPDATED`.
+- **Structured data.** Organization, WebSite and the books with prices on `/`; Article, BreadcrumbList and FAQ on each lesson (`components/JsonLd.tsx`).
+- **Search Console.** Set `GOOGLE_SITE_VERIFICATION` on Vercel to add Google's meta tag, or verify the domain by DNS.
 
 ## Code
 

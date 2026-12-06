@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { isFreeAudio } from "@/content/free-audio";
 
 /**
  * The companion pages need an account. A signed-out visitor (often someone who just scanned a QR
@@ -10,6 +11,8 @@ const SESSION_COOKIE = "bandup_session"; // lib/auth.ts (lib/auth is server-only
 
 export function middleware(req: NextRequest) {
   if (req.cookies.get(SESSION_COOKIE)?.value) return NextResponse.next();
+  // The free samples on the public learning pages (content/free-audio.ts).
+  if (isFreeAudio(req.nextUrl.pathname)) return NextResponse.next();
   const url = req.nextUrl.clone();
   url.pathname = "/login";
   url.search = `?next=${encodeURIComponent(req.nextUrl.pathname + req.nextUrl.search)}`;
